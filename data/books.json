@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-22",
- "count": 512,
+ "generated": "2026-11-29",
+ "count": 515,
  "books": [
   {
    "id": "12-eyl-l-k-lt-r",
@@ -4996,6 +4996,30 @@
    "goodreads": null
   },
   {
+   "id": "istanbul-memories-and-the-city",
+   "title": "Istanbul - Memories and the City",
+   "authors": [
+    "Orhan Pamuk"
+   ],
+   "year": 2003,
+   "pages": 348,
+   "language": "English",
+   "formats": [],
+   "status": "To Read",
+   "rating": null,
+   "topics": [
+    "History & Culture"
+   ],
+   "genre": [],
+   "depth": null,
+   "dateRead": null,
+   "added": "2026-11-29",
+   "isbn13": "9780571218332",
+   "isbn": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1778863572i/252261996.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/252261996-istanbul"
+  },
+  {
    "id": "it-would-be-night-in-caracas",
    "title": "It Would Be Night in Caracas",
    "authors": [
@@ -6571,6 +6595,31 @@
    "isbn": null,
    "cover": null,
    "goodreads": null
+  },
+  {
+   "id": "nudge",
+   "title": "Nudge",
+   "authors": [
+    "Richard H. Thaler",
+    "Cass R. Sunstein"
+   ],
+   "year": 2008,
+   "pages": 384,
+   "language": "English",
+   "formats": [],
+   "status": "To Read",
+   "rating": null,
+   "topics": [
+    "Thinking & Decision Making"
+   ],
+   "genre": [],
+   "depth": null,
+   "dateRead": null,
+   "added": "2026-11-29",
+   "isbn13": "9780241552100",
+   "isbn": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630599410i/58084975.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/58084975-nudge"
   },
   {
    "id": "odysseia",
@@ -9043,7 +9092,7 @@
    "pages": 100,
    "language": "English",
    "formats": [],
-   "status": "To Read",
+   "status": "Reading",
    "rating": null,
    "topics": [
     "History & Culture"
@@ -10200,6 +10249,30 @@
    "isbn": null,
    "cover": null,
    "goodreads": null
+  },
+  {
+   "id": "the-museum-of-innocence",
+   "title": "The Museum of Innocence",
+   "authors": [
+    "Orhan Pamuk"
+   ],
+   "year": 2008,
+   "pages": 734,
+   "language": "English",
+   "formats": [],
+   "status": "To Read",
+   "rating": null,
+   "topics": [
+    "Contemporary Fiction"
+   ],
+   "genre": [],
+   "depth": null,
+   "dateRead": null,
+   "added": "2026-11-29",
+   "isbn13": "9780571237012",
+   "isbn": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327580858i/7176010.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/7176010-the-museum-of-innocence"
   },
   {
    "id": "the-naked-sun",
