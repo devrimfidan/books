@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29",
- "count": 515,
+ "generated": "2026-12-12",
+ "count": 522,
  "books": [
   {
    "id": "12-eyl-l-k-lt-r",
@@ -1830,6 +1830,30 @@
    "goodreads": "https://www.goodreads.com/book/show/44439416-chapterhouse"
   },
   {
+   "id": "childhood",
+   "title": "Childhood",
+   "authors": [
+    "Tove Ditlevsen"
+   ],
+   "year": 1967,
+   "pages": 99,
+   "language": "English",
+   "formats": [],
+   "status": "To Read",
+   "rating": null,
+   "topics": [
+    "Contemporary Fiction"
+   ],
+   "genre": [],
+   "depth": null,
+   "dateRead": null,
+   "added": "2026-12-12",
+   "isbn13": "9780241391938",
+   "isbn": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1788161921i/43685219.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/43685219-childhood"
+  },
+  {
    "id": "children-of-dune",
    "title": "Children of Dune",
    "authors": [
@@ -2355,6 +2379,30 @@
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1596296995i/49231485.jpg",
    "goodreads": "https://www.goodreads.com/book/show/49231485"
+  },
+  {
+   "id": "dependency",
+   "title": "Dependency",
+   "authors": [
+    "Tove Ditlevsen"
+   ],
+   "year": 1971,
+   "pages": 144,
+   "language": "English",
+   "formats": [],
+   "status": "To Read",
+   "rating": null,
+   "topics": [
+    "Contemporary Fiction"
+   ],
+   "genre": [],
+   "depth": null,
+   "dateRead": null,
+   "added": "2026-12-12",
+   "isbn13": "9780241391747",
+   "isbn": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1788162646i/59725546.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/59725546-dependency"
   },
   {
    "id": "dijital-yerliler-yeni-nesil-e-itim-modeli",
@@ -4381,6 +4429,30 @@
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1626949720i/58606721.jpg",
    "goodreads": "https://www.goodreads.com/book/show/58606721"
+  },
+  {
+   "id": "homelands-a-personal-history-of-europe",
+   "title": "Homelands - A Personal History of Europe",
+   "authors": [
+    "Timothy Garton Ash"
+   ],
+   "year": 2023,
+   "pages": 384,
+   "language": "English",
+   "formats": [],
+   "status": "To Read",
+   "rating": null,
+   "topics": [
+    "History & Culture"
+   ],
+   "genre": [],
+   "depth": null,
+   "dateRead": null,
+   "added": "2026-12-12",
+   "isbn13": "9781529925074",
+   "isbn": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1719413746i/177660291.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/177660291-homelands"
   },
   {
    "id": "homo-deus-a-history-of-tomorrow",
@@ -9107,6 +9179,30 @@
    "goodreads": "https://www.goodreads.com/book/show/6850762"
   },
   {
+   "id": "the-book-you-wish-your-parents-had-read",
+   "title": "The Book You Wish Your Parents Had Read",
+   "authors": [
+    "Philippa Perry"
+   ],
+   "year": 2019,
+   "pages": 266,
+   "language": "English",
+   "formats": [],
+   "status": "To Read",
+   "rating": null,
+   "topics": [
+    "Relationships & People"
+   ],
+   "genre": [],
+   "depth": null,
+   "dateRead": null,
+   "added": "2026-12-12",
+   "isbn13": "9780241251027",
+   "isbn": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1606103551i/49151714.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/49151714-the-book-you-wish-your-parents-had-read-and-your-children-will-be-glad"
+  },
+  {
    "id": "the-capitalist-manifesto",
    "title": "The Capitalist Manifesto",
    "authors": [
@@ -10995,6 +11091,30 @@
    "goodreads": null
   },
   {
+   "id": "the-science-of-living-219-reasons-to-rethink-your-daily-routine",
+   "title": "The Science of Living - 219 Reasons to Rethink Your Daily Routine",
+   "authors": [
+    "Stuart Farrimond"
+   ],
+   "year": 2020,
+   "pages": 256,
+   "language": "English",
+   "formats": [],
+   "status": "To Read",
+   "rating": null,
+   "topics": [
+    "Productivity & Habits"
+   ],
+   "genre": [],
+   "depth": null,
+   "dateRead": null,
+   "added": "2026-12-12",
+   "isbn13": "9780241387375",
+   "isbn": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1608238004i/52692623.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/52692623-the-science-of-living"
+  },
+  {
    "id": "the-science-of-sex",
    "title": "The Science of Sex",
    "authors": [
@@ -11816,6 +11936,30 @@
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1513351600i/35957157.jpg",
    "goodreads": null
+  },
+  {
+   "id": "this-changes-everything-capitalism-vs-the-climate",
+   "title": "This Changes Everything - Capitalism vs. the Climate",
+   "authors": [
+    "Naomi Klein"
+   ],
+   "year": 2014,
+   "pages": 568,
+   "language": "English",
+   "formats": [],
+   "status": "To Read",
+   "rating": null,
+   "topics": [
+    "Ideas & Society"
+   ],
+   "genre": [],
+   "depth": null,
+   "dateRead": null,
+   "added": "2026-12-12",
+   "isbn13": "9780241956182",
+   "isbn": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1506251023i/25127131.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/25127131-this-changes-everything"
   },
   {
    "id": "this-is-marketing",
@@ -13237,6 +13381,30 @@
    "isbn": null,
    "cover": null,
    "goodreads": null
+  },
+  {
+   "id": "youth",
+   "title": "Youth",
+   "authors": [
+    "Tove Ditlevsen"
+   ],
+   "year": 1967,
+   "pages": 132,
+   "language": "English",
+   "formats": [],
+   "status": "To Read",
+   "rating": null,
+   "topics": [
+    "Contemporary Fiction"
+   ],
+   "genre": [],
+   "depth": null,
+   "dateRead": null,
+   "added": "2026-12-12",
+   "isbn13": "9780241405550",
+   "isbn": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1788162427i/15836839.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/15836839-youth"
   },
   {
    "id": "y-zba-n-n-k-z",
