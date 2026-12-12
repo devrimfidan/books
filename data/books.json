@@ -193,8 +193,8 @@
    "authors": [
     "Jonn Elledge"
    ],
-   "year": null,
-   "pages": null,
+   "year": 2024,
+   "pages": 368,
    "language": "English",
    "formats": [
     "Kindle"
@@ -208,10 +208,10 @@
    "depth": null,
    "dateRead": null,
    "added": "2026-09-05",
-   "isbn13": null,
+   "isbn13": "9781472298546",
    "isbn": null,
-   "cover": null,
-   "goodreads": null
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1744020823i/231118875.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/231118875-a-history-of-the-world-in-47-borders"
   },
   {
    "id": "a-clockwork-orange",
