@@ -2316,7 +2316,7 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Robot serisi",
    "kind": "fiction",
    "year": 1982,
    "pages": null,
@@ -3680,7 +3680,7 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Foundation serisi",
    "kind": "fiction",
    "year": 1993,
    "pages": 464,
@@ -3709,7 +3709,7 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Foundation serisi",
    "kind": "fiction",
    "year": 1986,
    "pages": null,
@@ -3738,7 +3738,7 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Foundation serisi",
    "kind": "fiction",
    "year": 1952,
    "pages": 256,
@@ -3767,7 +3767,7 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Foundation serisi",
    "kind": "fiction",
    "year": 1982,
    "pages": null,
@@ -4594,9 +4594,9 @@
    "authors": [
     "J.K. Rowling"
    ],
-   "series": null,
+   "series": "Harry Potter serisi",
    "kind": "fiction",
-   "year": null,
+   "year": 1998,
    "pages": null,
    "language": "English",
    "formats": [
@@ -4623,9 +4623,9 @@
    "authors": [
     "J.K. Rowling"
    ],
-   "series": null,
+   "series": "Harry Potter serisi",
    "kind": "fiction",
-   "year": null,
+   "year": 2007,
    "pages": null,
    "language": "English",
    "formats": [
@@ -4652,9 +4652,9 @@
    "authors": [
     "J.K. Rowling"
    ],
-   "series": null,
+   "series": "Harry Potter serisi",
    "kind": "fiction",
-   "year": null,
+   "year": 2000,
    "pages": null,
    "language": "English",
    "formats": [
@@ -4681,9 +4681,9 @@
    "authors": [
     "J.K. Rowling"
    ],
-   "series": null,
+   "series": "Harry Potter serisi",
    "kind": "fiction",
-   "year": null,
+   "year": 2005,
    "pages": null,
    "language": "English",
    "formats": [
@@ -4710,9 +4710,9 @@
    "authors": [
     "J.K. Rowling"
    ],
-   "series": null,
+   "series": "Harry Potter serisi",
    "kind": "fiction",
-   "year": null,
+   "year": 2003,
    "pages": null,
    "language": "English",
    "formats": [
@@ -4739,9 +4739,9 @@
    "authors": [
     "J.K. Rowling"
    ],
-   "series": null,
+   "series": "Harry Potter serisi",
    "kind": "fiction",
-   "year": null,
+   "year": 1997,
    "pages": null,
    "language": "English",
    "formats": [
@@ -4768,9 +4768,9 @@
    "authors": [
     "J.K. Rowling"
    ],
-   "series": null,
+   "series": "Harry Potter serisi",
    "kind": "fiction",
-   "year": null,
+   "year": 1999,
    "pages": null,
    "language": "English",
    "formats": [
@@ -5476,7 +5476,7 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Robot serisi",
    "kind": "fiction",
    "year": 1950,
    "pages": 224,
@@ -8105,7 +8105,7 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Foundation serisi",
    "kind": "fiction",
    "year": 1988,
    "pages": 530,
@@ -8552,9 +8552,9 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Robot serisi",
    "kind": "fiction",
-   "year": null,
+   "year": 1986,
    "pages": null,
    "language": "English",
    "formats": [
@@ -8581,9 +8581,9 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Robot serisi",
    "kind": "fiction",
-   "year": null,
+   "year": 1990,
    "pages": null,
    "language": "English",
    "formats": [
@@ -8639,7 +8639,7 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Robot serisi",
    "kind": "fiction",
    "year": 1985,
    "pages": 512,
@@ -8872,7 +8872,7 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Foundation serisi",
    "kind": "fiction",
    "year": 1953,
    "pages": 256,
@@ -9222,9 +9222,9 @@
    "authors": [
     "J.R.R. Tolkien"
    ],
-   "series": null,
+   "series": "The Lord of the Rings serisi",
    "kind": "fiction",
-   "year": 2015,
+   "year": 1977,
    "pages": null,
    "language": "Turkish",
    "formats": [
@@ -10939,9 +10939,9 @@
    "authors": [
     "J.R.R. Tolkien"
    ],
-   "series": null,
+   "series": "The Lord of the Rings serisi",
    "kind": "fiction",
-   "year": 2023,
+   "year": 1937,
    "pages": null,
    "language": "English",
    "formats": [
@@ -11296,9 +11296,9 @@
    "authors": [
     "J.R.R. Tolkien"
    ],
-   "series": null,
+   "series": "The Lord of the Rings serisi",
    "kind": "fiction",
-   "year": 2012,
+   "year": 1954,
    "pages": null,
    "language": "English",
    "formats": [
@@ -11325,9 +11325,9 @@
    "authors": [
     "J.R.R. Tolkien"
    ],
-   "series": null,
+   "series": "The Lord of the Rings serisi",
    "kind": "fiction",
-   "year": null,
+   "year": 1954,
    "pages": null,
    "language": "English",
    "formats": [
@@ -12167,7 +12167,7 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Robot serisi",
    "kind": "fiction",
    "year": 1964,
    "pages": 224,
@@ -12255,7 +12255,7 @@
    "authors": [
     "Isaac Asimov"
    ],
-   "series": null,
+   "series": "Robot serisi",
    "kind": "fiction",
    "year": 1983,
    "pages": 435,
@@ -15053,9 +15053,9 @@
    "authors": [
     "J.R.R. Tolkien"
    ],
-   "series": null,
+   "series": "The Lord of the Rings serisi",
    "kind": "fiction",
-   "year": 2012,
+   "year": 1954,
    "pages": null,
    "language": "Turkish",
    "formats": [
