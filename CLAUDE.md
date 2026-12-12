@@ -37,6 +37,9 @@ Canlı: https://devrimfidan.github.io/books/
 - `rating`: 1–5
 - `depth`: Deep reads, Medium reads, Skim reads
 - `pages`, `year`, `isbn`, `isbn13`, `cover` (görsel URL'si), `goodreads` (URL), `created`, `readingplan`
+- Kurgu / kurgu dışı (sitedeki Fiction / Nonfiction): `topics` içinde Contemporary Fiction ya da Science Fiction varsa kurgu,
+  yoksa kurgu dışı. Notta `genre: [Fiction]` ya da `genre: [Nonfiction]` bu kuralı ezer.
+- `series`: `- "[[<Ad> serisi]]"`; sitedeki Series görünümü ve sıralamada serinin yan yana durması buna dayanır.
 - `tags`: `- to-buy` olan kitaplar sitede "Alınacaklar / To buy" filtresinde görünür (charity shop listesi). Etiketi yalnızca ben söyleyince ekle/kaldır.
 
 ### Düzenleme kuralları

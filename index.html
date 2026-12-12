@@ -31,12 +31,16 @@
   <!-- Raflar -->
   <section id="view-shelves" class="view" data-view="shelves">
     <div id="reading-now"></div>
-    <nav class="chips" id="shelf-chips" aria-label="Raflar"></nav>
+    <div class="shelf-row">
+      <nav class="chips" id="shelf-chips" aria-label="Raflar"></nav>
+      <nav class="chips view-chips" id="view-chips" aria-label="Views"></nav>
+    </div>
     <div class="toolbar">
       <div class="toolbar-l">
       <label class="select">
         <span class="sr-only">Sort</span>
         <select id="shelf-sort">
+          <option value="shelf">Shelf</option>
           <option value="dateRead">Date read</option>
           <option value="added">Date added</option>
           <option value="title">Title</option>
@@ -45,6 +49,10 @@
           <option value="year">Publication year</option>
           <option value="topic">Topic</option>
         </select>
+      </label>
+      <label class="select" id="shelf-status-wrap" hidden>
+        <span class="sr-only">Shelf</span>
+        <select id="shelf-status"></select>
       </label>
       <label class="select" id="shelf-format-wrap" hidden>
         <span class="sr-only">Format</span>

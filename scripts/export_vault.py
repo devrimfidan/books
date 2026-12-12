@@ -107,6 +107,21 @@ def isbn(v):
     return s if len(s) in (10, 13) else None
 
 
+FICTION_TOPICS = {"Contemporary Fiction", "Science Fiction"}
+
+
+def kind(topics, genre):
+    """fiction / nonfiction. `genre: [Fiction]` or `[Nonfiction]` in the note overrides the topic rule."""
+    g = {str(x).strip().lower() for x in genre}
+    if "fiction" in g:
+        return "fiction"
+    if g & {"nonfiction", "non-fiction"}:
+        return "nonfiction"
+    if FICTION_TOPICS & set(topics) or "sci-fi" in g:
+        return "fiction"
+    return "nonfiction"
+
+
 def export(vault: Path, out: Path):
     books = []
     for path in sorted(vault.glob("*.md")):
@@ -127,6 +142,7 @@ def export(vault: Path, out: Path):
             "title": title,
             "authors": authors,
             "series": (as_list(fm.get("series")) or [None])[0],
+            "kind": kind(as_list(fm.get("topics")), as_list(fm.get("genre"))),
             "year": as_int(fm.get("year")),
             "pages": as_int(fm.get("pages")),
             "language": fm.get("language") or None,

@@ -23,11 +23,13 @@
       emptyShelf: "No books on this shelf.",
       emptySearch: "No matching books.",
       loadError: "Couldn't load the library. Check your connection and try again.",
-      sort: { dateRead: "Date read", added: "Date added", title: "Title", author: "Author", rating: "My rating", year: "Publication year", topic: "Topic" },
+      sort: { shelf: "Shelf", dateRead: "Date read", added: "Date added", title: "Title", author: "Author", rating: "My rating", year: "Publication year", topic: "Topic" },
       sortLabel: "Sort", layoutGrid: "Covers", layoutList: "List", layoutLabel: "Layout", shelvesLabel: "Shelves",
       searchPh: "Search title or author",
       all: { status: "All shelves", topic: "All topics", format: "All formats", lang: "All languages", list: "All books" },
       toBuy: "To buy",
+      views: { fiction: "Fiction", nonfiction: "Nonfiction", series: "Series" }, viewsLabel: "Categories",
+      seriesRead: (r, n) => `${r}/${n} read`,
       kpi: { read: "books read", pages: "pages read", year: (y) => `read in ${y}`, avg: (n) => `average rating (${n} books)` },
       perYear: "Books read per year",
       noDate: (n) => `${n} read ${n === 1 ? "book has" : "books have"} no date.`,
@@ -57,11 +59,13 @@
       emptyShelf: "Bu rafta kitap yok.",
       emptySearch: "Eşleşen kitap bulunamadı.",
       loadError: "Kitaplık yüklenemedi. İnternet bağlantını kontrol edip tekrar dene.",
-      sort: { dateRead: "Okunma tarihi", added: "Eklenme tarihi", title: "Başlık", author: "Yazar", rating: "Puanım", year: "Yayın yılı", topic: "Konu" },
+      sort: { shelf: "Raf", dateRead: "Okunma tarihi", added: "Eklenme tarihi", title: "Başlık", author: "Yazar", rating: "Puanım", year: "Yayın yılı", topic: "Konu" },
       sortLabel: "Sırala", layoutGrid: "Kapaklar", layoutList: "Liste", layoutLabel: "Görünüm", shelvesLabel: "Raflar",
       searchPh: "Başlık veya yazar ara",
       all: { status: "Tüm raflar", topic: "Tüm konular", format: "Tüm formatlar", lang: "Tüm diller", list: "Tüm kitaplar" },
       toBuy: "Alınacaklar",
+      views: { fiction: "Kurgu", nonfiction: "Kurgu dışı", series: "Seriler" }, viewsLabel: "Kategoriler",
+      seriesRead: (r, n) => `${r}/${n} okundu`,
       kpi: { read: "okunan kitap", pages: "okunan sayfa", year: (y) => `${y}'de okunan`, avg: (n) => `ortalama puan (${n} kitap)` },
       perYear: "Yıllara göre okunan",
       noDate: (n) => `${n} kitabın okunma tarihi yok.`,
@@ -88,11 +92,11 @@
   const norm = (s) => String(s || "").toLocaleLowerCase("tr").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ı/g, "i");
 
   const state = Object.assign(
-    { tab: "shelves", shelf: "Read", sort: {}, layout: "grid", uiLang: "en", q: "", status: "", topic: "", format: "", lang: "", list: "", shelfFormat: "" },
+    { tab: "shelves", shelf: "Read", sort: {}, layout: "grid", uiLang: "en", q: "", status: "", topic: "", format: "", lang: "", list: "", shelfFormat: "", view: "", viewStatus: "" },
     store.get("kitapligim:ui", {})
   );
   if (!(state.uiLang in I18N)) state.uiLang = "en";
-  const save = () => store.set("kitapligim:ui", { tab: state.tab, shelf: state.shelf, sort: state.sort, layout: state.layout, uiLang: state.uiLang });
+  const save = () => store.set("kitapligim:ui", { tab: state.tab, shelf: state.shelf, view: state.view, sort: state.sort, layout: state.layout, uiLang: state.uiLang });
   let L = I18N[state.uiLang];
 
   let BOOKS = [];
@@ -253,6 +257,7 @@
   const sortsFor = (shelf) => Object.keys(SORTS).filter((k) => {
     if (k === "dateRead" || k === "rating") return READ_SHELVES.includes(shelf);
     if (k === "topic") return TOPIC_SHELVES.includes(shelf);
+    if (k === "shelf") return false;
     return true;
   });
   function surname(b) {
@@ -296,8 +301,19 @@
     const counts = {};
     BOOKS.forEach((b) => (counts[b.status] = (counts[b.status] || 0) + 1));
     $("#shelf-chips").innerHTML = SHELVES.filter((s) => counts[s])
-      .map((s) => `<button type="button" class="chip ${s === state.shelf ? "active" : ""}" data-shelf="${s}">${esc(L.status[s])} <b>${counts[s]}</b></button>`)
+      .map((s) => `<button type="button" class="chip ${!state.view && s === state.shelf ? "active" : ""}" data-shelf="${s}">${esc(L.status[s])} <b>${counts[s]}</b></button>`)
       .join("");
+    const viewCounts = {
+      fiction: BOOKS.filter((b) => b.kind === "fiction").length,
+      nonfiction: BOOKS.filter((b) => b.kind === "nonfiction").length,
+      series: BOOKS.filter((b) => b.series).length,
+    };
+    $("#view-chips").innerHTML = VIEWS.filter((v) => viewCounts[v])
+      .map((v) => `<button type="button" class="chip ${state.view === v ? "active" : ""}" data-mode="${v}">${esc(L.views[v])} <b>${viewCounts[v]}</b></button>`)
+      .join("");
+    $$(".seg button").forEach((x) => x.classList.toggle("active", x.dataset.layout === state.layout));
+    if (state.view) return renderView();
+    $("#shelf-status-wrap").hidden = true;
 
     const allowed = sortsFor(state.shelf);
     const sortKey = allowed.includes(state.sort[state.shelf]) ? state.sort[state.shelf] : defaultSort(state.shelf);
@@ -327,6 +343,63 @@
         ([a], [b]) => (a === L.noTopic) - (b === L.noTopic) || collator.compare(a, b));
     }
     else html = collection(list, state.layout);
+    $("#shelf-body").innerHTML = html || collection([], state.layout);
+    hydrateCovers($("#view-shelves"));
+  }
+
+  /* ---------- Fiction / Nonfiction / Series (across all shelves) ---------- */
+  const VIEWS = ["fiction", "nonfiction", "series"];
+  const STATUS_ORDER = ["Reading", "Read", "To Read", "Backlog", "Did Not Finish"];
+  const VIEW_SORTS = { series: ["title", "added", "author"], other: ["shelf", "added", "title", "author", "rating", "year"] };
+  const seriesName = (s) => s.replace(/ serisi$/, "");
+  const groupHTML = (title, items, extra = "") =>
+    `<div class="group-h"><h2>${esc(title)}</h2><span>${esc(L.books(items.length))}</span>${extra ? `<span class="sub">${esc(extra)}</span>` : ""}</div>` + collection(items, state.layout);
+  // Read shelves newest-read first, the others newest-added first.
+  const withinShelf = (a, b) => (READ_SHELVES.includes(a.status) ? SORTS.dateRead(a, b) : SORTS.added(a, b));
+  const byYear = (x, y) => (x.year || 1e4) - (y.year || 1e4) || collator.compare(x.title, y.title);
+
+  function renderView() {
+    const key = "view:" + state.view;
+    const allowed = state.view === "series" ? VIEW_SORTS.series : VIEW_SORTS.other;
+    const sortKey = allowed.includes(state.sort[key]) ? state.sort[key] : allowed[0];
+    $$("#shelf-sort option").forEach((o) => (o.hidden = o.disabled = !allowed.includes(o.value)));
+    $("#shelf-sort").value = sortKey;
+    $("#shelf-format-wrap").hidden = true;
+
+    const pool = BOOKS.filter((b) => (state.view === "series" ? b.series : b.kind === state.view));
+    const statuses = STATUS_ORDER.filter((s) => pool.some((b) => b.status === s));
+    if (!statuses.includes(state.viewStatus)) state.viewStatus = "";
+    $("#shelf-status-wrap").hidden = false;
+    fillSelect($("#shelf-status"), L.all.status, statuses, state.viewStatus, (v) => L.status[v]);
+    const list = pool.filter((b) => !state.viewStatus || b.status === state.viewStatus);
+
+    let html = "";
+    if (state.view === "series") {
+      const groups = new Map();
+      for (const b of list) (groups.get(b.series) || groups.set(b.series, []).get(b.series)).push(b);
+      const entries = [...groups].map(([s, items]) => [s, items.sort(byYear)]);
+      const lastAdded = (items) => items.reduce((m, b) => ((b.added || "") > m ? b.added : m), "");
+      if (sortKey === "added") entries.sort(([, a], [, b]) => lastAdded(b).localeCompare(lastAdded(a)));
+      else if (sortKey === "author") entries.sort(([sa, a], [sb, b]) => SORTS.author(a[0], b[0]) || collator.compare(sa, sb));
+      else entries.sort(([a], [b]) => collator.compare(seriesName(a), seriesName(b)));
+      for (const [s, items] of entries) {
+        const all = BOOKS.filter((b) => b.series === s);
+        const read = all.filter((b) => b.status === "Read").length;
+        const who = [...new Set(all.flatMap((b) => b.authors))].join(", ");
+        html += groupHTML(seriesName(s), items, [who, L.seriesRead(read, all.length)].filter(Boolean).join(" · "));
+      }
+    } else if (sortKey === "shelf") {
+      for (const s of STATUS_ORDER) {
+        const items = keepSeriesTogether(list.filter((b) => b.status === s).sort(withinShelf));
+        if (items.length) html += groupHTML(L.status[s], items);
+      }
+    } else {
+      const sorted = list.slice().sort(SORTS[sortKey]);
+      const ordered = sortKey === "year" ? sorted : keepSeriesTogether(sorted);
+      if (sortKey === "author") html = grouped(ordered, initial);
+      else if (sortKey === "year") html = grouped(ordered, (b) => (b.year ? String(b.year) : L.undated));
+      else html = collection(ordered, state.layout);
+    }
     $("#shelf-body").innerHTML = html || collection([], state.layout);
     hydrateCovers($("#view-shelves"));
   }
@@ -481,6 +554,7 @@
     $$("#shelf-sort option").forEach((o) => (o.textContent = L.sort[o.value]));
     $("#q").placeholder = L.searchPh;
     $("#shelf-chips").setAttribute("aria-label", L.shelvesLabel);
+    $("#view-chips").setAttribute("aria-label", L.viewsLabel);
     $(".seg").setAttribute("aria-label", L.layoutLabel);
     $('[data-layout="grid"]').setAttribute("aria-label", L.layoutGrid);
     $('[data-layout="list"]').setAttribute("aria-label", L.layoutList);
@@ -526,11 +600,12 @@
   /* ---------- events ---------- */
   document.addEventListener("click", (e) => {
     if (e.target.closest("#lang-toggle")) return setLang(state.uiLang === "en" ? "tr" : "en");
-    const t = e.target.closest("[data-book],[data-shelf],[data-tab],[data-layout],[data-close],[data-filter],[data-author],[data-year]");
+    const t = e.target.closest("[data-book],[data-shelf],[data-mode],[data-tab],[data-layout],[data-close],[data-filter],[data-author],[data-year]");
     if (!t) return;
     if (t.dataset.close !== undefined) return dismissSheet();
     if (t.dataset.book) { location.hash = "kitap/" + encodeURIComponent(t.dataset.book); return; }
-    if (t.dataset.shelf) { state.shelf = t.dataset.shelf; save(); renderShelves(); return; }
+    if (t.dataset.shelf) { state.shelf = t.dataset.shelf; state.view = ""; save(); renderShelves(); return; }
+    if (t.dataset.mode) { state.view = state.view === t.dataset.mode ? "" : t.dataset.mode; state.viewStatus = ""; save(); renderShelves(); return; }
     if (t.dataset.tab) { if (!$("#sheet").hidden) dismissSheet(); showTab(t.dataset.tab); return; }
     if (t.dataset.layout) { state.layout = t.dataset.layout; save(); renderShelves(); return; }
     const fromSheet = !!t.closest(".sheet");
@@ -539,7 +614,7 @@
     else if (t.dataset.filter === "author") filters = { q: t.dataset.value };
     else if (t.dataset.filter) filters = { [t.dataset.filter]: t.dataset.value, status: fromSheet ? "" : "Read" };
     else if (t.dataset.year) {
-      state.shelf = "Read"; state.sort.Read = "dateRead"; save();
+      state.shelf = "Read"; state.view = ""; state.sort.Read = "dateRead"; save();
       showTab("shelves");
       requestAnimationFrame(() => {
         const h = $$(".group-h h2").find((x) => x.textContent === t.dataset.year);
@@ -552,7 +627,8 @@
       goSearch(filters);
     }
   });
-  $("#shelf-sort").addEventListener("change", (e) => { state.sort[state.shelf] = e.target.value; save(); renderShelves(); });
+  $("#shelf-sort").addEventListener("change", (e) => { state.sort[state.view ? "view:" + state.view : state.shelf] = e.target.value; save(); renderShelves(); });
+  $("#shelf-status").addEventListener("change", (e) => { state.viewStatus = e.target.value; renderShelves(); });
   $("#shelf-format").addEventListener("change", (e) => { state.shelfFormat = e.target.value; renderShelves(); });
   let qTimer;
   $("#q").addEventListener("input", (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value; renderSearch(); }, 120); });
@@ -589,6 +665,7 @@
       BOOKS = data.books || [];
       BY_ID = new Map(BOOKS.map((b) => [b.id, b]));
       if (!BOOKS.some((b) => b.status === state.shelf)) state.shelf = "Read";
+      if (!VIEWS.includes(state.view)) state.view = "";
       setupFilters();
       showTab(state.tab in L.titles ? state.tab : "shelves");
       route();
