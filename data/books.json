@@ -3728,8 +3728,8 @@
    "added": "2026-09-22",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1389759320i/29582.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/29582.Foundation_and_Earth",
    "toBuy": false
   },
   {
@@ -3786,8 +3786,8 @@
    "added": "2026-09-22",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1442311409i/76683.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/76683.Foundation_s_Edge",
    "toBuy": false
   },
   {
@@ -4613,8 +4613,8 @@
    "added": "2026-09-05",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1791230627i/239754337.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/239754337-harry-potter-and-the-chamber-of-secrets",
    "toBuy": false
   },
   {
@@ -4642,8 +4642,8 @@
    "added": "2026-09-05",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1627042661i/58613224.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/58613224-harry-potter-and-the-deathly-hallows",
    "toBuy": false
   },
   {
@@ -4671,8 +4671,8 @@
    "added": "2026-09-05",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1627044952i/58613424.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/58613424-harry-potter-and-the-goblet-of-fire",
    "toBuy": false
   },
   {
@@ -4700,8 +4700,8 @@
    "added": "2026-09-05",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1627043894i/58613345.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/58613345-harry-potter-and-the-half-blood-prince",
    "toBuy": false
   },
   {
@@ -4729,8 +4729,8 @@
    "added": "2026-09-05",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1627045351i/58613451.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/58613451-harry-potter-and-the-order-of-the-phoenix",
    "toBuy": false
   },
   {
@@ -4758,8 +4758,8 @@
    "added": "2026-09-05",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1598823299i/42844155.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/42844155-harry-potter-and-the-philosopher-s-stone",
    "toBuy": false
   },
   {
@@ -4787,8 +4787,8 @@
    "added": "2026-09-05",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630547330i/5.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/5.Harry_Potter_and_the_Prisoner_of_Azkaban",
    "toBuy": false
   },
   {
@@ -8571,8 +8571,8 @@
    "added": "2026-09-05",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1309206791i/41818.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/41818.Robot_Dreams",
    "toBuy": false
   },
   {
@@ -8600,8 +8600,8 @@
    "added": "2026-09-05",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1554365530i/41823.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/41823.Robot_Visions",
    "toBuy": false
   },
   {
@@ -9241,8 +9241,8 @@
    "added": "2026-09-05",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1663517737i/62627184.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/62627184-silmarillion",
    "toBuy": false
   },
   {
@@ -10958,8 +10958,8 @@
    "added": "2026-09-05",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1680077129i/123279505.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/123279505-the-hobbit",
    "toBuy": false
   },
   {
@@ -11315,8 +11315,8 @@
    "added": "2026-09-05",
    "isbn13": null,
    "isbn": null,
-   "cover": null,
-   "goodreads": null,
+   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1687381241i/179939092.jpg",
+   "goodreads": "https://www.goodreads.com/book/show/179939092-the-lord-of-the-rings",
    "toBuy": false
   },
   {
