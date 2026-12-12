@@ -205,7 +205,8 @@
    "pages": 368,
    "language": "English",
    "formats": [
-    "Kindle"
+    "Kindle",
+    "Paperback"
    ],
    "status": "Backlog",
    "rating": null,
@@ -1909,7 +1910,9 @@
    "year": 1967,
    "pages": 99,
    "language": "English",
-   "formats": [],
+   "formats": [
+    "Paperback"
+   ],
    "status": "To Read",
    "rating": null,
    "topics": [
@@ -2481,7 +2484,9 @@
    "year": 1971,
    "pages": 144,
    "language": "English",
-   "formats": [],
+   "formats": [
+    "Paperback"
+   ],
    "status": "To Read",
    "rating": null,
    "topics": [
@@ -4609,7 +4614,9 @@
    "year": 2023,
    "pages": 384,
    "language": "English",
-   "formats": [],
+   "formats": [
+    "Paperback"
+   ],
    "status": "To Read",
    "rating": null,
    "topics": [
@@ -9537,7 +9544,9 @@
    "year": 2019,
    "pages": 266,
    "language": "English",
-   "formats": [],
+   "formats": [
+    "Paperback"
+   ],
    "status": "To Read",
    "rating": null,
    "topics": [
@@ -12400,7 +12409,9 @@
    "year": 2014,
    "pages": 568,
    "language": "English",
-   "formats": [],
+   "formats": [
+    "Paperback"
+   ],
    "status": "To Read",
    "rating": null,
    "topics": [
@@ -13900,7 +13911,9 @@
    "year": 1967,
    "pages": 132,
    "language": "English",
-   "formats": [],
+   "formats": [
+    "Paperback"
+   ],
    "status": "To Read",
    "rating": null,
    "topics": [
