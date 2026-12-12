@@ -9,7 +9,7 @@
       appName: "My Library",
       titles: { shelves: "My Shelves", search: "Search", stats: "Stats" },
       tabs: { shelves: "Shelves", search: "Search", stats: "Stats" },
-      status: { "Read": "Read", "Reading": "Currently reading", "To Read": "Want to read", "Backlog": "Owned", "Did Not Finish": "Did not finish" },
+      status: { "Read": "Read", "Reading": "Currently reading", "To Read": "Want to read", "Backlog": "Backlog", "Did Not Finish": "Did not finish" },
       lang: { English: "English", Turkish: "Turkish" },
       depth: { "Deep reads": "Deep", "Medium reads": "Medium", "Skim reads": "Skim" },
       months: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
@@ -42,7 +42,7 @@
       appName: "Kitaplığım",
       titles: { shelves: "Raflarım", search: "Ara", stats: "İstatistik" },
       tabs: { shelves: "Raflar", search: "Ara", stats: "İstatistik" },
-      status: { "Read": "Okundu", "Reading": "Okuyorum", "To Read": "Okunacak", "Backlog": "Kitaplıkta", "Did Not Finish": "Yarım kaldı" },
+      status: { "Read": "Okundu", "Reading": "Okuyorum", "To Read": "Okunacak", "Backlog": "Bekleyenler", "Did Not Finish": "Yarım kaldı" },
       lang: { English: "İngilizce", Turkish: "Türkçe" },
       depth: { "Deep reads": "Derin", "Medium reads": "Orta", "Skim reads": "Göz atma" },
       months: ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"],
@@ -297,7 +297,7 @@
     $$("#shelf-sort option").forEach((o) => (o.hidden = o.disabled = !allowed.includes(o.value)));
     $("#shelf-sort").value = sortKey;
 
-    // Owned shelf: extra format filter
+    // Backlog shelf: extra format filter
     const onShelf = BOOKS.filter((b) => b.status === state.shelf);
     const showFormat = state.shelf === "Backlog";
     $("#shelf-format-wrap").hidden = !showFormat;
