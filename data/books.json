@@ -2582,7 +2582,7 @@
     "Dan Brown"
    ],
    "series": null,
-   "kind": "nonfiction",
+   "kind": "fiction",
    "year": 2001,
    "pages": 556,
    "language": "English",
@@ -2592,7 +2592,9 @@
    "status": "Read",
    "rating": 4,
    "topics": [],
-   "genre": [],
+   "genre": [
+    "Fiction"
+   ],
    "depth": null,
    "dateRead": null,
    "added": "2026-08-16",
@@ -2619,7 +2621,7 @@
     "Vjosa Osmani"
    ],
    "series": null,
-   "kind": "fiction",
+   "kind": "nonfiction",
    "year": 2024,
    "pages": 144,
    "language": "English",
@@ -2633,7 +2635,9 @@
     "Ideas & Society",
     "Contemporary Fiction"
    ],
-   "genre": [],
+   "genre": [
+    "Nonfiction"
+   ],
    "depth": "Skim reads",
    "dateRead": null,
    "added": "2026-06-25",
@@ -7535,7 +7539,7 @@
     "Gülten Dayıoğlu"
    ],
    "series": null,
-   "kind": "nonfiction",
+   "kind": "fiction",
    "year": 2004,
    "pages": 111,
    "language": "Turkish",
@@ -7545,7 +7549,9 @@
    "status": "Read",
    "rating": null,
    "topics": [],
-   "genre": [],
+   "genre": [
+    "Fiction"
+   ],
    "depth": null,
    "dateRead": null,
    "added": "2026-08-16",
@@ -10552,7 +10558,7 @@
     "Dan Brown"
    ],
    "series": null,
-   "kind": "nonfiction",
+   "kind": "fiction",
    "year": 2003,
    "pages": 489,
    "language": "English",
@@ -10562,7 +10568,9 @@
    "status": "Read",
    "rating": null,
    "topics": [],
-   "genre": [],
+   "genre": [
+    "Fiction"
+   ],
    "depth": null,
    "dateRead": "2018-01-01",
    "added": "2026-08-16",
@@ -10961,7 +10969,7 @@
     "Arthur Schopenhauer"
    ],
    "series": null,
-   "kind": "fiction",
+   "kind": "nonfiction",
    "year": 2009,
    "pages": null,
    "language": "English",
@@ -10974,7 +10982,9 @@
     "Ideas & Society",
     "Contemporary Fiction"
    ],
-   "genre": [],
+   "genre": [
+    "Nonfiction"
+   ],
    "depth": null,
    "dateRead": null,
    "added": "2026-09-05",
@@ -11557,7 +11567,7 @@
     "Walter Bonatti"
    ],
    "series": null,
-   "kind": "fiction",
+   "kind": "nonfiction",
    "year": 1995,
    "pages": null,
    "language": "English",
@@ -11570,7 +11580,9 @@
     "History & Culture",
     "Contemporary Fiction"
    ],
-   "genre": [],
+   "genre": [
+    "Nonfiction"
+   ],
    "depth": null,
    "dateRead": null,
    "added": "2026-09-05",
@@ -14040,7 +14052,7 @@
     "Heinrich Böll"
    ],
    "series": null,
-   "kind": "nonfiction",
+   "kind": "fiction",
    "year": 1953,
    "pages": 167,
    "language": "Turkish",
@@ -14050,7 +14062,9 @@
    "status": "Read",
    "rating": null,
    "topics": [],
-   "genre": [],
+   "genre": [
+    "Fiction"
+   ],
    "depth": null,
    "dateRead": "2009-01-01",
    "added": "2026-08-16",
