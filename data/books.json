@@ -27,7 +27,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://covers.openlibrary.org/b/id/10739729-M.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/17732538"
+   "goodreads": "https://www.goodreads.com/book/show/17732538",
+   "toBuy": false
   },
   {
    "id": "1984",
@@ -54,7 +55,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348990566i/5470.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/5470"
+   "goodreads": "https://www.goodreads.com/book/show/5470",
+   "toBuy": false
   },
   {
    "id": "1q84",
@@ -83,7 +85,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1483103331i/10357575.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/10357575"
+   "goodreads": "https://www.goodreads.com/book/show/10357575",
+   "toBuy": false
   },
   {
    "id": "2001-bir-uzay-destan",
@@ -110,7 +113,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "21-y-zy-l-i-in-21-ders",
@@ -137,7 +141,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1533314545i/41034731.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/41034731"
+   "goodreads": "https://www.goodreads.com/book/show/41034731",
+   "toBuy": false
   },
   {
    "id": "5-traits-of-a-healthy-family",
@@ -164,7 +169,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "a-brief-history-of-artificial-intelligence",
@@ -192,7 +198,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "a-brief-history-of-the-world-in-47-borders",
@@ -220,7 +227,8 @@
    "isbn13": "9781472298546",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1744020823i/231118875.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/231118875-a-history-of-the-world-in-47-borders"
+   "goodreads": "https://www.goodreads.com/book/show/231118875-a-history-of-the-world-in-47-borders",
+   "toBuy": false
   },
   {
    "id": "a-clockwork-orange",
@@ -247,7 +255,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1387018828i/19458775.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/227463"
+   "goodreads": "https://www.goodreads.com/book/show/227463",
+   "toBuy": false
   },
   {
    "id": "a-crime-in-the-neighborhood",
@@ -272,7 +281,8 @@
    "isbn13": "9780140273328",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1582599051l/51708055.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/51708055"
+   "goodreads": "https://www.goodreads.com/book/show/51708055",
+   "toBuy": false
   },
   {
    "id": "a-deepness-in-the-sky",
@@ -300,7 +310,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1470419081i/31356412.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/226004.A_Deepness_in_the_Sky"
+   "goodreads": "https://www.goodreads.com/book/show/226004.A_Deepness_in_the_Sky",
+   "toBuy": false
   },
   {
    "id": "a-fire-upon-the-deep",
@@ -328,7 +339,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1451560537i/28409581.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/77711.A_Fire_Upon_the_Deep"
+   "goodreads": "https://www.goodreads.com/book/show/77711.A_Fire_Upon_the_Deep",
+   "toBuy": false
   },
   {
    "id": "a-history-of-the-world-in-100-objects",
@@ -355,7 +367,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327118661i/13124205.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/13124205"
+   "goodreads": "https://www.goodreads.com/book/show/13124205",
+   "toBuy": false
   },
   {
    "id": "a-little-luck",
@@ -382,7 +395,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "a-map-is-only-one-story",
@@ -409,7 +423,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "a-monk-s-guide-to-a-clean-house-mind",
@@ -434,7 +449,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1511760639i/35656221.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/35656221-a-monk-s-guide-to-a-clean-house-mind"
+   "goodreads": "https://www.goodreads.com/book/show/35656221-a-monk-s-guide-to-a-clean-house-mind",
+   "toBuy": false
   },
   {
    "id": "a-promised-land",
@@ -463,7 +479,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1600357110i/55361205.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "accelerando",
@@ -491,7 +508,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388240687i/17863.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/17863.Accelerando"
+   "goodreads": "https://www.goodreads.com/book/show/17863.Accelerando",
+   "toBuy": false
   },
   {
    "id": "against-the-double-blackmail-refugees-terror-and-other-troubles-with-the-neighbours",
@@ -518,7 +536,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "agile-practice-guide",
@@ -545,7 +564,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1505979940i/36277835.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/36277835"
+   "goodreads": "https://www.goodreads.com/book/show/36277835",
+   "toBuy": false
   },
   {
    "id": "agile-product-management-with-scrum-creating-products-that-customers-love-addison-wesley-signature-series-cohn",
@@ -572,7 +592,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1328346799i/8724461.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/8724461"
+   "goodreads": "https://www.goodreads.com/book/show/8724461",
+   "toBuy": false
   },
   {
    "id": "agile-for-everybody-creating-fast-flexible-and-customer-first-organizations",
@@ -599,7 +620,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1539467301i/42296784.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/42296784"
+   "goodreads": "https://www.goodreads.com/book/show/42296784",
+   "toBuy": false
   },
   {
    "id": "americanah",
@@ -626,7 +648,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "an-african-history-of-africa",
@@ -653,7 +676,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "an-orchestra-of-minorities",
@@ -681,7 +705,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1517039126i/35003282.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/35003282-an-orchestra-of-minorities?ref=nav_sb_ss_1_26"
+   "goodreads": "https://www.goodreads.com/book/show/35003282-an-orchestra-of-minorities?ref=nav_sb_ss_1_26",
+   "toBuy": false
   },
   {
    "id": "animal-farm",
@@ -708,7 +733,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1424037542i/7613.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/7613"
+   "goodreads": "https://www.goodreads.com/book/show/7613",
+   "toBuy": false
   },
   {
    "id": "artemis",
@@ -735,7 +761,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "artificial-intelligence-a-guide-for-thinking-humans",
@@ -763,7 +790,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1608402915i/50374022.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/50374022-artificial-intelligence"
+   "goodreads": "https://www.goodreads.com/book/show/50374022-artificial-intelligence",
+   "toBuy": false
   },
   {
    "id": "artificial-intelligence-michael-wooldridge",
@@ -792,7 +820,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "arzunun-evrimi",
@@ -821,7 +850,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "asya-yollar-himalayalar-ve-tesi",
@@ -848,7 +878,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1465031334i/2992697.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/2992697"
+   "goodreads": "https://www.goodreads.com/book/show/2992697",
+   "toBuy": false
   },
   {
    "id": "atat-rk-kurucu-felsefenin-evrimi",
@@ -875,7 +906,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "atat-rk-bir-milletin-yeniden-do-u-u",
@@ -902,7 +934,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "atlas-of-unexpected-places",
@@ -929,7 +962,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "atomic-habits",
@@ -957,7 +991,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1655988385i/40121378.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/40121378"
+   "goodreads": "https://www.goodreads.com/book/show/40121378",
+   "toBuy": false
   },
   {
    "id": "awkward-silences-and-how-to-prevent-them-25-tactics-to-engage-captivate-and-always-know-what-to-say",
@@ -984,7 +1019,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "a-klamal-notlar-yla-alice-alice-harikalar-diyar-nda-aynan-n-i-inden",
@@ -1012,7 +1048,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1578669812i/50386789.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/50386789-a-klamal-notlar-yla-alice?ref=nav_sb_ss_1_47"
+   "goodreads": "https://www.goodreads.com/book/show/50386789-a-klamal-notlar-yla-alice?ref=nav_sb_ss_1_47",
+   "toBuy": false
   },
   {
    "id": "barfly",
@@ -1039,7 +1076,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1396834246i/130734.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/130734"
+   "goodreads": "https://www.goodreads.com/book/show/130734",
+   "toBuy": false
   },
   {
    "id": "ba-ka-bir-d-nya-m-mk-n-e-er",
@@ -1066,7 +1104,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1472584670i/31748050.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/31748050"
+   "goodreads": "https://www.goodreads.com/book/show/31748050",
+   "toBuy": false
   },
   {
    "id": "ba-kald-ran-i-nsan",
@@ -1093,7 +1132,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327580560i/10306845.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/10306845"
+   "goodreads": "https://www.goodreads.com/book/show/10306845",
+   "toBuy": false
   },
   {
    "id": "ba-kan-babam-z-n-sonbahar",
@@ -1120,7 +1160,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "before-the-west",
@@ -1147,7 +1188,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "benim-h-z-nl-orospular-mmemories-of-my-melancholy-whores",
@@ -1174,7 +1216,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1472122859i/8715354.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/8715354-benim-h-z-nl-orospular-m"
+   "goodreads": "https://www.goodreads.com/book/show/8715354-benim-h-z-nl-orospular-m",
+   "toBuy": false
   },
   {
    "id": "beraber-y-r-d-k-biz-bu-y-llarda",
@@ -1199,7 +1242,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1383480059i/18456274.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/18456274"
+   "goodreads": "https://www.goodreads.com/book/show/18456274",
+   "toBuy": false
   },
   {
    "id": "beraber-y-r-tt-k-biz-bu-yollarda",
@@ -1224,7 +1268,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1423424091i/24875177.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/24875177"
+   "goodreads": "https://www.goodreads.com/book/show/24875177",
+   "toBuy": false
   },
   {
    "id": "between-the-assassinations",
@@ -1249,7 +1294,8 @@
    "isbn13": "9781848871212",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347496048l/6659962.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/6659962"
+   "goodreads": "https://www.goodreads.com/book/show/6659962",
+   "toBuy": false
   },
   {
    "id": "beyaz-kale",
@@ -1276,7 +1322,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "bitmemi-yk-ler",
@@ -1303,7 +1350,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "biz-i-nsanlar",
@@ -1330,7 +1378,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1572556950i/13419379.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/13419379"
+   "goodreads": "https://www.goodreads.com/book/show/13419379",
+   "toBuy": false
   },
   {
    "id": "biz",
@@ -1357,7 +1406,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1403010834i/12028555.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/12028555"
+   "goodreads": "https://www.goodreads.com/book/show/12028555",
+   "toBuy": false
   },
   {
    "id": "bizi-kimlere-b-rak-p-gidiyorsun-t-rk-suriye-ve-filistin-an-lar",
@@ -1384,7 +1434,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1381695409i/18666900.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/18666900"
+   "goodreads": "https://www.goodreads.com/book/show/18666900",
+   "toBuy": false
   },
   {
    "id": "blindness",
@@ -1411,7 +1462,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1742526277i/2526.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/2526"
+   "goodreads": "https://www.goodreads.com/book/show/2526",
+   "toBuy": false
   },
   {
    "id": "bol-var",
@@ -1439,7 +1491,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1442211306i/15802011.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/15802011-bol-var"
+   "goodreads": "https://www.goodreads.com/book/show/15802011-bol-var",
+   "toBuy": false
   },
   {
    "id": "born-a-crime",
@@ -1466,7 +1519,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1473867911i/29780253.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/29780253"
+   "goodreads": "https://www.goodreads.com/book/show/29780253",
+   "toBuy": false
   },
   {
    "id": "bor-i-lk-5000-y-l",
@@ -1493,7 +1547,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "boynunun-etraf-ndaki-ey",
@@ -1520,7 +1575,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1595084564i/43532430.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/43532430"
+   "goodreads": "https://www.goodreads.com/book/show/43532430",
+   "toBuy": false
   },
   {
    "id": "brainjacking",
@@ -1548,7 +1604,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1724006311i/217594318.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "brave-new-words",
@@ -1576,7 +1633,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1694546422i/196848520.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "breakpoint-the-changing-marketplace-for-higher-education",
@@ -1603,7 +1661,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1445189130i/26449589.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/26449589"
+   "goodreads": "https://www.goodreads.com/book/show/26449589",
+   "toBuy": false
   },
   {
    "id": "brief-answers-to-the-big-questions",
@@ -1630,7 +1689,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1541816726i/41551710.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/41551710"
+   "goodreads": "https://www.goodreads.com/book/show/41551710",
+   "toBuy": false
   },
   {
    "id": "broken-april",
@@ -1657,7 +1717,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1328307215i/12227932.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/17902.Broken_April"
+   "goodreads": "https://www.goodreads.com/book/show/17902.Broken_April",
+   "toBuy": false
   },
   {
    "id": "building-and-dwelling",
@@ -1682,7 +1743,8 @@
    "isbn13": "9780713998757",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1520095422l/22711627.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/22711627"
+   "goodreads": "https://www.goodreads.com/book/show/22711627",
+   "toBuy": false
   },
   {
    "id": "busy-idiots-learn-the-brain-science-and-productivity-hacks-to-get-ahead-without-the-stress",
@@ -1709,7 +1771,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "b-y-bozumu-yarat-c-yazarl-k",
@@ -1736,7 +1799,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1321436308i/7605880.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/7605880"
+   "goodreads": "https://www.goodreads.com/book/show/7605880",
+   "toBuy": false
   },
   {
    "id": "b-y-k-portre-b-y-k-s-r",
@@ -1763,7 +1827,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "b-y-kel-inin-g-z-nden-suriye",
@@ -1790,7 +1855,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1625641102i/58507681.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/58507681"
+   "goodreads": "https://www.goodreads.com/book/show/58507681",
+   "toBuy": false
   },
   {
    "id": "caledonian-road",
@@ -1815,7 +1881,8 @@
    "isbn13": "9780571381371",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1734065188l/222532942.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/222532942"
+   "goodreads": "https://www.goodreads.com/book/show/222532942",
+   "toBuy": false
   },
   {
    "id": "career-cheat-codes",
@@ -1842,7 +1909,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "cesur-yeni-d-nya",
@@ -1869,7 +1937,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1448025664i/23256064.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/23256064-cesur-yeni-d-nya"
+   "goodreads": "https://www.goodreads.com/book/show/23256064-cesur-yeni-d-nya",
+   "toBuy": false
   },
   {
    "id": "chapterhouse-dune",
@@ -1898,7 +1967,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1564029233i/44439416.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/44439416-chapterhouse"
+   "goodreads": "https://www.goodreads.com/book/show/44439416-chapterhouse",
+   "toBuy": false
   },
   {
    "id": "childhood",
@@ -1925,7 +1995,8 @@
    "isbn13": "9780241391938",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1788161921i/43685219.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/43685219-childhood"
+   "goodreads": "https://www.goodreads.com/book/show/43685219-childhood",
+   "toBuy": false
   },
   {
    "id": "children-of-dune",
@@ -1952,7 +2023,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1559128214i/46037428.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/46037428-children-of-dune"
+   "goodreads": "https://www.goodreads.com/book/show/46037428-children-of-dune",
+   "toBuy": false
   },
   {
    "id": "choke",
@@ -1979,7 +2051,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1624579622i/29059.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/29059"
+   "goodreads": "https://www.goodreads.com/book/show/29059",
+   "toBuy": false
   },
   {
    "id": "chokepoints",
@@ -2007,7 +2080,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1719014875i/213870122.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "civilization-the-west-and-the-rest",
@@ -2032,7 +2106,8 @@
    "isbn13": "9781846142734",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347777341i/10475421.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/10475421"
+   "goodreads": "https://www.goodreads.com/book/show/10475421",
+   "toBuy": false
   },
   {
    "id": "cloudless",
@@ -2055,7 +2130,8 @@
    "isbn13": "9780241654705",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1722417905l/217019064.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/217019064"
+   "goodreads": "https://www.goodreads.com/book/show/217019064",
+   "toBuy": false
   },
   {
    "id": "coaching-agile-teams-a-companion-for-scrummasters-agile-coaches-and-project-managers-in-transition",
@@ -2082,7 +2158,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1394267095i/8703232.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/8703232"
+   "goodreads": "https://www.goodreads.com/book/show/8703232",
+   "toBuy": false
   },
   {
    "id": "cold-nights-of-childhood",
@@ -2109,7 +2186,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "company-of-one",
@@ -2136,7 +2214,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1519976350i/37570605.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/37570605-company-of-one"
+   "goodreads": "https://www.goodreads.com/book/show/37570605-company-of-one",
+   "toBuy": false
   },
   {
    "id": "complete-robot",
@@ -2163,7 +2242,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1405467461i/50091.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/50091"
+   "goodreads": "https://www.goodreads.com/book/show/50091",
+   "toBuy": false
   },
   {
    "id": "computer-power-and-human-reason",
@@ -2191,7 +2271,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "conflicted",
@@ -2216,7 +2297,8 @@
    "isbn13": "9780571346943",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1600932403l/49198589.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/49198589"
+   "goodreads": "https://www.goodreads.com/book/show/49198589",
+   "toBuy": false
   },
   {
    "id": "conversations-on-love",
@@ -2243,7 +2325,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "daha-yeni-ba-l-yor-gelece-in-d-nyas-nda-esneklik-yak-nsama-a-yap-s-ve-karanl-k-taraf",
@@ -2268,7 +2351,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1571863149i/38352279.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/38352279"
+   "goodreads": "https://www.goodreads.com/book/show/38352279",
+   "toBuy": false
   },
   {
    "id": "daha",
@@ -2297,7 +2381,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1381482568i/18589573.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/18589573"
+   "goodreads": "https://www.goodreads.com/book/show/18589573",
+   "toBuy": false
   },
   {
    "id": "danimarkal-lara-zg-ebeveynlik",
@@ -2325,7 +2410,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1634414338i/58491394.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/58491394"
+   "goodreads": "https://www.goodreads.com/book/show/58491394",
+   "toBuy": false
   },
   {
    "id": "days-at-the-morisaki-bookshop",
@@ -2353,7 +2439,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1697188256l/199629440.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/199629440"
+   "goodreads": "https://www.goodreads.com/book/show/199629440",
+   "toBuy": false
   },
   {
    "id": "da-n-k-zihin-y-ksek-teknoloji-d-nyas-nda-kadim-beyinler",
@@ -2381,7 +2468,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1552490219i/44422781.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/44422781"
+   "goodreads": "https://www.goodreads.com/book/show/44422781",
+   "toBuy": false
   },
   {
    "id": "deception-point",
@@ -2406,7 +2494,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1551277487i/976.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/976"
+   "goodreads": "https://www.goodreads.com/book/show/976",
+   "toBuy": false
   },
   {
    "id": "democracy-eleven-writers-and-leaders-on-what-it-is-and-why-it-matters",
@@ -2445,7 +2534,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": "https://www.goodreads.com/book/show/210356827-democracy"
+   "goodreads": "https://www.goodreads.com/book/show/210356827-democracy",
+   "toBuy": false
   },
   {
    "id": "demokratik-zorbal-k",
@@ -2472,7 +2562,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1596296995i/49231485.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/49231485"
+   "goodreads": "https://www.goodreads.com/book/show/49231485",
+   "toBuy": false
   },
   {
    "id": "dependency",
@@ -2499,7 +2590,8 @@
    "isbn13": "9780241391747",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1788162646i/59725546.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/59725546-dependency"
+   "goodreads": "https://www.goodreads.com/book/show/59725546-dependency",
+   "toBuy": false
   },
   {
    "id": "dijital-yerliler-yeni-nesil-e-itim-modeli",
@@ -2526,7 +2618,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1596977533i/54861542.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/54861542"
+   "goodreads": "https://www.goodreads.com/book/show/54861542",
+   "toBuy": false
   },
   {
    "id": "dinle-k-k-adam",
@@ -2553,7 +2646,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1503846419i/9269143.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/9269143"
+   "goodreads": "https://www.goodreads.com/book/show/9269143",
+   "toBuy": false
   },
   {
    "id": "dinozorlarla-kar-ncalar-n-yk-s",
@@ -2580,7 +2674,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "do-nothing",
@@ -2608,7 +2703,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1566841908l/52668196.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "doing-agile-right-transformation-without-chaos",
@@ -2637,7 +2733,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1573284843i/48737377.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/48737377"
+   "goodreads": "https://www.goodreads.com/book/show/48737377",
+   "toBuy": false
   },
   {
    "id": "dokuzuncu-hariciye-ko-u-u",
@@ -2664,7 +2761,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1585305917i/6482590.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/6482590"
+   "goodreads": "https://www.goodreads.com/book/show/6482590",
+   "toBuy": false
   },
   {
    "id": "don-quixote",
@@ -2691,7 +2789,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1546112331i/3836.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/3836"
+   "goodreads": "https://www.goodreads.com/book/show/3836",
+   "toBuy": false
   },
   {
    "id": "dune-messiah",
@@ -2718,7 +2817,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1577043824i/44492285.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/44492285-dune-messiah"
+   "goodreads": "https://www.goodreads.com/book/show/44492285-dune-messiah",
+   "toBuy": false
   },
   {
    "id": "dune",
@@ -2747,7 +2847,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/I/81GgpMj8ImL._SL1500_.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "d-k-n-dervi",
@@ -2774,7 +2875,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "d-nce-ve-tart-ma-zg-rl-zerine",
@@ -2801,7 +2903,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1554469764i/44790727.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/44790727"
+   "goodreads": "https://www.goodreads.com/book/show/44790727",
+   "toBuy": false
   },
   {
    "id": "economics-a-user-s-guide",
@@ -2828,7 +2931,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1696907054i/142182653.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/142182653-a-pelican-introduction-economics"
+   "goodreads": "https://www.goodreads.com/book/show/142182653-a-pelican-introduction-economics",
+   "toBuy": false
   },
   {
    "id": "educated",
@@ -2855,7 +2959,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "elon-musk-tesla-spacex-and-the-quest-for-a-fantastic-future",
@@ -2882,7 +2987,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1518291452i/25541028.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/25541028"
+   "goodreads": "https://www.goodreads.com/book/show/25541028",
+   "toBuy": false
   },
   {
    "id": "empire-of-ai",
@@ -2910,7 +3016,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "empire",
@@ -2935,7 +3042,8 @@
    "isbn13": "9780141975542",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1360418603l/17343047.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/17343047"
+   "goodreads": "https://www.goodreads.com/book/show/17343047",
+   "toBuy": false
   },
   {
    "id": "erken-kaybedenler",
@@ -2962,7 +3070,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1265318307i/7693998.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/7693998"
+   "goodreads": "https://www.goodreads.com/book/show/7693998",
+   "toBuy": false
   },
   {
    "id": "eski-d-nya-seyahatnamesi",
@@ -2987,7 +3096,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1510709644i/16059835.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/16059835"
+   "goodreads": "https://www.goodreads.com/book/show/16059835",
+   "toBuy": false
   },
   {
    "id": "essays",
@@ -3014,7 +3124,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "essential-scrum-a-practical-guide-to-the-most-popular-agile-process",
@@ -3041,7 +3152,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1384806887i/18742268.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/18742268"
+   "goodreads": "https://www.goodreads.com/book/show/18742268",
+   "toBuy": false
   },
   {
    "id": "everything-i-know-about-love",
@@ -3068,7 +3180,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "everything-is-tuberculosis",
@@ -3096,7 +3209,8 @@
    "isbn13": "9780525426059",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1729825992i/220341389.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/220341389-everything-is-tuberculosis"
+   "goodreads": "https://www.goodreads.com/book/show/220341389-everything-is-tuberculosis",
+   "toBuy": false
   },
   {
    "id": "evidence-based-parenting-from-toddler-to-pre-teen",
@@ -3123,7 +3237,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1705699196i/205652209.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/205652209"
+   "goodreads": "https://www.goodreads.com/book/show/205652209",
+   "toBuy": false
   },
   {
    "id": "e-itim-gen-lik-niversite",
@@ -3150,7 +3265,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1396295517i/21805959.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/21805959"
+   "goodreads": "https://www.goodreads.com/book/show/21805959",
+   "toBuy": false
   },
   {
    "id": "factotum",
@@ -3177,7 +3293,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1672739447i/497199.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/497199"
+   "goodreads": "https://www.goodreads.com/book/show/497199",
+   "toBuy": false
   },
   {
    "id": "fatih-harbiye",
@@ -3204,7 +3321,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1586176931i/6482583.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/6482583"
+   "goodreads": "https://www.goodreads.com/book/show/6482583",
+   "toBuy": false
   },
   {
    "id": "fedailerin-kalesi-alamut",
@@ -3231,7 +3349,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1438300216i/14894462.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/14894462"
+   "goodreads": "https://www.goodreads.com/book/show/14894462",
+   "toBuy": false
   },
   {
    "id": "feel-free",
@@ -3259,7 +3378,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1499085125i/35581653.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/35581653-feel-free"
+   "goodreads": "https://www.goodreads.com/book/show/35581653-feel-free",
+   "toBuy": false
   },
   {
    "id": "feel-good-productivity-how-to-do-more-of-what-matters-to-you",
@@ -3289,7 +3409,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1689704853i/65215684.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/65215684"
+   "goodreads": "https://www.goodreads.com/book/show/65215684",
+   "toBuy": false
   },
   {
    "id": "fight-club-book",
@@ -3316,7 +3437,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1558216416i/36236124.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/36236124"
+   "goodreads": "https://www.goodreads.com/book/show/36236124",
+   "toBuy": false
   },
   {
    "id": "finding-your-people",
@@ -3344,7 +3466,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "fixing-your-scrum-practical-solutions-to-common-scrum-problems",
@@ -3372,7 +3495,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1585152553i/52553902.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/52553902"
+   "goodreads": "https://www.goodreads.com/book/show/52553902",
+   "toBuy": false
   },
   {
    "id": "forgotten-continent",
@@ -3400,7 +3524,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "forward-the-foundation",
@@ -3427,7 +3552,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1430055209i/76679.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/76679"
+   "goodreads": "https://www.goodreads.com/book/show/76679",
+   "toBuy": false
   },
   {
    "id": "foundation-and-earth",
@@ -3454,7 +3580,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "foundation-and-empire",
@@ -3481,7 +3608,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1391454612i/29581.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/29581"
+   "goodreads": "https://www.goodreads.com/book/show/29581",
+   "toBuy": false
   },
   {
    "id": "foundation-s-edge",
@@ -3508,7 +3636,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "foundation",
@@ -3535,7 +3664,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1417900846i/29579.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/29579"
+   "goodreads": "https://www.goodreads.com/book/show/29579",
+   "toBuy": false
   },
   {
    "id": "four-thousand-weeks",
@@ -3564,7 +3694,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1649313831i/58261060.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/58962511-four-thousand-weeks"
+   "goodreads": "https://www.goodreads.com/book/show/58962511-four-thousand-weeks",
+   "toBuy": false
   },
   {
    "id": "frankenstein-in-baghdad",
@@ -3591,7 +3722,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "franny-and-zooey",
@@ -3618,7 +3750,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1439279762i/7871499.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/5113"
+   "goodreads": "https://www.goodreads.com/book/show/5113",
+   "toBuy": false
   },
   {
    "id": "freakonomics",
@@ -3646,7 +3779,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1345493756i/945976.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/945976.Freakonomics"
+   "goodreads": "https://www.goodreads.com/book/show/945976.Freakonomics",
+   "toBuy": false
   },
   {
    "id": "free",
@@ -3674,7 +3808,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1636348840i/58085227.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "freedom-is-a-feast",
@@ -3703,7 +3838,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/I/51Pas0creqL._SL500_.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/230008826-freedom-is-a-feast"
+   "goodreads": "https://www.goodreads.com/book/show/230008826-freedom-is-a-feast",
+   "toBuy": false
   },
   {
    "id": "friendship-skills-for-neurodivergent-adults",
@@ -3730,7 +3866,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "from-savagery-stories",
@@ -3757,7 +3894,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "future-shock",
@@ -3784,7 +3922,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": "https://www.goodreads.com/book/show/2072181"
+   "goodreads": "https://www.goodreads.com/book/show/2072181",
+   "toBuy": false
   },
   {
    "id": "games-people-play-the-psychology-of-human-relationships",
@@ -3811,7 +3950,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "gece-yar-s-treni",
@@ -3836,7 +3976,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "gen-hayli-ki-isel-bir-hikaye",
@@ -3863,7 +4004,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1519068554i/38621056.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/38621056"
+   "goodreads": "https://www.goodreads.com/book/show/38621056",
+   "toBuy": false
   },
   {
    "id": "generations",
@@ -3888,7 +4030,8 @@
    "isbn13": "9781786499721",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1619445722l/57860997.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/57860997"
+   "goodreads": "https://www.goodreads.com/book/show/57860997",
+   "toBuy": false
   },
   {
    "id": "gen-ler-i-in-bat-felsefesi",
@@ -3916,7 +4059,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "getting-along-how-to-work-with-anyone-even-difficult-people",
@@ -3944,7 +4088,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "god-emperor-of-dune",
@@ -3971,7 +4116,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1564025916i/44439415.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/44439415-god-emperor-of-dune"
+   "goodreads": "https://www.goodreads.com/book/show/44439415-god-emperor-of-dune",
+   "toBuy": false
   },
   {
    "id": "good-arguments-what-the-art-of-debating-can-teach-us-about-listening-better-and-disagreeing-well",
@@ -3998,7 +4144,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "good-inside",
@@ -4025,7 +4172,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "great-thinkers",
@@ -4053,7 +4201,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "guns-germs-and-steel-the-fate-of-human-societies",
@@ -4080,7 +4229,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1654004532i/61200997.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/61200997"
+   "goodreads": "https://www.goodreads.com/book/show/61200997",
+   "toBuy": false
   },
   {
    "id": "g-del-escher-bach",
@@ -4108,7 +4258,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "g-n-m-z-t-rk-esiyle-nutuk",
@@ -4136,7 +4287,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1532871583i/40974821.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/40974821"
+   "goodreads": "https://www.goodreads.com/book/show/40974821",
+   "toBuy": false
   },
   {
    "id": "g-zel-ya-am-k-lavuzu-antik-stoac-sevin-sanat",
@@ -4164,7 +4316,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1647886347i/60666907.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/60666907"
+   "goodreads": "https://www.goodreads.com/book/show/60666907",
+   "toBuy": false
   },
   {
    "id": "hbr-s-10-must-reads-on-managing-yourself-with-bonus-article-how-will-you-measure-your-life-by-clayton-m-christensen",
@@ -4192,7 +4345,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1328309938i/10307135.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/10307135"
+   "goodreads": "https://www.goodreads.com/book/show/10307135",
+   "toBuy": false
   },
   {
    "id": "hamnet",
@@ -4221,7 +4375,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1574943819i/43890641.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/43890641-hamnet?from_search=true&from_srp=true&qid=COOYl1JrPE&rank=1"
+   "goodreads": "https://www.goodreads.com/book/show/43890641-hamnet?from_search=true&from_srp=true&qid=COOYl1JrPE&rank=1",
+   "toBuy": false
   },
   {
    "id": "hapishane-defterleri-se-meler",
@@ -4248,7 +4403,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1496422927i/13491349.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/13491349"
+   "goodreads": "https://www.goodreads.com/book/show/13491349",
+   "toBuy": false
   },
   {
    "id": "harry-potter-and-the-chamber-of-secrets",
@@ -4275,7 +4431,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "harry-potter-and-the-deathly-hallows",
@@ -4302,7 +4459,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "harry-potter-and-the-goblet-of-fire",
@@ -4329,7 +4487,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "harry-potter-and-the-half-blood-prince",
@@ -4356,7 +4515,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "harry-potter-and-the-order-of-the-phoenix",
@@ -4383,7 +4543,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "harry-potter-and-the-philosopher-s-stone",
@@ -4410,7 +4571,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "harry-potter-and-the-prisoner-of-azkaban",
@@ -4437,7 +4599,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "hayvan-iftli-i",
@@ -4464,7 +4627,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1444567224i/7174618.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/7174618-hayvan-iftli-i?ac=1&from_search=true&qid=5yDr7yFgS9&rank=1"
+   "goodreads": "https://www.goodreads.com/book/show/7174618-hayvan-iftli-i?ac=1&from_search=true&qid=5yDr7yFgS9&rank=1",
+   "toBuy": false
   },
   {
    "id": "hay-r-demeyi-bilmek",
@@ -4492,7 +4656,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "heart-lamp",
@@ -4519,7 +4684,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "hello-world-being-human-in-the-age-of-algorithms",
@@ -4547,7 +4713,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1552089128i/43726517.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/43726517-hello-world"
+   "goodreads": "https://www.goodreads.com/book/show/43726517-hello-world",
+   "toBuy": false
   },
   {
    "id": "heretics-of-dune",
@@ -4574,7 +4741,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1564027750i/44492287.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/44492287-heretics-of-dune"
+   "goodreads": "https://www.goodreads.com/book/show/44492287-heretics-of-dune",
+   "toBuy": false
   },
   {
    "id": "homeland-elegies",
@@ -4602,7 +4770,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1626949720i/58606721.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/58606721"
+   "goodreads": "https://www.goodreads.com/book/show/58606721",
+   "toBuy": false
   },
   {
    "id": "homelands-a-personal-history-of-europe",
@@ -4629,7 +4798,8 @@
    "isbn13": "9781529925074",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1719413746i/177660291.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/177660291-homelands"
+   "goodreads": "https://www.goodreads.com/book/show/177660291-homelands",
+   "toBuy": false
   },
   {
    "id": "homo-deus-a-history-of-tomorrow",
@@ -4656,7 +4826,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1468760805i/31138556.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/31138556"
+   "goodreads": "https://www.goodreads.com/book/show/31138556",
+   "toBuy": false
   },
   {
    "id": "hooked-how-to-build-habit-forming-products",
@@ -4688,7 +4859,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1407112405i/22668729.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/22668729"
+   "goodreads": "https://www.goodreads.com/book/show/22668729",
+   "toBuy": false
   },
   {
    "id": "how-ai-will-change-your-life-a-futurist-s-guide-to-a-super-smart-world",
@@ -4715,7 +4887,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1718934450i/215061065.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/215061065-how-ai-will-change-your-life"
+   "goodreads": "https://www.goodreads.com/book/show/215061065-how-ai-will-change-your-life",
+   "toBuy": false
   },
   {
    "id": "how-asia-works",
@@ -4743,7 +4916,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1369869888i/16144575.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/16144575-how-asia-works"
+   "goodreads": "https://www.goodreads.com/book/show/16144575-how-asia-works",
+   "toBuy": false
   },
   {
    "id": "how-democracies-die-what-history-reveals-about-our-future",
@@ -4771,7 +4945,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1545694179i/43343616.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/43343616"
+   "goodreads": "https://www.goodreads.com/book/show/43343616",
+   "toBuy": false
   },
   {
    "id": "how-do-you-choose",
@@ -4798,7 +4973,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "how-not-to-die-too-soon",
@@ -4825,7 +5001,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1740386011i/220159280.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/220159280-how-not-to-die-too-soon"
+   "goodreads": "https://www.goodreads.com/book/show/220159280-how-not-to-die-too-soon",
+   "toBuy": false
   },
   {
    "id": "how-not-to-f-ck-up-your-marriage",
@@ -4852,7 +5029,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "how-religion-evolved-and-why-it-endures",
@@ -4879,7 +5057,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "how-to-know-a-person-the-art-of-seeing-others-deeply-and-being-deeply-seen",
@@ -4907,7 +5086,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1698168626l/200597008.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/200597008"
+   "goodreads": "https://www.goodreads.com/book/show/200597008",
+   "toBuy": false
   },
   {
    "id": "how-to-lie-with-statistics",
@@ -4935,7 +5115,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://www.worldofbooks.com/cdn/shop/files/0140136290.jpg?v=1750875429&width=493",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "how-to-love-better-the-path-to-deeper-connection-through-growth-kindness-and-compassion",
@@ -4963,7 +5144,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1734043428i/215100951.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/215100951-how-to-love-better"
+   "goodreads": "https://www.goodreads.com/book/show/215100951-how-to-love-better",
+   "toBuy": false
   },
   {
    "id": "humble-pi-a-comedy-of-maths-errors",
@@ -4988,7 +5170,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1552885037i/39074550.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/39074550"
+   "goodreads": "https://www.goodreads.com/book/show/39074550",
+   "toBuy": false
   },
   {
    "id": "hyperion",
@@ -5015,7 +5198,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/I/51RIKu29fRL._SL500_.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/77566"
+   "goodreads": "https://www.goodreads.com/book/show/77566",
+   "toBuy": false
   },
   {
    "id": "i-am-pilgrim",
@@ -5040,7 +5224,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1403345411i/18144124.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/18144124"
+   "goodreads": "https://www.goodreads.com/book/show/18144124",
+   "toBuy": false
   },
   {
    "id": "i-am-a-strange-loop",
@@ -5068,7 +5253,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "i-robot",
@@ -5095,7 +5281,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1609035271i/41804.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/41804"
+   "goodreads": "https://www.goodreads.com/book/show/41804",
+   "toBuy": false
   },
   {
    "id": "ibis-a-novel",
@@ -5122,7 +5309,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "if-anyone-builds-it-everyone-dies",
@@ -5151,7 +5339,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1752847177i/239028744.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/228646231-if-anyone-builds-it-everyone-dies"
+   "goodreads": "https://www.goodreads.com/book/show/228646231-if-anyone-builds-it-everyone-dies",
+   "toBuy": false
   },
   {
    "id": "in-a-free-state",
@@ -5180,7 +5369,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1433851065i/25693250.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/25693250-in-a-free-state"
+   "goodreads": "https://www.goodreads.com/book/show/25693250-in-a-free-state",
+   "toBuy": false
   },
   {
    "id": "indignity-a-life-reimagined",
@@ -5208,7 +5398,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": "https://www.goodreads.com/book/show/222376548-indignity"
+   "goodreads": "https://www.goodreads.com/book/show/222376548-indignity",
+   "toBuy": false
   },
   {
    "id": "indistractable-how-to-control-your-attention-and-choose-your-life",
@@ -5238,7 +5429,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1559847987i/44595007.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/44595007"
+   "goodreads": "https://www.goodreads.com/book/show/44595007",
+   "toBuy": false
   },
   {
    "id": "intermezzo",
@@ -5265,7 +5457,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "istanbul-memories-and-the-city",
@@ -5290,7 +5483,8 @@
    "isbn13": "9780571218332",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1778863572i/252261996.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/252261996-istanbul"
+   "goodreads": "https://www.goodreads.com/book/show/252261996-istanbul",
+   "toBuy": false
   },
   {
    "id": "it-would-be-night-in-caracas",
@@ -5317,7 +5511,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "jane-eyre",
@@ -5344,7 +5539,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1557343311i/10210.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/10210"
+   "goodreads": "https://www.goodreads.com/book/show/10210",
+   "toBuy": false
   },
   {
    "id": "job-therapy-finding-work-that-works-for-you",
@@ -5371,7 +5567,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "jonathan-livingston-seagull",
@@ -5398,7 +5595,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1432222358i/71728.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/71728"
+   "goodreads": "https://www.goodreads.com/book/show/71728",
+   "toBuy": false
   },
   {
    "id": "kad-ns-z-erkekler",
@@ -5425,7 +5623,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1452714100i/28367520.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/28367520"
+   "goodreads": "https://www.goodreads.com/book/show/28367520",
+   "toBuy": false
   },
   {
    "id": "kairos",
@@ -5450,7 +5649,8 @@
    "isbn13": "9781783786138",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1769190032l/247013642.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/247013642"
+   "goodreads": "https://www.goodreads.com/book/show/247013642",
+   "toBuy": false
   },
   {
    "id": "kaptan-yeme-e-kt-ve-tayfalar-gemiyi-ele-ge-irdi",
@@ -5477,7 +5677,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1504552186i/15788435.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/15788435"
+   "goodreads": "https://www.goodreads.com/book/show/15788435",
+   "toBuy": false
   },
   {
    "id": "kar",
@@ -5504,7 +5705,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1427622832i/1933651.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/1933651.Kar"
+   "goodreads": "https://www.goodreads.com/book/show/1933651.Kar",
+   "toBuy": false
   },
   {
    "id": "kara-kitap",
@@ -5533,7 +5735,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1430092897i/25434478.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/41054332"
+   "goodreads": "https://www.goodreads.com/book/show/41054332",
+   "toBuy": false
   },
   {
    "id": "karanl-k-orman",
@@ -5560,7 +5763,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "katabasis",
@@ -5587,7 +5791,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "ka-rd-klar-m-z-ya-anmam-hayata-vg",
@@ -5614,7 +5819,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1441653411i/26245937.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/26245937"
+   "goodreads": "https://www.goodreads.com/book/show/26245937",
+   "toBuy": false
   },
   {
    "id": "ko-masayd-m-yazamazd-m",
@@ -5641,7 +5847,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "kriton-ya-da-g-rev-st-ne",
@@ -5668,7 +5875,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1557775799i/45014921.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/45014921"
+   "goodreads": "https://www.goodreads.com/book/show/45014921",
+   "toBuy": false
   },
   {
    "id": "kucakla-man-n-kitab",
@@ -5695,7 +5903,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "ku-c-u-k-s-eylerin-tanr-s",
@@ -5722,7 +5931,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1602062995i/11051151.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/11051151"
+   "goodreads": "https://www.goodreads.com/book/show/11051151",
+   "toBuy": false
   },
   {
    "id": "k-rtler",
@@ -5749,7 +5959,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1415734881i/265677.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/265677"
+   "goodreads": "https://www.goodreads.com/book/show/265677",
+   "toBuy": false
   },
   {
    "id": "k-sa-d-nya-tarihi",
@@ -5776,7 +5987,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "lean-learning",
@@ -5804,7 +6016,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1737294324i/220161159.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/220161159-lean-learning"
+   "goodreads": "https://www.goodreads.com/book/show/220161159-lean-learning",
+   "toBuy": false
   },
   {
    "id": "life-3-0",
@@ -5833,7 +6046,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1503961448i/36141600.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/34272565-life-3-0?ref=nav_sb_ss_1_8"
+   "goodreads": "https://www.goodreads.com/book/show/34272565-life-3-0?ref=nav_sb_ss_1_8",
+   "toBuy": false
   },
   {
    "id": "life-at-the-speed-of-play",
@@ -5860,7 +6074,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "life-the-universe-and-everything",
@@ -5887,7 +6102,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "little-bosses-everywhere",
@@ -5915,7 +6131,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "lizbon-ku-atmas-n-n-tarihi",
@@ -5942,7 +6159,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "lost-connections",
@@ -5971,7 +6189,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1631416785i/34921573.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/34921573-lost-connections?ref=nav_sb_ss_1_16"
+   "goodreads": "https://www.goodreads.com/book/show/34921573-lost-connections?ref=nav_sb_ss_1_16",
+   "toBuy": false
   },
   {
    "id": "love-machines-how-artificial-intelligence-is-transforming-our-relationships",
@@ -5999,7 +6218,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1761338969i/243159695.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/243159695-love-machines"
+   "goodreads": "https://www.goodreads.com/book/show/243159695-love-machines",
+   "toBuy": false
   },
   {
    "id": "love-in-the-big-city",
@@ -6024,7 +6244,8 @@
    "isbn13": "9781911284659",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1627907641l/56918103.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/56918103"
+   "goodreads": "https://www.goodreads.com/book/show/56918103",
+   "toBuy": false
   },
   {
    "id": "lunch-with-the-ft-2",
@@ -6049,7 +6270,8 @@
    "isbn13": "9780241400685",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1566053498l/44564934.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/44564934"
+   "goodreads": "https://www.goodreads.com/book/show/44564934",
+   "toBuy": false
   },
   {
    "id": "machines-of-loving-grace",
@@ -6076,7 +6298,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "make-it-clear",
@@ -6103,7 +6326,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "making-work-visible",
@@ -6131,7 +6355,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1508699316i/36458712.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/36458712-making-work-visible?ref=nav_sb_ss_1_19"
+   "goodreads": "https://www.goodreads.com/book/show/36458712-making-work-visible?ref=nav_sb_ss_1_19",
+   "toBuy": false
   },
   {
    "id": "manifest",
@@ -6158,7 +6383,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "mapping-ideology",
@@ -6185,7 +6411,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "matematiksel-i-mha-silahlar-b-y-k-veri-e-itsizli-i-nas-l-art-r-p-demokrasiyi-tehdit-ediyor",
@@ -6212,7 +6439,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1610559290i/54768598.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/54768598"
+   "goodreads": "https://www.goodreads.com/book/show/54768598",
+   "toBuy": false
   },
   {
    "id": "measure-what-matters",
@@ -6241,7 +6469,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1521104315i/39286958.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/39286958-measure-what-matters"
+   "goodreads": "https://www.goodreads.com/book/show/39286958-measure-what-matters",
+   "toBuy": false
   },
   {
    "id": "medeniyetler-at-mas",
@@ -6268,7 +6497,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1324464805i/13271906.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/13271906"
+   "goodreads": "https://www.goodreads.com/book/show/13271906",
+   "toBuy": false
   },
   {
    "id": "meditations",
@@ -6296,7 +6526,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "memleket-hik-yeleri",
@@ -6323,7 +6554,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "meselenin-z",
@@ -6350,7 +6582,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "midnight-s-children",
@@ -6379,7 +6612,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1631529536i/58987600.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/14836"
+   "goodreads": "https://www.goodreads.com/book/show/14836",
+   "toBuy": false
   },
   {
    "id": "million-dollar-weekend-the-surprisingly-simple-way-to-launch-a-7-figure-business-in-48-hours",
@@ -6408,7 +6642,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1698077904i/147924772.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/147924772"
+   "goodreads": "https://www.goodreads.com/book/show/147924772",
+   "toBuy": false
   },
   {
    "id": "modern-d-nyan-n-sorunlar-kar-s-nda-antropoloji",
@@ -6435,7 +6670,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "moral-ai-and-how-we-get-there",
@@ -6463,7 +6699,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1719435132i/152054491.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/152054491-moral-ai"
+   "goodreads": "https://www.goodreads.com/book/show/152054491-moral-ai",
+   "toBuy": false
   },
   {
    "id": "mo-ol-kurdu",
@@ -6490,7 +6727,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1368186563i/17906005.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/17906005"
+   "goodreads": "https://www.goodreads.com/book/show/17906005",
+   "toBuy": false
   },
   {
    "id": "mr-salary",
@@ -6517,7 +6755,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "mr-loverman",
@@ -6544,7 +6783,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "mutlu-olma-sanat",
@@ -6571,7 +6811,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1595711242i/49688928.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/49688928"
+   "goodreads": "https://www.goodreads.com/book/show/49688928",
+   "toBuy": false
   },
   {
    "id": "mutluluk-yolu",
@@ -6598,7 +6839,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1586280521i/15752565.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/15752565"
+   "goodreads": "https://www.goodreads.com/book/show/15752565",
+   "toBuy": false
   },
   {
    "id": "m-zraklar-m-zraklar-t-fekler-t-fekler",
@@ -6626,7 +6868,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1454705914i/28522470.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/28522470"
+   "goodreads": "https://www.goodreads.com/book/show/28522470",
+   "toBuy": false
   },
   {
    "id": "nas-l-s-rad-olunur-i-nsanlar-ola-an-st-k-lan-al-kanl-klar",
@@ -6653,7 +6896,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1741531792i/207614416.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/207614416"
+   "goodreads": "https://www.goodreads.com/book/show/207614416",
+   "toBuy": false
   },
   {
    "id": "neuromancer",
@@ -6682,7 +6926,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1752514552i/6088007._SY180_.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/6088007-neuromancer"
+   "goodreads": "https://www.goodreads.com/book/show/6088007-neuromancer",
+   "toBuy": false
   },
   {
    "id": "neva-bulvar",
@@ -6709,7 +6954,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1596822886i/54844978.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/54844978"
+   "goodreads": "https://www.goodreads.com/book/show/54844978",
+   "toBuy": false
   },
   {
    "id": "never-let-me-go",
@@ -6736,7 +6982,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "new-turkish-republic-turkey-as-a-pivotal-state-in-the-muslim-world",
@@ -6763,7 +7010,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1578239331i/50282625.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/2184516"
+   "goodreads": "https://www.goodreads.com/book/show/2184516",
+   "toBuy": false
   },
   {
    "id": "nexus",
@@ -6792,7 +7040,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1709986452i/204927599.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/204927599"
+   "goodreads": "https://www.goodreads.com/book/show/204927599",
+   "toBuy": false
   },
   {
    "id": "no-one-writes-to-the-colonel",
@@ -6819,7 +7068,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": "https://www.goodreads.com/book/show/8741.No_One_Writes_to_the_Colonel"
+   "goodreads": "https://www.goodreads.com/book/show/8741.No_One_Writes_to_the_Colonel",
+   "toBuy": false
   },
   {
    "id": "nobody-leaves",
@@ -6846,7 +7096,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "nocturnes",
@@ -6873,7 +7124,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "notes-of-a-dirty-old-man",
@@ -6900,7 +7152,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1678698525i/38502.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/38502"
+   "goodreads": "https://www.goodreads.com/book/show/38502",
+   "toBuy": false
   },
   {
    "id": "notes-on-nationalism",
@@ -6927,7 +7180,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "nudge",
@@ -6953,7 +7207,8 @@
    "isbn13": "9780241552100",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630599410i/58084975.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/58084975-nudge"
+   "goodreads": "https://www.goodreads.com/book/show/58084975-nudge",
+   "toBuy": false
   },
   {
    "id": "odysseia",
@@ -6980,7 +7235,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "okyanuslar-tesine-yolculuk",
@@ -7005,7 +7261,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1352982776i/16091034.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/16091034"
+   "goodreads": "https://www.goodreads.com/book/show/16091034",
+   "toBuy": false
   },
   {
    "id": "on-bir-dakika",
@@ -7032,7 +7289,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1309975522i/3263559.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/3263559"
+   "goodreads": "https://www.goodreads.com/book/show/3263559",
+   "toBuy": false
   },
   {
    "id": "on-china",
@@ -7059,7 +7317,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "one-hundred-years-of-solitude",
@@ -7086,7 +7345,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327881361i/320.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/320"
+   "goodreads": "https://www.goodreads.com/book/show/320",
+   "toBuy": false
   },
   {
    "id": "only-humans-need-apply-winners-and-losers-in-the-age-of-smart-machines",
@@ -7115,7 +7375,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "open-veins-of-latin-america-five-centuries-of-the-pillage-of-a-continent",
@@ -7144,7 +7405,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1413515169i/187149.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/187149"
+   "goodreads": "https://www.goodreads.com/book/show/187149",
+   "toBuy": false
   },
   {
    "id": "open",
@@ -7172,7 +7434,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "orbital",
@@ -7201,7 +7464,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1682375874i/123136728.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/123136728-orbital?ref=nav_sb_ss_1_7"
+   "goodreads": "https://www.goodreads.com/book/show/123136728-orbital?ref=nav_sb_ss_1_7",
+   "toBuy": false
   },
   {
    "id": "other-colors",
@@ -7228,7 +7492,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1339959174i/1048339.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/2496111"
+   "goodreads": "https://www.goodreads.com/book/show/2496111",
+   "toBuy": false
   },
   {
    "id": "parenting-the-first-twelve-years",
@@ -7257,7 +7522,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "pazartesi-cumartesiden-ba-lar",
@@ -7285,7 +7551,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "pebble-in-the-sky",
@@ -7312,7 +7579,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "perfume-the-story-of-a-murderer",
@@ -7339,7 +7607,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1365739628i/1232658.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/2897"
+   "goodreads": "https://www.goodreads.com/book/show/2897",
+   "toBuy": false
   },
   {
    "id": "personal-kanban-mapping-work-navigating-life",
@@ -7367,7 +7636,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1394309085i/10802346.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/10802346"
+   "goodreads": "https://www.goodreads.com/book/show/10802346",
+   "toBuy": false
   },
   {
    "id": "ping",
@@ -7395,7 +7665,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1719020952i/214152124.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/214152124"
+   "goodreads": "https://www.goodreads.com/book/show/214152124",
+   "toBuy": false
   },
   {
    "id": "politics-on-the-edge",
@@ -7424,7 +7695,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1714442841i/212342565.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/212342565"
+   "goodreads": "https://www.goodreads.com/book/show/212342565",
+   "toBuy": false
   },
   {
    "id": "post-office",
@@ -7451,7 +7723,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1555887577i/40409718.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/40409718"
+   "goodreads": "https://www.goodreads.com/book/show/40409718",
+   "toBuy": false
   },
   {
    "id": "power-and-progress",
@@ -7480,7 +7753,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1677904470i/74871480.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/62315566-power-and-progress"
+   "goodreads": "https://www.goodreads.com/book/show/62315566-power-and-progress",
+   "toBuy": false
   },
   {
    "id": "powerful-tools-to-transform-your-thinking",
@@ -7507,7 +7781,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347659584i/829615.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/829615.De_Bono_s_Thinking_Course_new_edition_?from_search=true&from_srp=true&qid=JlJgmKW3lD&rank=5"
+   "goodreads": "https://www.goodreads.com/book/show/829615.De_Bono_s_Thinking_Course_new_edition_?from_search=true&from_srp=true&qid=JlJgmKW3lD&rank=5",
+   "toBuy": false
   },
   {
    "id": "prelude-to-foundation",
@@ -7534,7 +7809,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1357162289i/16129883.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/16129883"
+   "goodreads": "https://www.goodreads.com/book/show/16129883",
+   "toBuy": false
   },
   {
    "id": "prisoners-of-geography",
@@ -7562,7 +7838,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1432827094i/25135194.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/25135194"
+   "goodreads": "https://www.goodreads.com/book/show/25135194",
+   "toBuy": false
   },
   {
    "id": "product-management-in-practice-a-practical-tactical-guide-for-your-first-day-and-every-day-after",
@@ -7589,7 +7866,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1653319660i/61153453.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/61153453"
+   "goodreads": "https://www.goodreads.com/book/show/61153453",
+   "toBuy": false
   },
   {
    "id": "product-roadmaps-relaunched-how-to-set-direction-while-embracing-uncertainty",
@@ -7619,7 +7897,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1509420536i/36507075.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/36507075"
+   "goodreads": "https://www.goodreads.com/book/show/36507075",
+   "toBuy": false
   },
   {
    "id": "profit-over-people-neoliberalism-and-global-order",
@@ -7646,7 +7925,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1386924256i/62659.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/62659"
+   "goodreads": "https://www.goodreads.com/book/show/62659",
+   "toBuy": false
   },
   {
    "id": "progress-ten-reasons-to-look-forward-to-the-future",
@@ -7674,7 +7954,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "project-hail-mary",
@@ -7703,7 +7984,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1764703833i/54493401.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/54493401"
+   "goodreads": "https://www.goodreads.com/book/show/54493401",
+   "toBuy": false
   },
   {
    "id": "prophet-song",
@@ -7732,7 +8014,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1689541792i/158875813.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/158875813-prophet-song?ref=nav_sb_ss_1_12"
+   "goodreads": "https://www.goodreads.com/book/show/158875813-prophet-song?ref=nav_sb_ss_1_12",
+   "toBuy": false
   },
   {
    "id": "p-rdikkat",
@@ -7759,7 +8042,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "rational-choice-and-democratic-government-a-sociological-approach",
@@ -7786,7 +8070,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "read-write-own-building-the-next-era-of-the-internet",
@@ -7813,7 +8098,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "redesigning-ai",
@@ -7841,7 +8127,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630415947i/58090304.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/58090304"
+   "goodreads": "https://www.goodreads.com/book/show/58090304",
+   "toBuy": false
   },
   {
    "id": "reset-how-to-change-what-s-not-working",
@@ -7869,7 +8156,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "rewire",
@@ -7897,7 +8185,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "roadside-picnic",
@@ -7924,7 +8213,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": "https://www.goodreads.com/book/show/17158490-roadside-picnic"
+   "goodreads": "https://www.goodreads.com/book/show/17158490-roadside-picnic",
+   "toBuy": false
   },
   {
    "id": "robot-dreams",
@@ -7951,7 +8241,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "robot-visions",
@@ -7978,7 +8269,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "robotlar-n-y-kseli-i-yapay-zeka-ve-i-siz-bir-gelecek-tehlikesi",
@@ -8005,7 +8297,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1526988931i/40177542.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/40177542"
+   "goodreads": "https://www.goodreads.com/book/show/40177542",
+   "toBuy": false
   },
   {
    "id": "robots-and-empire",
@@ -8032,7 +8325,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1659946439i/76688.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/76688"
+   "goodreads": "https://www.goodreads.com/book/show/76688",
+   "toBuy": false
   },
   {
    "id": "rule-of-the-robots",
@@ -8060,7 +8354,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "run-with-the-hunted-a-charles-bukowski-reader",
@@ -8087,7 +8382,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1407707361i/50452.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/50452"
+   "goodreads": "https://www.goodreads.com/book/show/50452",
+   "toBuy": false
   },
   {
    "id": "saf-bir-y-rek",
@@ -8114,7 +8410,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1552722813i/44441095.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/44441095"
+   "goodreads": "https://www.goodreads.com/book/show/44441095",
+   "toBuy": false
   },
   {
    "id": "sahilde-kafka",
@@ -8141,7 +8438,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "sanma-ki-yaln-zs-n",
@@ -8168,7 +8466,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1524227447i/39834567.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/39834567"
+   "goodreads": "https://www.goodreads.com/book/show/39834567",
+   "toBuy": false
   },
   {
    "id": "sapiens-a-brief-history-of-humankind",
@@ -8195,7 +8494,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1703329310i/23692271.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/23692271"
+   "goodreads": "https://www.goodreads.com/book/show/23692271",
+   "toBuy": false
   },
   {
    "id": "scrum-the-art-of-doing-twice-the-work-in-half-the-time",
@@ -8222,7 +8522,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1443815657i/26853963.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/26853963"
+   "goodreads": "https://www.goodreads.com/book/show/26853963",
+   "toBuy": false
   },
   {
    "id": "second-foundation",
@@ -8249,7 +8550,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1661015922i/29580.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/29580"
+   "goodreads": "https://www.goodreads.com/book/show/29580",
+   "toBuy": false
   },
   {
    "id": "seeing-things-as-they-are",
@@ -8276,7 +8578,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "sefiller",
@@ -8303,7 +8606,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1387208152i/18656483.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/18656483-sefiller"
+   "goodreads": "https://www.goodreads.com/book/show/18656483-sefiller",
+   "toBuy": false
   },
   {
    "id": "semerkant",
@@ -8330,7 +8634,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1606910058i/6772939.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/6772939"
+   "goodreads": "https://www.goodreads.com/book/show/6772939",
+   "toBuy": false
   },
   {
    "id": "seven-pillars-of-wisdom",
@@ -8357,7 +8662,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "seven-secrets-of-spontaneous-storytelling",
@@ -8384,7 +8690,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "seven-voices",
@@ -8411,7 +8718,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "sevgili-ars-z-o-lu-m",
@@ -8436,7 +8744,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": "https://www.goodreads.com/book/show/42929592"
+   "goodreads": "https://www.goodreads.com/book/show/42929592",
+   "toBuy": false
   },
   {
    "id": "seviyordum-sizi-se-me-iirler",
@@ -8463,7 +8772,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1315511258i/12558782.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/12558782"
+   "goodreads": "https://www.goodreads.com/book/show/12558782",
+   "toBuy": false
   },
   {
    "id": "shah-of-shahs",
@@ -8491,7 +8801,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1407710588i/59661.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "siber-g-venlik",
@@ -8518,7 +8829,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1584654112i/52509996.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/52509996"
+   "goodreads": "https://www.goodreads.com/book/show/52509996",
+   "toBuy": false
   },
   {
    "id": "siddharta",
@@ -8546,7 +8858,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1743335964i/4986731.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/42639871"
+   "goodreads": "https://www.goodreads.com/book/show/42639871",
+   "toBuy": false
   },
   {
    "id": "silmarillion-i-thaki",
@@ -8573,7 +8886,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "simon-bolivar",
@@ -8604,7 +8918,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/I/51UFjhPgdWL._SL500_.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/15802011-bol-var"
+   "goodreads": "https://www.goodreads.com/book/show/15802011-bol-var",
+   "toBuy": false
   },
   {
    "id": "simpat-a",
@@ -8631,7 +8946,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "siyasal-g-vde",
@@ -8658,7 +8974,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1608553282i/56357900.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/56357900"
+   "goodreads": "https://www.goodreads.com/book/show/56357900",
+   "toBuy": false
   },
   {
    "id": "slow-horses-book",
@@ -8683,7 +9000,8 @@
    "isbn13": "9781473641105",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1470118335l/31316618.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/31316618"
+   "goodreads": "https://www.goodreads.com/book/show/31316618",
+   "toBuy": false
   },
   {
    "id": "slow-productivity",
@@ -8712,7 +9030,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1692883158i/197773418.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/197773418-slow-productivity?ref=nav_sb_ss_1_17"
+   "goodreads": "https://www.goodreads.com/book/show/197773418-slow-productivity?ref=nav_sb_ss_1_17",
+   "toBuy": false
   },
   {
    "id": "small-talk-how-to-start-a-conversation-truly-connect-with-others-and-make-a-killer-first-impression",
@@ -8739,7 +9058,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "social-skills-handbook-practical-activities-for-social-communication",
@@ -8766,7 +9086,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "sofie-nin-d-nyas",
@@ -8793,7 +9114,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1323262222i/7117523.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/7117523"
+   "goodreads": "https://www.goodreads.com/book/show/7117523",
+   "toBuy": false
   },
   {
    "id": "sokaktaki-adam",
@@ -8820,7 +9142,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1435192163i/16457988.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/16457988"
+   "goodreads": "https://www.goodreads.com/book/show/16457988",
+   "toBuy": false
   },
   {
    "id": "source-code-my-beginnings",
@@ -8847,7 +9170,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "start-with-why-how-great-leaders-inspire-everyone-to-take-action",
@@ -8874,7 +9198,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1360936414i/7108725.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/7108725"
+   "goodreads": "https://www.goodreads.com/book/show/7108725",
+   "toBuy": false
   },
   {
    "id": "stolen-focus-why-you-can-t-pay-attention-and-how-to-think-deeply-again",
@@ -8904,7 +9229,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1644109349i/60314371.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/60314371"
+   "goodreads": "https://www.goodreads.com/book/show/60314371",
+   "toBuy": false
   },
   {
    "id": "superagency",
@@ -8932,7 +9258,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1720891057i/216336470.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "supercommunicators",
@@ -8960,7 +9287,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1702893819i/157981748.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "superintelligence",
@@ -8987,7 +9315,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "taboo-hannah-ferguson",
@@ -9015,7 +9344,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "tales-of-ordinary-madness",
@@ -9040,7 +9370,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1742584438i/3038403.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/3038403-tales-of-ordinary-madness"
+   "goodreads": "https://www.goodreads.com/book/show/3038403-tales-of-ordinary-madness",
+   "toBuy": false
   },
   {
    "id": "talk-like-ted",
@@ -9068,7 +9399,8 @@
    "isbn13": "9781250041128",
    "isbn": "1250041120",
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1396823321i/17910144.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/17910144-talk-like-ted"
+   "goodreads": "https://www.goodreads.com/book/show/17910144-talk-like-ted",
+   "toBuy": false
   },
   {
    "id": "tanr-lar-n-tohumu",
@@ -9095,7 +9427,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "tarihin-sonu-ve-son-i-nsan",
@@ -9122,7 +9455,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1333961876i/13588905.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/13588905"
+   "goodreads": "https://www.goodreads.com/book/show/13588905",
+   "toBuy": false
   },
   {
    "id": "tarikat-siyaset-ticaret",
@@ -9149,7 +9483,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1569782446l/49949788.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/49949788"
+   "goodreads": "https://www.goodreads.com/book/show/49949788",
+   "toBuy": false
   },
   {
    "id": "tatl-gelir-ya-amayana-sava",
@@ -9176,7 +9511,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1595675528i/54668729.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/54668729"
+   "goodreads": "https://www.goodreads.com/book/show/54668729",
+   "toBuy": false
   },
   {
    "id": "technology-is-not-the-problem",
@@ -9205,7 +9541,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1718895703i/208939915.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/208939915-technology-is-not-the-problem?ac=1&from_search=true&qid=vwSobGLyQI&rank=1"
+   "goodreads": "https://www.goodreads.com/book/show/208939915-technology-is-not-the-problem?ac=1&from_search=true&qid=vwSobGLyQI&rank=1",
+   "toBuy": false
   },
   {
    "id": "tell-your-story",
@@ -9232,7 +9569,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "testosteron",
@@ -9261,7 +9599,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-adventures-of-sherlock-holmes",
@@ -9289,7 +9628,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1181762869i/1190543.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/1190543.The_Adventures_of_Sherlock_Holmes"
+   "goodreads": "https://www.goodreads.com/book/show/1190543.The_Adventures_of_Sherlock_Holmes",
+   "toBuy": false
   },
   {
    "id": "the-alchemist",
@@ -9316,7 +9656,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1483412266i/865.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/865"
+   "goodreads": "https://www.goodreads.com/book/show/865",
+   "toBuy": false
   },
   {
    "id": "the-annotated-lolita",
@@ -9343,7 +9684,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-anthropologists",
@@ -9372,7 +9714,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1702650641i/195391751.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/195391751-the-anthropologists?ac=1&from_search=true&qid=p4fV8aQt5B&rank=1"
+   "goodreads": "https://www.goodreads.com/book/show/195391751-the-anthropologists?ac=1&from_search=true&qid=p4fV8aQt5B&rank=1",
+   "toBuy": false
   },
   {
    "id": "the-architecture-of-happiness",
@@ -9397,7 +9740,8 @@
    "isbn13": "9780241970058",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1462152147l/23035985.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/23035985"
+   "goodreads": "https://www.goodreads.com/book/show/23035985",
+   "toBuy": false
   },
   {
    "id": "the-art-of-agile-product-ownership-a-guide-for-product-managers-business-analysts-and-entrepreneurs",
@@ -9424,7 +9768,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1570543855l/52648540.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/52648540"
+   "goodreads": "https://www.goodreads.com/book/show/52648540",
+   "toBuy": false
   },
   {
    "id": "the-art-of-bitfulness-keeping-calm-in-the-digital-world",
@@ -9452,7 +9797,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1642523716i/60154080.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/60154080-the-art-of-bitfulness"
+   "goodreads": "https://www.goodreads.com/book/show/60154080-the-art-of-bitfulness",
+   "toBuy": false
   },
   {
    "id": "the-art-of-frugal-hedonism",
@@ -9480,7 +9826,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-art-of-statistics-learning-from-data",
@@ -9507,7 +9854,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1739284757i/39813845.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/39813845-the-art-of-statistics"
+   "goodreads": "https://www.goodreads.com/book/show/39813845-the-art-of-statistics",
+   "toBuy": false
   },
   {
    "id": "the-battle-of-venezuela",
@@ -9532,7 +9880,8 @@
    "isbn13": "9781899365623",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1662446985l/6850762.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/6850762"
+   "goodreads": "https://www.goodreads.com/book/show/6850762",
+   "toBuy": false
   },
   {
    "id": "the-book-you-wish-your-parents-had-read",
@@ -9559,7 +9908,8 @@
    "isbn13": "9780241251027",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1606103551i/49151714.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/49151714-the-book-you-wish-your-parents-had-read-and-your-children-will-be-glad"
+   "goodreads": "https://www.goodreads.com/book/show/49151714-the-book-you-wish-your-parents-had-read-and-your-children-will-be-glad",
+   "toBuy": false
   },
   {
    "id": "the-capitalist-manifesto",
@@ -9587,7 +9937,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-catcher-in-the-rye",
@@ -9614,7 +9965,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1398034300i/5107.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/5107"
+   "goodreads": "https://www.goodreads.com/book/show/5107",
+   "toBuy": false
   },
   {
    "id": "the-caves-of-steel",
@@ -9641,7 +9993,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1335782224i/41811.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/41811"
+   "goodreads": "https://www.goodreads.com/book/show/41811",
+   "toBuy": false
   },
   {
    "id": "the-circle",
@@ -9669,7 +10022,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-code-breaker",
@@ -9697,7 +10051,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1610894755i/54968118.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/54968118-the-code-breaker?ref=nav_sb_ss_1_16"
+   "goodreads": "https://www.goodreads.com/book/show/54968118-the-code-breaker?ref=nav_sb_ss_1_16",
+   "toBuy": false
   },
   {
    "id": "the-coming-wave-ai-power-and-our-future-the-instant-sunday-times-bestseller-from-the-ultimate-ai-insider",
@@ -9727,7 +10082,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1697297946l/199737925.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/199737925"
+   "goodreads": "https://www.goodreads.com/book/show/199737925",
+   "toBuy": false
   },
   {
    "id": "the-communication-book",
@@ -9756,7 +10112,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1524171011i/36325705.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/39722303-the-communication-book"
+   "goodreads": "https://www.goodreads.com/book/show/39722303-the-communication-book",
+   "toBuy": false
   },
   {
    "id": "the-currents-of-space",
@@ -9783,7 +10140,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-da-vinci-code",
@@ -9808,7 +10166,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1720313229i/968.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/968"
+   "goodreads": "https://www.goodreads.com/book/show/968",
+   "toBuy": false
   },
   {
    "id": "the-dangers-of-smoking-in-bed",
@@ -9835,7 +10194,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-divorce-of-nations",
@@ -9862,7 +10222,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-domesticated-brain-a-pelican-introduction-pelican-books",
@@ -9889,7 +10250,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-extended-selfish-gene",
@@ -9916,7 +10278,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1550733215i/29780118.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/29780118-the-extended-selfish-gene?ref=nav_sb_ss_1_25"
+   "goodreads": "https://www.goodreads.com/book/show/29780118-the-extended-selfish-gene?ref=nav_sb_ss_1_25",
+   "toBuy": false
   },
   {
    "id": "the-future-of-the-professions",
@@ -9945,7 +10308,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1454238186i/23462787.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/23462787-the-future-of-the-professions"
+   "goodreads": "https://www.goodreads.com/book/show/23462787-the-future-of-the-professions",
+   "toBuy": false
   },
   {
    "id": "the-general-in-his-labyrinth",
@@ -9972,7 +10336,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-god-delusion-a-study-of-religious-belief-and-skepticism",
@@ -9999,7 +10364,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1347220693i/14743.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/14743"
+   "goodreads": "https://www.goodreads.com/book/show/14743",
+   "toBuy": false
   },
   {
    "id": "the-gods-themselves",
@@ -10026,7 +10392,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-good-enough-parent",
@@ -10053,7 +10420,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-grapes-of-wrath",
@@ -10080,7 +10448,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1375670575i/18114322.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/18114322"
+   "goodreads": "https://www.goodreads.com/book/show/18114322",
+   "toBuy": false
   },
   {
    "id": "the-great-mental-models-volume-4-economics-and-art",
@@ -10109,7 +10478,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-hitchhiker-s-guide-to-the-galaxy",
@@ -10137,7 +10507,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/I/51gSJR1+82L._SL500_.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/53405613-the-hitchhiker-s-guide-to-the-galaxy"
+   "goodreads": "https://www.goodreads.com/book/show/53405613-the-hitchhiker-s-guide-to-the-galaxy",
+   "toBuy": false
   },
   {
    "id": "the-hobbit-illustrated-by-the-author",
@@ -10164,7 +10535,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-horrors-and-absurdities-of-religion",
@@ -10192,7 +10564,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-human-use-of-human-beings",
@@ -10220,7 +10593,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-idiot-elif-batuman",
@@ -10247,7 +10621,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1474782288i/30962053.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/30962053-the-idiot"
+   "goodreads": "https://www.goodreads.com/book/show/30962053-the-idiot",
+   "toBuy": false
   },
   {
    "id": "the-impossible-fortune",
@@ -10272,7 +10647,8 @@
    "isbn13": "9780241743980",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1752699283l/221397017.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/221397017"
+   "goodreads": "https://www.goodreads.com/book/show/221397017",
+   "toBuy": false
   },
   {
    "id": "the-infinity-machine",
@@ -10301,7 +10677,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1759148143i/241434373.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/241434373-the-infinity-machine"
+   "goodreads": "https://www.goodreads.com/book/show/241434373-the-infinity-machine",
+   "toBuy": false
   },
   {
    "id": "the-invisible-touch-the-four-keys-to-modern-marketing",
@@ -10328,7 +10705,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1437920445i/984152.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/984152"
+   "goodreads": "https://www.goodreads.com/book/show/984152",
+   "toBuy": false
   },
   {
    "id": "the-island-of-missing-trees",
@@ -10357,7 +10735,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1620048257i/56587382.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/61223186-the-island-of-missing-trees"
+   "goodreads": "https://www.goodreads.com/book/show/61223186-the-island-of-missing-trees",
+   "toBuy": false
   },
   {
    "id": "the-last-temptation-of-christ",
@@ -10384,7 +10763,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1661919572i/62201435.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/62201435"
+   "goodreads": "https://www.goodreads.com/book/show/62201435",
+   "toBuy": false
   },
   {
    "id": "the-latin-americans-their-love-hate-relationship-with-the-united-states",
@@ -10411,7 +10791,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-lean-startup",
@@ -10439,7 +10820,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1629999184i/10127019.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/10127019-the-lean-startup"
+   "goodreads": "https://www.goodreads.com/book/show/10127019-the-lean-startup",
+   "toBuy": false
   },
   {
    "id": "the-little-prince",
@@ -10466,7 +10848,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1367545443i/157993.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/157993"
+   "goodreads": "https://www.goodreads.com/book/show/157993",
+   "toBuy": false
   },
   {
    "id": "the-lord-of-the-rings-one-volume",
@@ -10493,7 +10876,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-lord-of-the-rings-illustrated-edition",
@@ -10520,7 +10904,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-luminaries",
@@ -10549,7 +10934,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1410524246i/17333230.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/17333230-the-luminaries?ref=nav_sb_ss_1_14"
+   "goodreads": "https://www.goodreads.com/book/show/17333230-the-luminaries?ref=nav_sb_ss_1_14",
+   "toBuy": false
   },
   {
    "id": "the-lying-life-of-adults",
@@ -10576,7 +10962,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-machine-stops",
@@ -10605,7 +10992,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-midnight-library",
@@ -10633,7 +11021,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1602190253i/52578297.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/52578297"
+   "goodreads": "https://www.goodreads.com/book/show/52578297",
+   "toBuy": false
   },
   {
    "id": "the-millionaire-fastlane-crack-the-code-to-wealth-and-live-rich-for-a-lifetime",
@@ -10663,7 +11052,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1384971700i/18872437.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/18872437"
+   "goodreads": "https://www.goodreads.com/book/show/18872437",
+   "toBuy": false
   },
   {
    "id": "the-mom-test",
@@ -10691,7 +11081,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1566473431l/52283963.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-most-beautiful-woman-in-town-other-stories",
@@ -10718,7 +11109,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1425270461i/50451.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/50451"
+   "goodreads": "https://www.goodreads.com/book/show/50451",
+   "toBuy": false
   },
   {
    "id": "the-mountains-of-my-life",
@@ -10746,7 +11138,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-museum-of-innocence",
@@ -10771,7 +11164,8 @@
    "isbn13": "9780571237012",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1327580858i/7176010.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/7176010-the-museum-of-innocence"
+   "goodreads": "https://www.goodreads.com/book/show/7176010-the-museum-of-innocence",
+   "toBuy": false
   },
   {
    "id": "the-naked-sun",
@@ -10798,7 +11192,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1655932374i/30016.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/30016"
+   "goodreads": "https://www.goodreads.com/book/show/30016",
+   "toBuy": false
   },
   {
    "id": "the-narrow-corridor-states-societies-and-the-fate-of-liberty",
@@ -10827,7 +11222,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1561313575l/52884091.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/52884091"
+   "goodreads": "https://www.goodreads.com/book/show/52884091",
+   "toBuy": false
   },
   {
    "id": "the-new-psychology",
@@ -10855,7 +11251,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1712497877i/211004021.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-new-silk-roads",
@@ -10882,7 +11279,8 @@
    "isbn13": "9780525656401",
    "isbn": null,
    "cover": "https://images2.penguinrandomhouse.com/cover/9780525566700",
-   "goodreads": "https://www.goodreads.com/book/show/40921633-the-new-silk-roads"
+   "goodreads": "https://www.goodreads.com/book/show/40921633-the-new-silk-roads",
+   "toBuy": false
   },
   {
    "id": "the-new-spaniards",
@@ -10907,7 +11305,8 @@
    "isbn13": "9780141016092",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1388383337l/182129.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/182129"
+   "goodreads": "https://www.goodreads.com/book/show/182129",
+   "toBuy": false
   },
   {
    "id": "the-nine-lives-of-pakistan-dispatches-from-a-divided-nation",
@@ -10936,7 +11335,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1633643710i/59237563.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/59237563"
+   "goodreads": "https://www.goodreads.com/book/show/59237563",
+   "toBuy": false
   },
   {
    "id": "the-not-to-do-list",
@@ -10964,7 +11364,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1719833179i/215587062.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-origins-of-totalitarianism",
@@ -10992,7 +11393,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-other",
@@ -11019,7 +11421,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-overthinking-cure",
@@ -11046,7 +11449,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-paper-menagerie-and-other-stories",
@@ -11075,7 +11479,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1511290092i/24885533.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/24885533-the-paper-menagerie-and-other-stories"
+   "goodreads": "https://www.goodreads.com/book/show/24885533-the-paper-menagerie-and-other-stories",
+   "toBuy": false
   },
   {
    "id": "the-personal-mba",
@@ -11106,7 +11511,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1598998064i/55207260.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/55207260"
+   "goodreads": "https://www.goodreads.com/book/show/55207260",
+   "toBuy": false
   },
   {
    "id": "the-positronic-man",
@@ -11134,7 +11540,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1467471941i/651964.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/651964"
+   "goodreads": "https://www.goodreads.com/book/show/651964",
+   "toBuy": false
   },
   {
    "id": "the-practice-of-not-thinking",
@@ -11162,7 +11569,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-professional-product-owner-leveraging-scrum-as-a-competitive-advantage",
@@ -11190,7 +11598,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1530436826i/35133269.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/35133269"
+   "goodreads": "https://www.goodreads.com/book/show/35133269",
+   "toBuy": false
   },
   {
    "id": "the-psychology-of-intelligence",
@@ -11217,7 +11626,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1403535115i/137917.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/18918510-the-psychology-of-intelligence"
+   "goodreads": "https://www.goodreads.com/book/show/18918510-the-psychology-of-intelligence",
+   "toBuy": false
   },
   {
    "id": "the-psychology-of-money-timeless-lessons-on-wealth-greed-and-happiness",
@@ -11246,7 +11656,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1581527774i/41881472.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/41881472"
+   "goodreads": "https://www.goodreads.com/book/show/41881472",
+   "toBuy": false
   },
   {
    "id": "the-psychology-of-play",
@@ -11273,7 +11684,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1515064125i/22553814.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/22553814-the-psychology-of-play?from_search=true&from_srp=true&qid=cWWscriQjh&rank=2"
+   "goodreads": "https://www.goodreads.com/book/show/22553814-the-psychology-of-play?from_search=true&from_srp=true&qid=cWWscriQjh&rank=2",
+   "toBuy": false
   },
   {
    "id": "the-rest-of-the-robots",
@@ -11300,7 +11712,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1713516065i/272773.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/272773"
+   "goodreads": "https://www.goodreads.com/book/show/272773",
+   "toBuy": false
   },
   {
    "id": "the-restaurant-at-the-end-of-the-universe-hitchhiker-s-trilogy",
@@ -11327,7 +11740,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-road-to-conscious-machines",
@@ -11355,7 +11769,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-robots-of-dawn",
@@ -11382,7 +11797,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1351030933i/41810.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/41810"
+   "goodreads": "https://www.goodreads.com/book/show/41810",
+   "toBuy": false
   },
   {
    "id": "the-rough-patch",
@@ -11409,7 +11825,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-rules-of-love-a-personal-code-for-happier-more-fulfilling-relationships",
@@ -11436,7 +11853,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-rules-of-work",
@@ -11463,7 +11881,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1442818354i/26271991.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/26271991-the-rules-of-work"
+   "goodreads": "https://www.goodreads.com/book/show/26271991-the-rules-of-work",
+   "toBuy": false
   },
   {
    "id": "the-runaways",
@@ -11490,7 +11909,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-science-of-happiness",
@@ -11518,7 +11938,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1719639914i/181687288.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-science-of-living-219-reasons-to-rethink-your-daily-routine",
@@ -11545,7 +11966,8 @@
    "isbn13": "9780241387375",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1608238004i/52692623.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/52692623-the-science-of-living"
+   "goodreads": "https://www.goodreads.com/book/show/52692623-the-science-of-living",
+   "toBuy": false
   },
   {
    "id": "the-science-of-sex",
@@ -11573,7 +11995,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-scientific-outlook",
@@ -11602,7 +12025,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-secret-life-of-you",
@@ -11630,7 +12054,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-sellout",
@@ -11655,7 +12080,8 @@
    "isbn13": "9781786070159",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1456419980l/28923995.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/28923995"
+   "goodreads": "https://www.goodreads.com/book/show/28923995",
+   "toBuy": false
   },
   {
    "id": "the-seven-principles-for-making-marriage-work",
@@ -11682,7 +12108,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-shadow-king",
@@ -11709,7 +12136,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-silo-saga-omnibus",
@@ -11736,7 +12164,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-singularity-is-near",
@@ -11765,7 +12194,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348757857i/83518.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-singularity-is-nearer",
@@ -11794,7 +12224,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/I/51tctY9Q4tL._SL500_.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-smart-organization-creating-value-through-strategic-r-d",
@@ -11822,7 +12253,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348719795i/469301.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/469301.The_Smart_Organization"
+   "goodreads": "https://www.goodreads.com/book/show/469301.The_Smart_Organization",
+   "toBuy": false
   },
   {
    "id": "the-smart-solution-book",
@@ -11850,7 +12282,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1471279329i/31381282.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/31381282-smart-solution-book-the?ref=nav_sb_ss_4_23"
+   "goodreads": "https://www.goodreads.com/book/show/31381282-smart-solution-book-the?ref=nav_sb_ss_4_23",
+   "toBuy": false
   },
   {
    "id": "the-soccer-war",
@@ -11878,7 +12311,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1349042586i/567897.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/567897"
+   "goodreads": "https://www.goodreads.com/book/show/567897",
+   "toBuy": false
   },
   {
    "id": "the-stars-like-dust",
@@ -11905,7 +12339,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-stranger",
@@ -11932,7 +12367,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1738704267i/49552.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/49552"
+   "goodreads": "https://www.goodreads.com/book/show/49552",
+   "toBuy": false
   },
   {
    "id": "the-sun-and-the-void",
@@ -11959,7 +12395,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-technology-trap",
@@ -11986,7 +12423,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1567029048i/42585094.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/42585094-the-technology-trap"
+   "goodreads": "https://www.goodreads.com/book/show/42585094-the-technology-trap",
+   "toBuy": false
   },
   {
    "id": "the-terrible-paradox-of-self-awareness",
@@ -12014,7 +12452,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-thing-around-your-neck",
@@ -12041,7 +12480,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-tools-5-tools-to-help-you-find-courage-creativity-and-willpower-and-inspire-you-to-live-life-in-forward-motion",
@@ -12070,7 +12510,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-vanishing-half",
@@ -12097,7 +12538,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-wandering-earth",
@@ -12125,7 +12567,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1636905933i/56525263.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/56525263-the-wandering-earth"
+   "goodreads": "https://www.goodreads.com/book/show/56525263-the-wandering-earth",
+   "toBuy": false
   },
   {
    "id": "the-well-educated-child",
@@ -12152,7 +12595,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-zones-of-thought-series-a-fire-upon-the-deep-the-children-of-the-sky-a-deepness-in-the-sky",
@@ -12179,7 +12623,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "the-end-of-eternity",
@@ -12206,7 +12651,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "there-are-rivers-in-the-sky",
@@ -12233,7 +12679,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1737906061i/222532970.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/222532970-there-are-rivers-in-the-sky"
+   "goodreads": "https://www.goodreads.com/book/show/222532970-there-are-rivers-in-the-sky",
+   "toBuy": false
   },
   {
    "id": "things-fall-apart",
@@ -12263,7 +12710,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1708114013i/37781.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/37781"
+   "goodreads": "https://www.goodreads.com/book/show/37781",
+   "toBuy": false
   },
   {
    "id": "think-better-thoughts-100-limiting-beliefs-that-hinder-your-potential-and-how-to-eliminate-them",
@@ -12290,7 +12738,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "think-big-take-small-steps-and-build-the-future-you-want",
@@ -12318,7 +12767,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1619962079i/55347785.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/55347785"
+   "goodreads": "https://www.goodreads.com/book/show/55347785",
+   "toBuy": false
   },
   {
    "id": "think-like-an-anthropologist",
@@ -12345,7 +12795,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "think-remarkable",
@@ -12372,7 +12823,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1708766842i/198701288.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/198701288-think-remarkable?"
+   "goodreads": "https://www.goodreads.com/book/show/198701288-think-remarkable?",
+   "toBuy": false
   },
   {
    "id": "thinking-in-bets",
@@ -12399,7 +12851,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1513351600i/35957157.jpg",
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "this-changes-everything-capitalism-vs-the-climate",
@@ -12426,7 +12879,8 @@
    "isbn13": "9780241956182",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1506251023i/25127131.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/25127131-this-changes-everything"
+   "goodreads": "https://www.goodreads.com/book/show/25127131-this-changes-everything",
+   "toBuy": false
   },
   {
    "id": "this-is-marketing",
@@ -12454,7 +12908,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1529247040i/40549476.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/40549476-this-is-marketing"
+   "goodreads": "https://www.goodreads.com/book/show/40549476-this-is-marketing",
+   "toBuy": false
   },
   {
    "id": "tidy-up-your-life-rethinking-how-to-organize-declutter-and-make-space-for-what-matters-most",
@@ -12481,7 +12936,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "to-paradise-a-novel",
@@ -12508,7 +12964,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "toyota-production-system-on-audio-tape-beyond-large-scale-production",
@@ -12535,7 +12992,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1293871416i/10088590.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/10088590"
+   "goodreads": "https://www.goodreads.com/book/show/10088590",
+   "toBuy": false
   },
   {
    "id": "toza-sor",
@@ -12562,7 +13020,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1418980771i/8653341.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/8653341"
+   "goodreads": "https://www.goodreads.com/book/show/8653341",
+   "toBuy": false
   },
   {
    "id": "triggers-how-we-can-stop-reacting-and-start-healing",
@@ -12590,7 +13049,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "tutkular-ve-karlar-kapitalizm-zaferini-i-lan-etmeden-nce-nas-l-savunuluyordu",
@@ -12617,7 +13077,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1355936080i/17156762.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/17156762"
+   "goodreads": "https://www.goodreads.com/book/show/17156762",
+   "toBuy": false
   },
   {
    "id": "t-rk-i-nkilab-na-bak-lar",
@@ -12644,7 +13105,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1359571613i/17306494.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/17306494"
+   "goodreads": "https://www.goodreads.com/book/show/17306494",
+   "toBuy": false
   },
   {
    "id": "t-rkiye-de-gen-lik-hareketleri",
@@ -12671,7 +13133,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1439411539i/13402801.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/13402801"
+   "goodreads": "https://www.goodreads.com/book/show/13402801",
+   "toBuy": false
   },
   {
    "id": "t-rkiye-de-gen-lik-miti-1980-sonras-t-rkiye-gen-li-i",
@@ -12699,7 +13162,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1448112507i/7521076.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/7521076"
+   "goodreads": "https://www.goodreads.com/book/show/7521076",
+   "toBuy": false
   },
   {
    "id": "t-rkiye-de-gen-lik-al-malar-ve-politika",
@@ -12727,7 +13191,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1478591826i/32915371.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/32915371"
+   "goodreads": "https://www.goodreads.com/book/show/32915371",
+   "toBuy": false
   },
   {
    "id": "t-rkiye-de-a-da-la-ma",
@@ -12754,7 +13219,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "t-rkiye-nin-yak-n-tarihi",
@@ -12781,7 +13247,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1511685316i/10481078.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/10481078"
+   "goodreads": "https://www.goodreads.com/book/show/10481078",
+   "toBuy": false
   },
   {
    "id": "uluslar-n-d-g-zenginlik-ve-yoksullu-un-k-kenleri",
@@ -12809,7 +13276,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1602439760i/22070954.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/22070954"
+   "goodreads": "https://www.goodreads.com/book/show/22070954",
+   "toBuy": false
   },
   {
    "id": "upheaval-turning-points-for-nations-in-crisis",
@@ -12836,7 +13304,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1544735124i/41716904.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/41716904"
+   "goodreads": "https://www.goodreads.com/book/show/41716904",
+   "toBuy": false
   },
   {
    "id": "upworthy-good-people",
@@ -12864,7 +13333,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "user-stories-applied-for-agile-software-development",
@@ -12891,7 +13361,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1328339492i/8545302.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/8545302"
+   "goodreads": "https://www.goodreads.com/book/show/8545302",
+   "toBuy": false
   },
   {
    "id": "user-story-mapping-discover-the-whole-story-build-the-right-product",
@@ -12919,7 +13390,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1625148174i/58466758.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/58466758"
+   "goodreads": "https://www.goodreads.com/book/show/58466758",
+   "toBuy": false
   },
   {
    "id": "uygarl-klar-n-bat",
@@ -12946,7 +13418,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1570808839l/52707257.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/52707257"
+   "goodreads": "https://www.goodreads.com/book/show/52707257",
+   "toBuy": false
   },
   {
    "id": "uygarl-n-huzursuzlu-u",
@@ -12973,7 +13446,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1420544594i/17935550.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/17935550"
+   "goodreads": "https://www.goodreads.com/book/show/17935550",
+   "toBuy": false
   },
   {
    "id": "u-urtma-avc-s",
@@ -13000,7 +13474,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1516447458i/6863831.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/6863831-u-urtma-avc-s"
+   "goodreads": "https://www.goodreads.com/book/show/6863831-u-urtma-avc-s",
+   "toBuy": false
   },
   {
    "id": "varolman-n-dayan-lmaz-hafiflig-i",
@@ -13027,7 +13502,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1382172517i/6795566.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/6795566-varolman-n-dayan-lmaz-hafifli-i?ref=nav_sb_ss_1_31"
+   "goodreads": "https://www.goodreads.com/book/show/6795566-varolman-n-dayan-lmaz-hafifli-i?ref=nav_sb_ss_1_31",
+   "toBuy": false
   },
   {
    "id": "ve-o-hi-bir-ey-demedi",
@@ -13052,7 +13528,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1449910987i/9844646.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/9844646"
+   "goodreads": "https://www.goodreads.com/book/show/9844646",
+   "toBuy": false
   },
   {
    "id": "veba-geceleri",
@@ -13079,7 +13556,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1615886781i/53331754.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/53331754"
+   "goodreads": "https://www.goodreads.com/book/show/53331754",
+   "toBuy": false
   },
   {
    "id": "veba",
@@ -13107,7 +13585,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1257765504i/7117481.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/7117481-veba?"
+   "goodreads": "https://www.goodreads.com/book/show/7117481-veba?",
+   "toBuy": false
   },
   {
    "id": "veri-bilimi",
@@ -13135,7 +13614,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1615509973i/57381633.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/57381633"
+   "goodreads": "https://www.goodreads.com/book/show/57381633",
+   "toBuy": false
   },
   {
    "id": "we-solve-murders",
@@ -13162,7 +13642,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "what-computers-still-can-t-do",
@@ -13190,7 +13671,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "what-every-parent-needs-to-know",
@@ -13217,7 +13699,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "what-happened-to-liberal-democracy-remaking-a-politics-of-shared-prosperity",
@@ -13244,7 +13727,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1778698327i/243856566.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/243856566"
+   "goodreads": "https://www.goodreads.com/book/show/243856566",
+   "toBuy": false
   },
   {
    "id": "what-they-don-t-teach-you-about-money",
@@ -13273,7 +13757,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "what-to-say-when-you-talk-to-yourself",
@@ -13300,7 +13785,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1348298030i/321982.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/321982.What_to_Say_When_You_Talk_to_Yourself?ref=nav_sb_ss_1_37"
+   "goodreads": "https://www.goodreads.com/book/show/321982.What_to_Say_When_You_Talk_to_Yourself?ref=nav_sb_ss_1_37",
+   "toBuy": false
   },
   {
    "id": "what-s-your-dream-find-your-passion-love-your-work-build-a-richer-life",
@@ -13327,7 +13813,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "when-we-cease-to-understand-the-world",
@@ -13354,7 +13841,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "white-teeth",
@@ -13382,7 +13870,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1438628961i/4200.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/4200"
+   "goodreads": "https://www.goodreads.com/book/show/4200",
+   "toBuy": false
   },
   {
    "id": "who-rules-the-world-american-empire-project",
@@ -13409,7 +13898,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1456093732i/28514478.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/28514478"
+   "goodreads": "https://www.goodreads.com/book/show/28514478",
+   "toBuy": false
   },
   {
    "id": "why-has-nobody-told-me-this-before",
@@ -13437,7 +13927,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "why-men-fight",
@@ -13464,7 +13955,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "why-nations-fail-the-origins-of-power-prosperity-and-poverty",
@@ -13494,7 +13986,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "why-war",
@@ -13519,7 +14012,8 @@
    "isbn13": "9780241567609",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1718980147l/215085061.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/215085061"
+   "goodreads": "https://www.goodreads.com/book/show/215085061",
+   "toBuy": false
   },
   {
    "id": "win-bigly",
@@ -13547,7 +14041,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "women",
@@ -13574,7 +14069,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1325028693i/38500.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/38500"
+   "goodreads": "https://www.goodreads.com/book/show/38500",
+   "toBuy": false
   },
   {
    "id": "yaban-diyarlarda-yabanc",
@@ -13602,7 +14098,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "yaln-z-s-k-c-i-nsanlar-kahvalt-da-par-ldar",
@@ -13629,7 +14126,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1589288353i/53401159.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/53401159"
+   "goodreads": "https://www.goodreads.com/book/show/53401159",
+   "toBuy": false
   },
   {
    "id": "yaln-z-z",
@@ -13656,7 +14154,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1476542181i/10561870.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/10561870"
+   "goodreads": "https://www.goodreads.com/book/show/10561870",
+   "toBuy": false
   },
   {
    "id": "yanl-okumalar",
@@ -13683,7 +14182,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1474059308i/20313702.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/20313702"
+   "goodreads": "https://www.goodreads.com/book/show/20313702",
+   "toBuy": false
   },
   {
    "id": "yapay-grenme-yeni-yapay-zeka",
@@ -13711,7 +14211,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1612953797i/57018724.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/57018724"
+   "goodreads": "https://www.goodreads.com/book/show/57018724",
+   "toBuy": false
   },
   {
    "id": "ya-am-n-k-sal-zerine",
@@ -13738,7 +14239,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1518170411i/38467490.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/38467490"
+   "goodreads": "https://www.goodreads.com/book/show/38467490",
+   "toBuy": false
   },
   {
    "id": "yeni-hayat",
@@ -13765,7 +14267,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "yeralt-ndan-notlar",
@@ -13792,7 +14295,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1563261652i/11533410.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/11533410"
+   "goodreads": "https://www.goodreads.com/book/show/11533410",
+   "toBuy": false
   },
   {
    "id": "yeti-in-ocuklar",
@@ -13819,7 +14323,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1552771068i/44446425.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/44446425"
+   "goodreads": "https://www.goodreads.com/book/show/44446425",
+   "toBuy": false
   },
   {
    "id": "yirmi-birinci-y-zy-lda-kapital",
@@ -13848,7 +14353,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "you-are-here",
@@ -13873,7 +14379,8 @@
    "isbn13": "9781444715460",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1741090022l/222532885.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/222532885"
+   "goodreads": "https://www.goodreads.com/book/show/222532885",
+   "toBuy": false
   },
   {
    "id": "you-look-like-a-thing-and-i-love-you",
@@ -13901,7 +14408,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "youth",
@@ -13928,7 +14436,8 @@
    "isbn13": "9780241405550",
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1788162427i/15836839.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/15836839-youth"
+   "goodreads": "https://www.goodreads.com/book/show/15836839-youth",
+   "toBuy": false
   },
   {
    "id": "y-zba-n-n-k-z",
@@ -13955,7 +14464,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1538998047i/42238444.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/42238444"
+   "goodreads": "https://www.goodreads.com/book/show/42238444",
+   "toBuy": false
   },
   {
    "id": "y-z-klerin-efendisi-tek-cilt",
@@ -13983,7 +14493,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "eviklik",
@@ -14008,7 +14519,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1610539259i/56655316.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/56655316"
+   "goodreads": "https://www.goodreads.com/book/show/56655316",
+   "toBuy": false
   },
   {
    "id": "ocuklu-un-sonu",
@@ -14035,7 +14547,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "o-unlu-un-zorbal",
@@ -14062,7 +14575,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1596032236i/54745535.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/54745535"
+   "goodreads": "https://www.goodreads.com/book/show/54745535",
+   "toBuy": false
   },
   {
    "id": "cisim-problemi",
@@ -14090,7 +14604,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": "https://www.goodreads.com/book/show/20518872-the-three-body-problem"
+   "goodreads": "https://www.goodreads.com/book/show/20518872-the-three-body-problem",
+   "toBuy": false
   },
   {
    "id": "i-nsan-do-as-n-n-yasalar",
@@ -14119,7 +14634,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "i-nsanl-n-y-ld-z-n-n-parlad-anlar",
@@ -14146,7 +14662,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": "https://www.goodreads.com/book/show/43985.Decisive_Moments_in_History"
+   "goodreads": "https://www.goodreads.com/book/show/43985.Decisive_Moments_in_History",
+   "toBuy": false
   },
   {
    "id": "i-sim-ehir-hayvan",
@@ -14171,7 +14688,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1381776917i/10958139.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/10958139"
+   "goodreads": "https://www.goodreads.com/book/show/10958139",
+   "toBuy": false
   },
   {
    "id": "i-stanbul-treni",
@@ -14198,7 +14716,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": null,
-   "goodreads": null
+   "goodreads": null,
+   "toBuy": false
   },
   {
    "id": "i-stanbul-da-i-ki-i-skandinav-seyyah",
@@ -14226,7 +14745,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1437740058i/9361837.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/9361837"
+   "goodreads": "https://www.goodreads.com/book/show/9361837",
+   "toBuy": false
   },
   {
    "id": "i-imizdeki-eytan",
@@ -14255,7 +14775,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1418561596i/7093555.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/7093555-i-imizdeki-eytan?ac=1&from_search=true&qid=RDXTINCX4J&rank=1"
+   "goodreads": "https://www.goodreads.com/book/show/7093555-i-imizdeki-eytan?ac=1&from_search=true&qid=RDXTINCX4J&rank=1",
+   "toBuy": false
   },
   {
    "id": "ibumi",
@@ -14282,7 +14803,8 @@
    "isbn13": null,
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1316932278i/11362351.jpg",
-   "goodreads": "https://www.goodreads.com/book/show/11362351"
+   "goodreads": "https://www.goodreads.com/book/show/11362351",
+   "toBuy": false
   }
  ]
 }

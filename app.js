@@ -26,7 +26,8 @@
       sort: { dateRead: "Date read", added: "Date added", title: "Title", author: "Author", rating: "My rating", year: "Publication year", topic: "Topic" },
       sortLabel: "Sort", layoutGrid: "Covers", layoutList: "List", layoutLabel: "Layout", shelvesLabel: "Shelves",
       searchPh: "Search title or author",
-      all: { status: "All shelves", topic: "All topics", format: "All formats", lang: "All languages" },
+      all: { status: "All shelves", topic: "All topics", format: "All formats", lang: "All languages", list: "All books" },
+      toBuy: "To buy",
       kpi: { read: "books read", pages: "pages read", year: (y) => `read in ${y}`, avg: (n) => `average rating (${n} books)` },
       perYear: "Books read per year",
       noDate: (n) => `${n} read ${n === 1 ? "book has" : "books have"} no date.`,
@@ -59,7 +60,8 @@
       sort: { dateRead: "Okunma tarihi", added: "Eklenme tarihi", title: "Başlık", author: "Yazar", rating: "Puanım", year: "Yayın yılı", topic: "Konu" },
       sortLabel: "Sırala", layoutGrid: "Kapaklar", layoutList: "Liste", layoutLabel: "Görünüm", shelvesLabel: "Raflar",
       searchPh: "Başlık veya yazar ara",
-      all: { status: "Tüm raflar", topic: "Tüm konular", format: "Tüm formatlar", lang: "Tüm diller" },
+      all: { status: "Tüm raflar", topic: "Tüm konular", format: "Tüm formatlar", lang: "Tüm diller", list: "Tüm kitaplar" },
+      toBuy: "Alınacaklar",
       kpi: { read: "okunan kitap", pages: "okunan sayfa", year: (y) => `${y}'de okunan`, avg: (n) => `ortalama puan (${n} kitap)` },
       perYear: "Yıllara göre okunan",
       noDate: (n) => `${n} kitabın okunma tarihi yok.`,
@@ -86,7 +88,7 @@
   const norm = (s) => String(s || "").toLocaleLowerCase("tr").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ı/g, "i");
 
   const state = Object.assign(
-    { tab: "shelves", shelf: "Read", sort: {}, layout: "grid", uiLang: "en", q: "", status: "", topic: "", format: "", lang: "", shelfFormat: "" },
+    { tab: "shelves", shelf: "Read", sort: {}, layout: "grid", uiLang: "en", q: "", status: "", topic: "", format: "", lang: "", list: "", shelfFormat: "" },
     store.get("kitapligim:ui", {})
   );
   if (!(state.uiLang in I18N)) state.uiLang = "en";
@@ -117,6 +119,10 @@
   }
   function pill(status) {
     return `<span class="pill ${status === "Read" ? "read" : ""}">${esc(L.status[status] || status)}</span>`;
+  }
+
+  function buyPill() {
+    return `<span class="pill buy">${esc(L.toBuy)}</span>`;
   }
 
   /* ---------- covers ---------- */
@@ -198,6 +204,7 @@
   function row(b, opts = {}) {
     const bits = [];
     if (opts.showStatus) bits.push(pill(b.status));
+    if (b.toBuy) bits.push(buyPill());
     if (b.rating) bits.push(stars(b.rating));
     if (b.status === "Read" && b.dateRead) bits.push(esc(fmtDate(b.dateRead)));
     if (b.year) bits.push(esc(b.year));
@@ -333,6 +340,7 @@
     fillSelect($("#f-status"), L.all.status, ["Reading", ...SHELVES], state.status, (v) => L.status[v]);
     fillSelect($("#f-topic"), L.all.topic, uniq(BOOKS.flatMap((b) => b.topics)), state.topic);
     fillSelect($("#f-format"), L.all.format, uniq(BOOKS.flatMap((b) => b.formats)), state.format);
+    fillSelect($("#f-list"), L.all.list, ["toBuy"], state.list, () => L.toBuy);
     fillSelect($("#f-lang"), L.all.lang, uniq(BOOKS.map((b) => b.language).filter(Boolean)), state.lang, (v) => L.lang[v] || v);
   }
   function renderSearch() {
@@ -343,6 +351,7 @@
       if (state.topic && !b.topics.includes(state.topic)) return false;
       if (state.format && !b.formats.includes(state.format)) return false;
       if (state.lang && b.language !== state.lang) return false;
+      if (state.list === "toBuy" && !b.toBuy) return false;
       if (!terms.length) return true;
       const hay = b._hay || (b._hay = norm(b.title + " " + authors(b)));
       return terms.every((t) => hay.includes(t));
@@ -433,7 +442,7 @@
         <h2 id="sheet-title">${esc(b.title)}</h2>
         <div class="by">${b.authors.map((a) => `<a href="#" data-author="${esc(a)}">${esc(a)}</a>`).join(", ")}</div>
         ${stars(b.rating, "lg")}
-        <div class="status">${pill(b.status)}</div>
+        <div class="status">${pill(b.status)}${b.toBuy ? ` <button type="button" class="pill buy" data-filter="list" data-value="toBuy">${esc(L.toBuy)}</button>` : ""}</div>
       </div>
       ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
       ${b.formats.length ? `<h4>${esc(L.format)}</h4><div class="tags">${b.formats.map((f) => `<button type="button" class="chip" data-filter="format" data-value="${esc(f)}">${esc(f)}</button>`).join("")}</div>` : ""}
@@ -508,7 +517,7 @@
     if (!opts.keepScroll) window.scrollTo(0, 0);
   }
   function goSearch(filters) {
-    Object.assign(state, { q: "", status: "", topic: "", format: "", lang: "" }, filters);
+    Object.assign(state, { q: "", status: "", topic: "", format: "", lang: "", list: "" }, filters);
     $("#q").value = state.q;
     setupFilters();
     showTab("search");
@@ -547,7 +556,7 @@
   $("#shelf-format").addEventListener("change", (e) => { state.shelfFormat = e.target.value; renderShelves(); });
   let qTimer;
   $("#q").addEventListener("input", (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value; renderSearch(); }, 120); });
-  [["#f-status", "status"], ["#f-topic", "topic"], ["#f-format", "format"], ["#f-lang", "lang"]].forEach(([sel, key]) =>
+  [["#f-status", "status"], ["#f-topic", "topic"], ["#f-format", "format"], ["#f-lang", "lang"], ["#f-list", "list"]].forEach(([sel, key]) =>
     $(sel).addEventListener("change", (e) => { state[key] = e.target.value; renderSearch(); })
   );
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") dismissSheet(); });

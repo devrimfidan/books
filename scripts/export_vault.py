@@ -142,6 +142,7 @@ def export(vault: Path, out: Path):
             "isbn": isbn(fm.get("isbn")),
             "cover": as_url(fm.get("cover")),
             "goodreads": as_url(fm.get("goodreads")),
+            "toBuy": "to-buy" in as_list(fm.get("tags")),
         })
     out.parent.mkdir(parents=True, exist_ok=True)
     payload = {"generated": date.today().isoformat(), "count": len(books), "books": books}
