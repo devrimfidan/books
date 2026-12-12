@@ -126,6 +126,7 @@ def export(vault: Path, out: Path):
             "id": re.sub(r"[^a-z0-9]+", "-", path.stem.lower()).strip("-") or str(len(books)),
             "title": title,
             "authors": authors,
+            "series": (as_list(fm.get("series")) or [None])[0],
             "year": as_int(fm.get("year")),
             "pages": as_int(fm.get("pages")),
             "language": fm.get("language") or None,

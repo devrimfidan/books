@@ -225,6 +225,20 @@
     year: (a, b) => (b.year || -1e4) - (a.year || -1e4) || collator.compare(a.title, b.title),
     topic: (a, b) => collator.compare(a.title, b.title),
   };
+  // Books of one series stay side by side, at the place of the series' first book, in publication order.
+  function keepSeriesTogether(list) {
+    const members = new Map();
+    for (const b of list) if (b.series) (members.get(b.series) || members.set(b.series, []).get(b.series)).push(b);
+    const out = [];
+    const placed = new Set();
+    for (const b of list) {
+      if (!b.series || members.get(b.series).length < 2) { out.push(b); continue; }
+      if (placed.has(b.series)) continue;
+      placed.add(b.series);
+      out.push(...members.get(b.series).slice().sort((x, y) => (x.year || 1e4) - (y.year || 1e4) || collator.compare(x.title, y.title)));
+    }
+    return out;
+  }
   const READ_SHELVES = ["Read", "Did Not Finish"];
   const defaultSort = (shelf) => (READ_SHELVES.includes(shelf) ? "dateRead" : "added");
   // Date read and my rating only make sense for books I've read.
@@ -294,7 +308,8 @@
     }
     $$(".seg button").forEach((x) => x.classList.toggle("active", x.dataset.layout === state.layout));
 
-    const list = onShelf.filter((b) => !showFormat || !state.shelfFormat || b.formats.includes(state.shelfFormat)).sort(SORTS[sortKey]);
+    const sorted = onShelf.filter((b) => !showFormat || !state.shelfFormat || b.formats.includes(state.shelfFormat)).sort(SORTS[sortKey]);
+    const list = keepSeriesTogether(sorted);
     let html = "";
     if (sortKey === "dateRead") html = grouped(list, (b) => (b.dateRead ? b.dateRead.slice(0, 4) : L.undated));
     else if (sortKey === "author") html = grouped(list, initial);
@@ -322,7 +337,7 @@
   function renderSearch() {
     const q = norm(state.q.trim());
     const terms = q.split(/\s+/).filter(Boolean);
-    const list = BOOKS.filter((b) => {
+    const list = keepSeriesTogether(BOOKS.filter((b) => {
       if (state.status && b.status !== state.status) return false;
       if (state.topic && !b.topics.includes(state.topic)) return false;
       if (state.format && !b.formats.includes(state.format)) return false;
@@ -330,7 +345,7 @@
       if (!terms.length) return true;
       const hay = b._hay || (b._hay = norm(b.title + " " + authors(b)));
       return terms.every((t) => hay.includes(t));
-    }).sort(SORTS.title);
+    }).sort(SORTS.title));
     $("#search-count").textContent = L.books(list.length);
     $("#search-body").innerHTML = list.length ? collection(list, "list", { showStatus: true }) : `<p class="empty">${esc(L.emptySearch)}</p>`;
     hydrateCovers($("#search-body"));

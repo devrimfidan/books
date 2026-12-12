@@ -8,6 +8,7 @@
    "authors": [
     "Emre Kongar"
    ],
+   "series": null,
    "year": 1987,
    "pages": 300,
    "language": "Turkish",
@@ -34,6 +35,7 @@
    "authors": [
     "George Orwell"
    ],
+   "series": null,
    "year": 1949,
    "pages": 328,
    "language": "English",
@@ -60,6 +62,7 @@
    "authors": [
     "Haruki Murakami"
    ],
+   "series": null,
    "year": 2009,
    "pages": 944,
    "language": "English",
@@ -68,7 +71,7 @@
     "Kindle",
     "Paperback"
    ],
-   "status": "Read",
+   "status": "To Read",
    "rating": null,
    "topics": [
     "Contemporary Fiction"
@@ -88,6 +91,7 @@
    "authors": [
     "Arthur C. Clarke"
    ],
+   "series": null,
    "year": 2016,
    "pages": null,
    "language": "Turkish",
@@ -114,6 +118,7 @@
    "authors": [
     "Yuval Noah Harari"
    ],
+   "series": null,
    "year": 2018,
    "pages": 336,
    "language": "Turkish",
@@ -140,6 +145,7 @@
    "authors": [
     "Gary Chapman"
    ],
+   "series": null,
    "year": 2023,
    "pages": null,
    "language": "English",
@@ -166,6 +172,7 @@
    "authors": [
     "Michael Wooldridge"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -193,6 +200,7 @@
    "authors": [
     "Jonn Elledge"
    ],
+   "series": null,
    "year": 2024,
    "pages": 368,
    "language": "English",
@@ -219,6 +227,7 @@
    "authors": [
     "Anthony Burgess"
    ],
+   "series": null,
    "year": 1962,
    "pages": 192,
    "language": "Turkish",
@@ -245,6 +254,7 @@
    "authors": [
     "Suzanne Berne"
    ],
+   "series": null,
    "year": 1997,
    "pages": 256,
    "language": "English",
@@ -269,6 +279,7 @@
    "authors": [
     "Vernor Vinge"
    ],
+   "series": null,
    "year": 1999,
    "pages": 606,
    "language": "English",
@@ -296,6 +307,7 @@
    "authors": [
     "Vernor Vinge"
    ],
+   "series": null,
    "year": 1992,
    "pages": 613,
    "language": "English",
@@ -323,6 +335,7 @@
    "authors": [
     "Neil MacGregor"
    ],
+   "series": null,
    "year": 2010,
    "pages": 707,
    "language": "English",
@@ -349,6 +362,7 @@
    "authors": [
     "Claudia Piñeiro"
    ],
+   "series": null,
    "year": 2023,
    "pages": null,
    "language": "English",
@@ -375,6 +389,7 @@
    "authors": [
     "Nicole Chung"
    ],
+   "series": null,
    "year": 2019,
    "pages": null,
    "language": "English",
@@ -401,6 +416,7 @@
    "authors": [
     "Shoukei Matsumoto"
    ],
+   "series": null,
    "year": 2011,
    "pages": 130,
    "language": "English",
@@ -425,6 +441,7 @@
    "authors": [
     "Barack Obama"
    ],
+   "series": null,
    "year": 2020,
    "pages": 768,
    "language": "English",
@@ -453,6 +470,7 @@
    "authors": [
     "Charles Stross"
    ],
+   "series": null,
    "year": 2005,
    "pages": 415,
    "language": "English",
@@ -480,6 +498,7 @@
    "authors": [
     "Slavoj Žižek"
    ],
+   "series": null,
    "year": 2016,
    "pages": null,
    "language": "English",
@@ -506,6 +525,7 @@
    "authors": [
     "Project Management Institute"
    ],
+   "series": null,
    "year": 2017,
    "pages": 210,
    "language": "English",
@@ -532,6 +552,7 @@
    "authors": [
     "Pichler Roman"
    ],
+   "series": null,
    "year": 2008,
    "pages": 178,
    "language": "English",
@@ -558,6 +579,7 @@
    "authors": [
     "Matt Lemay"
    ],
+   "series": null,
    "year": 2018,
    "pages": 254,
    "language": "English",
@@ -584,6 +606,7 @@
    "authors": [
     "Chimamanda Ngozi Adichie"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -610,6 +633,7 @@
    "authors": [
     "Zeinab Badawi"
    ],
+   "series": null,
    "year": 2023,
    "pages": null,
    "language": "English",
@@ -636,6 +660,7 @@
    "authors": [
     "Chigozie Obioma"
    ],
+   "series": null,
    "year": 2019,
    "pages": null,
    "language": "English",
@@ -663,6 +688,7 @@
    "authors": [
     "George Orwell"
    ],
+   "series": null,
    "year": 1945,
    "pages": 129,
    "language": "English",
@@ -689,6 +715,7 @@
    "authors": [
     "Andy Weir"
    ],
+   "series": null,
    "year": 2021,
    "pages": null,
    "language": "Turkish",
@@ -715,6 +742,7 @@
    "authors": [
     "Melanie Mitchell"
    ],
+   "series": null,
    "year": 2019,
    "pages": 419,
    "language": "English",
@@ -742,6 +770,7 @@
    "authors": [
     "Michael Wooldridge"
    ],
+   "series": null,
    "year": 2018,
    "pages": null,
    "language": "English",
@@ -770,6 +799,7 @@
    "authors": [
     "David Buss"
    ],
+   "series": null,
    "year": 2023,
    "pages": null,
    "language": "Turkish",
@@ -798,6 +828,7 @@
    "authors": [
     "Nasuh Mahruki"
    ],
+   "series": null,
    "year": 1999,
    "pages": 238,
    "language": "Turkish",
@@ -824,6 +855,7 @@
    "authors": [
     "Zafer Toprak"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "Turkish",
@@ -850,6 +882,7 @@
    "authors": [
     "Lord Kinross"
    ],
+   "series": null,
    "year": 1994,
    "pages": null,
    "language": "Turkish",
@@ -876,6 +909,7 @@
    "authors": [
     "Travis Elborough"
    ],
+   "series": null,
    "year": 2023,
    "pages": null,
    "language": "English",
@@ -902,6 +936,7 @@
    "authors": [
     "James Clear"
    ],
+   "series": null,
    "year": 2018,
    "pages": null,
    "language": "English",
@@ -929,6 +964,7 @@
    "authors": [
     "Patrick King"
    ],
+   "series": null,
    "year": 2017,
    "pages": null,
    "language": "English",
@@ -955,6 +991,7 @@
    "authors": [
     "Lewis Carroll"
    ],
+   "series": null,
    "year": 1865,
    "pages": 96,
    "language": "English",
@@ -982,6 +1019,7 @@
    "authors": [
     "Charles Bukowski"
    ],
+   "series": null,
    "year": 2002,
    "pages": 176,
    "language": "English",
@@ -1008,6 +1046,7 @@
    "authors": [
     "Susan George"
    ],
+   "series": null,
    "year": 2003,
    "pages": 224,
    "language": "Turkish",
@@ -1034,6 +1073,7 @@
    "authors": [
     "Albert Camus"
    ],
+   "series": null,
    "year": 1951,
    "pages": 360,
    "language": "Turkish",
@@ -1060,6 +1100,7 @@
    "authors": [
     "Marquez Gabriel Garcia"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -1086,6 +1127,7 @@
    "authors": [
     "Ayşe Zarakol"
    ],
+   "series": null,
    "year": 2022,
    "pages": null,
    "language": "English",
@@ -1112,6 +1154,7 @@
    "authors": [
     "Gabriel García Márquez"
    ],
+   "series": null,
    "year": 2004,
    "pages": 115,
    "language": "English",
@@ -1138,6 +1181,7 @@
    "authors": [
     "Yılmaz Özdil"
    ],
+   "series": null,
    "year": 2013,
    "pages": 352,
    "language": "Turkish",
@@ -1162,6 +1206,7 @@
    "authors": [
     "Yılmaz Özdil"
    ],
+   "series": null,
    "year": 2015,
    "pages": 332,
    "language": "Turkish",
@@ -1186,6 +1231,7 @@
    "authors": [
     "Aravind Adiga"
    ],
+   "series": null,
    "year": 2008,
    "pages": 352,
    "language": "English",
@@ -1210,6 +1256,7 @@
    "authors": [
     "Orhan Pamuk"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -1236,6 +1283,7 @@
    "authors": [
     "J.R.R. Tolkien"
    ],
+   "series": null,
    "year": 2015,
    "pages": null,
    "language": "Turkish",
@@ -1262,6 +1310,7 @@
    "authors": [
     "Peyami Safa"
    ],
+   "series": null,
    "year": 1959,
    "pages": 400,
    "language": "Turkish",
@@ -1288,6 +1337,7 @@
    "authors": [
     "Yevgeny Zamyatin"
    ],
+   "series": null,
    "year": 1924,
    "pages": 256,
    "language": "English",
@@ -1314,6 +1364,7 @@
    "authors": [
     "Selahattin Günay"
    ],
+   "series": null,
    "year": 2006,
    "pages": 144,
    "language": "Turkish",
@@ -1340,6 +1391,7 @@
    "authors": [
     "José Saramago"
    ],
+   "series": null,
    "year": 1995,
    "pages": 326,
    "language": "English",
@@ -1366,6 +1418,7 @@
    "authors": [
     "Marie Arana"
    ],
+   "series": null,
    "year": 2013,
    "pages": 624,
    "language": "English",
@@ -1393,6 +1446,7 @@
    "authors": [
     "Trevor Noah"
    ],
+   "series": null,
    "year": 2016,
    "pages": null,
    "language": "English",
@@ -1419,6 +1473,7 @@
    "authors": [
     "David Graeber"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -1445,6 +1500,7 @@
    "authors": [
     "Chimamanda Ngozi Adichie"
    ],
+   "series": null,
    "year": 2008,
    "pages": 240,
    "language": "Turkish",
@@ -1471,6 +1527,7 @@
    "authors": [
     "Brian Clegg"
    ],
+   "series": null,
    "year": 2023,
    "pages": 220,
    "language": "English",
@@ -1498,6 +1555,7 @@
    "authors": [
     "Sal Khan"
    ],
+   "series": null,
    "year": 2024,
    "pages": 272,
    "language": "English",
@@ -1525,6 +1583,7 @@
    "authors": [
     "Jon McGee"
    ],
+   "series": null,
    "year": 2015,
    "pages": 192,
    "language": "English",
@@ -1551,6 +1610,7 @@
    "authors": [
     "Stephen W. Hawking"
    ],
+   "series": null,
    "year": 2018,
    "pages": 232,
    "language": "English",
@@ -1577,6 +1637,7 @@
    "authors": [
     "Ismail Kadare"
    ],
+   "series": null,
    "year": 1978,
    "pages": 216,
    "language": "English",
@@ -1603,6 +1664,7 @@
    "authors": [
     "Richard Sennett"
    ],
+   "series": null,
    "year": 2018,
    "pages": 368,
    "language": "English",
@@ -1627,6 +1689,7 @@
    "authors": [
     "Brad Marshall"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -1653,6 +1716,7 @@
    "authors": [
     "Murat Gülsoy"
    ],
+   "series": null,
    "year": 2004,
    "pages": 233,
    "language": "Turkish",
@@ -1679,6 +1743,7 @@
    "authors": [
     "Dino Buzzati"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -1705,6 +1770,7 @@
    "authors": [
     "Ömer Önhon"
    ],
+   "series": null,
    "year": 2021,
    "pages": 368,
    "language": "Turkish",
@@ -1731,6 +1797,7 @@
    "authors": [
     "Andrew O'Hagan"
    ],
+   "series": null,
    "year": 2024,
    "pages": 656,
    "language": "English",
@@ -1755,6 +1822,7 @@
    "authors": [
     "Courtney Johnson"
    ],
+   "series": null,
    "year": 2026,
    "pages": null,
    "language": "English",
@@ -1781,6 +1849,7 @@
    "authors": [
     "Aldous Huxley"
    ],
+   "series": null,
    "year": 1932,
    "pages": 288,
    "language": "English",
@@ -1807,6 +1876,7 @@
    "authors": [
     "Frank Herbert"
    ],
+   "series": "Dune serisi",
    "year": 1985,
    "pages": null,
    "language": "English",
@@ -1835,6 +1905,7 @@
    "authors": [
     "Tove Ditlevsen"
    ],
+   "series": "Copenhagen Trilogy serisi",
    "year": 1967,
    "pages": 99,
    "language": "English",
@@ -1859,6 +1930,7 @@
    "authors": [
     "Frank Herbert"
    ],
+   "series": "Dune serisi",
    "year": 1976,
    "pages": null,
    "language": "English",
@@ -1885,6 +1957,7 @@
    "authors": [
     "Chuck Palahniuk"
    ],
+   "series": null,
    "year": 2001,
    "pages": 293,
    "language": "English",
@@ -1911,6 +1984,7 @@
    "authors": [
     "Edward Fishman"
    ],
+   "series": null,
    "year": 2024,
    "pages": 280,
    "language": "English",
@@ -1938,6 +2012,7 @@
    "authors": [
     "Niall Ferguson"
    ],
+   "series": null,
    "year": 2011,
    "pages": 402,
    "language": "English",
@@ -1962,6 +2037,7 @@
    "authors": [
     "Rupert Dastur"
    ],
+   "series": null,
    "year": null,
    "pages": 336,
    "language": "English",
@@ -1984,6 +2060,7 @@
    "authors": [
     "Adkins Lyssa"
    ],
+   "series": null,
    "year": 2010,
    "pages": 453,
    "language": "English",
@@ -2010,6 +2087,7 @@
    "authors": [
     "Tezer Özlü"
    ],
+   "series": null,
    "year": 2023,
    "pages": null,
    "language": "English",
@@ -2036,6 +2114,7 @@
    "authors": [
     "Paul Jarvis"
    ],
+   "series": null,
    "year": 2019,
    "pages": 272,
    "language": "English",
@@ -2062,6 +2141,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1982,
    "pages": null,
    "language": "English",
@@ -2088,6 +2168,7 @@
    "authors": [
     "Joseph Weizenbaum"
    ],
+   "series": null,
    "year": 1976,
    "pages": null,
    "language": "English",
@@ -2115,6 +2196,7 @@
    "authors": [
     "Ian Leslie"
    ],
+   "series": null,
    "year": 2021,
    "pages": 257,
    "language": "English",
@@ -2139,6 +2221,7 @@
    "authors": [
     "Natasha Lunn"
    ],
+   "series": null,
    "year": 2021,
    "pages": null,
    "language": "English",
@@ -2165,6 +2248,7 @@
    "authors": [
     "Faruk Eczacıbaşı"
    ],
+   "series": null,
    "year": 2018,
    "pages": 263,
    "language": "Turkish",
@@ -2189,6 +2273,7 @@
    "authors": [
     "Hakan Günday"
    ],
+   "series": null,
    "year": 2003,
    "pages": 240,
    "language": "Turkish",
@@ -2218,6 +2303,7 @@
     "Jessica Joelle Alexander",
     "Iben Dissing Sandahl"
    ],
+   "series": null,
    "year": 2014,
    "pages": 168,
    "language": "Turkish",
@@ -2244,6 +2330,7 @@
    "authors": [
     "Satoshi Yagisawa"
    ],
+   "series": null,
    "year": 2010,
    "pages": null,
    "language": "English",
@@ -2272,6 +2359,7 @@
     "Adam Gazzaley",
     "Larry D. Rosen"
    ],
+   "series": null,
    "year": 2015,
    "pages": 336,
    "language": "Turkish",
@@ -2298,6 +2386,7 @@
    "authors": [
     "Dan Brown"
    ],
+   "series": null,
    "year": 2001,
    "pages": 556,
    "language": "English",
@@ -2332,6 +2421,7 @@
     "Kaja Kallas",
     "Vjosa Osmani"
    ],
+   "series": null,
    "year": 2024,
    "pages": 144,
    "language": "English",
@@ -2360,6 +2450,7 @@
    "authors": [
     "Alexis de Tocqueville"
    ],
+   "series": null,
    "year": 2019,
    "pages": 64,
    "language": "Turkish",
@@ -2386,6 +2477,7 @@
    "authors": [
     "Tove Ditlevsen"
    ],
+   "series": "Copenhagen Trilogy serisi",
    "year": 1971,
    "pages": 144,
    "language": "English",
@@ -2410,6 +2502,7 @@
    "authors": [
     "Zeynep Dereli"
    ],
+   "series": null,
    "year": 2019,
    "pages": 152,
    "language": "Turkish",
@@ -2436,6 +2529,7 @@
    "authors": [
     "Wilhelm Reich"
    ],
+   "series": null,
    "year": 1946,
    "pages": 160,
    "language": "Turkish",
@@ -2462,6 +2556,7 @@
    "authors": [
     "Cixin Liu"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -2488,6 +2583,7 @@
    "authors": [
     "Celeste Headlee"
    ],
+   "series": null,
    "year": 2020,
    "pages": 288,
    "language": "English",
@@ -2517,6 +2613,7 @@
     "Sarah Elk",
     "Steve Berez"
    ],
+   "series": null,
    "year": 2020,
    "pages": 265,
    "language": "English",
@@ -2543,6 +2640,7 @@
    "authors": [
     "Peyami Safa"
    ],
+   "series": null,
    "year": 1930,
    "pages": 112,
    "language": "Turkish",
@@ -2569,6 +2667,7 @@
    "authors": [
     "Miguel de Cervantes Saavedra"
    ],
+   "series": null,
    "year": 1605,
    "pages": 1023,
    "language": "English",
@@ -2595,6 +2694,7 @@
    "authors": [
     "Frank Herbert"
    ],
+   "series": "Dune serisi",
    "year": 1969,
    "pages": null,
    "language": "English",
@@ -2621,6 +2721,7 @@
    "authors": [
     "Frank Herbert"
    ],
+   "series": "Dune serisi",
    "year": 1965,
    "pages": 688,
    "language": "English",
@@ -2649,6 +2750,7 @@
    "authors": [
     "Aleksandros Papadiamantis"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -2675,6 +2777,7 @@
    "authors": [
     "John Stuart Mill"
    ],
+   "series": null,
    "year": 1976,
    "pages": 64,
    "language": "Turkish",
@@ -2701,6 +2804,7 @@
    "authors": [
     "Ha-Joon Chang"
    ],
+   "series": null,
    "year": 2014,
    "pages": null,
    "language": "English",
@@ -2727,6 +2831,7 @@
    "authors": [
     "Tara Westover"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -2753,6 +2858,7 @@
    "authors": [
     "Ashlee Vance"
    ],
+   "series": null,
    "year": 2015,
    "pages": 392,
    "language": "English",
@@ -2779,6 +2885,7 @@
    "authors": [
     "Karen Hao"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -2806,6 +2913,7 @@
    "authors": [
     "Niall Ferguson"
    ],
+   "series": null,
    "year": 2003,
    "pages": 422,
    "language": "English",
@@ -2830,6 +2938,7 @@
    "authors": [
     "Emrah Serbes"
    ],
+   "series": null,
    "year": 2008,
    "pages": 143,
    "language": "English",
@@ -2856,6 +2965,7 @@
    "authors": [
     "İlber Ortaylı"
    ],
+   "series": null,
    "year": 2009,
    "pages": 288,
    "language": "Turkish",
@@ -2880,6 +2990,7 @@
    "authors": [
     "George Orwell"
    ],
+   "series": null,
    "year": 2012,
    "pages": null,
    "language": "English",
@@ -2906,6 +3017,7 @@
    "authors": [
     "Kenneth S. Rubin"
    ],
+   "series": null,
    "year": 2012,
    "pages": 797,
    "language": "English",
@@ -2932,6 +3044,7 @@
    "authors": [
     "Dolly Alderton"
    ],
+   "series": null,
    "year": 2017,
    "pages": null,
    "language": "English",
@@ -2958,6 +3071,7 @@
    "authors": [
     "John Green"
    ],
+   "series": null,
    "year": 2025,
    "pages": 198,
    "language": "English",
@@ -2985,6 +3099,7 @@
    "authors": [
     "Matilda Gosling"
    ],
+   "series": null,
    "year": 2024,
    "pages": 296,
    "language": "English",
@@ -3011,6 +3126,7 @@
    "authors": [
     "Peyami Safa"
    ],
+   "series": null,
    "year": 1990,
    "pages": 297,
    "language": "Turkish",
@@ -3037,6 +3153,7 @@
    "authors": [
     "Charles Bukowski"
    ],
+   "series": null,
    "year": 1975,
    "pages": 205,
    "language": "English",
@@ -3063,6 +3180,7 @@
    "authors": [
     "Peyami Safa"
    ],
+   "series": null,
    "year": 1931,
    "pages": 127,
    "language": "English",
@@ -3089,6 +3207,7 @@
    "authors": [
     "Vladimir Bartol"
    ],
+   "series": null,
    "year": 1938,
    "pages": 510,
    "language": "English",
@@ -3115,6 +3234,7 @@
    "authors": [
     "Zadie Smith"
    ],
+   "series": null,
    "year": 2018,
    "pages": 464,
    "language": "English",
@@ -3142,6 +3262,7 @@
    "authors": [
     "Ali Abdaal"
    ],
+   "series": null,
    "year": 2023,
    "pages": 292,
    "language": "English",
@@ -3171,6 +3292,7 @@
    "authors": [
     "Chuck Palahniuk"
    ],
+   "series": null,
    "year": 1996,
    "pages": 224,
    "language": "English",
@@ -3198,6 +3320,7 @@
     "Alexandra Hourigan",
     "Sally McMullen"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -3225,6 +3348,7 @@
     "Ryan Ripley",
     "Todd Miller"
    ],
+   "series": null,
    "year": 2020,
    "pages": 242,
    "language": "English",
@@ -3251,6 +3375,7 @@
    "authors": [
     "Michael Reid"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -3278,6 +3403,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1993,
    "pages": 464,
    "language": "English",
@@ -3304,6 +3430,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1986,
    "pages": null,
    "language": "English",
@@ -3330,6 +3457,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1952,
    "pages": 256,
    "language": "English",
@@ -3356,6 +3484,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1982,
    "pages": null,
    "language": "English",
@@ -3382,6 +3511,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": "Foundation serisi",
    "year": 1951,
    "pages": null,
    "language": "English",
@@ -3408,6 +3538,7 @@
    "authors": [
     "Oliver Burkeman"
    ],
+   "series": null,
    "year": 2021,
    "pages": 288,
    "language": "English",
@@ -3436,6 +3567,7 @@
    "authors": [
     "Ahmed Saadawi"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -3462,6 +3594,7 @@
    "authors": [
     "J.D. Salinger"
    ],
+   "series": null,
    "year": 1957,
    "pages": 201,
    "language": "English",
@@ -3489,6 +3622,7 @@
     "Steven D. Levitt",
     "Stephen J. Dubner"
    ],
+   "series": null,
    "year": 2005,
    "pages": 268,
    "language": "English",
@@ -3515,6 +3649,7 @@
    "authors": [
     "Lea Ypi"
    ],
+   "series": null,
    "year": 2021,
    "pages": 300,
    "language": "English",
@@ -3542,6 +3677,7 @@
    "authors": [
     "Alejandro Puyuna"
    ],
+   "series": null,
    "year": 2024,
    "pages": 448,
    "language": "English",
@@ -3570,6 +3706,7 @@
    "authors": [
     "Caroline Maguire"
    ],
+   "series": null,
    "year": 2026,
    "pages": null,
    "language": "English",
@@ -3596,6 +3733,7 @@
    "authors": [
     "Alejandra Banca"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -3622,6 +3760,7 @@
    "authors": [
     "Alvin Toffler"
    ],
+   "series": null,
    "year": 1970,
    "pages": 528,
    "language": "English",
@@ -3648,6 +3787,7 @@
    "authors": [
     "Eric Berne"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -3674,6 +3814,7 @@
    "authors": [
     "Matt Haig"
    ],
+   "series": null,
    "year": 2026,
    "pages": null,
    "language": "English",
@@ -3698,6 +3839,7 @@
    "authors": [
     "Siddhartha Mukherjee"
    ],
+   "series": null,
    "year": 2016,
    "pages": 616,
    "language": "Turkish",
@@ -3724,6 +3866,7 @@
    "authors": [
     "Bobby Duffy"
    ],
+   "series": null,
    "year": null,
    "pages": 304,
    "language": "English",
@@ -3748,6 +3891,7 @@
    "authors": [
     "Luc Ferry"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "Turkish",
@@ -3775,6 +3919,7 @@
    "authors": [
     "Amy Gallo"
    ],
+   "series": null,
    "year": 2022,
    "pages": null,
    "language": "English",
@@ -3802,6 +3947,7 @@
    "authors": [
     "Frank Herbert"
    ],
+   "series": "Dune serisi",
    "year": 1981,
    "pages": null,
    "language": "English",
@@ -3828,6 +3974,7 @@
    "authors": [
     "Bo Seo"
    ],
+   "series": null,
    "year": 2022,
    "pages": null,
    "language": "English",
@@ -3854,6 +4001,7 @@
    "authors": [
     "Dr. Becky Kennedy"
    ],
+   "series": null,
    "year": 2022,
    "pages": null,
    "language": "English",
@@ -3880,6 +4028,7 @@
    "authors": [
     "Great Thinkers"
    ],
+   "series": null,
    "year": 2016,
    "pages": 300,
    "language": "English",
@@ -3907,6 +4056,7 @@
    "authors": [
     "Jared Diamond"
    ],
+   "series": null,
    "year": 1997,
    "pages": null,
    "language": "English",
@@ -3933,6 +4083,7 @@
    "authors": [
     "Douglas R. Hofstadter"
    ],
+   "series": null,
    "year": 1979,
    "pages": null,
    "language": "English",
@@ -3960,6 +4111,7 @@
    "authors": [
     "Mustafa Kemal Atatürk"
    ],
+   "series": null,
    "year": 1927,
    "pages": 232,
    "language": "Turkish",
@@ -3987,6 +4139,7 @@
    "authors": [
     "William B. Irvine"
    ],
+   "series": null,
    "year": 2008,
    "pages": 296,
    "language": "Turkish",
@@ -4014,6 +4167,7 @@
    "authors": [
     "Harvard Business Publishing"
    ],
+   "series": null,
    "year": 2005,
    "pages": 208,
    "language": "English",
@@ -4041,6 +4195,7 @@
    "authors": [
     "Maggie O'Farrell"
    ],
+   "series": null,
    "year": 2020,
    "pages": 320,
    "language": "Turkish",
@@ -4069,6 +4224,7 @@
    "authors": [
     "Antonio Gramsci"
    ],
+   "series": null,
    "year": 1986,
    "pages": 356,
    "language": "Turkish",
@@ -4095,6 +4251,7 @@
    "authors": [
     "J.K. Rowling"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -4121,6 +4278,7 @@
    "authors": [
     "J.K. Rowling"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -4147,6 +4305,7 @@
    "authors": [
     "J.K. Rowling"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -4173,6 +4332,7 @@
    "authors": [
     "J.K. Rowling"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -4199,6 +4359,7 @@
    "authors": [
     "J.K. Rowling"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -4225,6 +4386,7 @@
    "authors": [
     "J.K. Rowling"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -4251,6 +4413,7 @@
    "authors": [
     "J.K. Rowling"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -4277,6 +4440,7 @@
    "authors": [
     "George Orwell"
    ],
+   "series": null,
    "year": 2003,
    "pages": 400,
    "language": "English",
@@ -4303,6 +4467,7 @@
    "authors": [
     "Marie Haddou"
    ],
+   "series": null,
    "year": 2020,
    "pages": null,
    "language": "Turkish",
@@ -4330,6 +4495,7 @@
    "authors": [
     "Banu Mushtaq"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -4356,6 +4522,7 @@
    "authors": [
     "Hannah Fry"
    ],
+   "series": null,
    "year": 2018,
    "pages": 256,
    "language": "English",
@@ -4383,6 +4550,7 @@
    "authors": [
     "Frank Herbert"
    ],
+   "series": "Dune serisi",
    "year": 1984,
    "pages": null,
    "language": "English",
@@ -4409,6 +4577,7 @@
    "authors": [
     "Ayad Akhtar"
    ],
+   "series": null,
    "year": 2020,
    "pages": 368,
    "language": "English",
@@ -4436,6 +4605,7 @@
    "authors": [
     "Timothy Garton Ash"
    ],
+   "series": null,
    "year": 2023,
    "pages": 384,
    "language": "English",
@@ -4460,6 +4630,7 @@
    "authors": [
     "Yuval Noah Harari"
    ],
+   "series": null,
    "year": 2015,
    "pages": 450,
    "language": "English",
@@ -4487,6 +4658,7 @@
     "Nir Eyal",
     "Ryan Hoover"
    ],
+   "series": null,
    "year": 2013,
    "pages": 256,
    "language": "English",
@@ -4517,6 +4689,7 @@
    "authors": [
     "Patrick Dixon"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -4543,6 +4716,7 @@
    "authors": [
     "Joe Studwell"
    ],
+   "series": null,
    "year": 2013,
    "pages": 320,
    "language": "English",
@@ -4571,6 +4745,7 @@
     "Steven Levitsky",
     "Daniel Ziblatt"
    ],
+   "series": null,
    "year": 2018,
    "pages": 320,
    "language": "English",
@@ -4597,6 +4772,7 @@
    "authors": [
     "Erin Claire Jones"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -4623,6 +4799,7 @@
    "authors": [
     "Devi Sridhar"
    ],
+   "series": null,
    "year": 2025,
    "pages": 314,
    "language": "English",
@@ -4649,6 +4826,7 @@
    "authors": [
     "James Sexton"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -4675,6 +4853,7 @@
    "authors": [
     "Robin Dunbar"
    ],
+   "series": null,
    "year": 2022,
    "pages": null,
    "language": "English",
@@ -4701,6 +4880,7 @@
    "authors": [
     "David Brooks"
    ],
+   "series": null,
    "year": 2023,
    "pages": null,
    "language": "English",
@@ -4728,6 +4908,7 @@
    "authors": [
     "Darrell Huff"
    ],
+   "series": null,
    "year": 1954,
    "pages": 144,
    "language": "English",
@@ -4755,6 +4936,7 @@
    "authors": [
     "Yung Pueblo"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -4782,6 +4964,7 @@
    "authors": [
     "Matt Parker"
    ],
+   "series": null,
    "year": 2019,
    "pages": 314,
    "language": "English",
@@ -4806,6 +4989,7 @@
    "authors": [
     "Dan Simmons"
    ],
+   "series": null,
    "year": 1989,
    "pages": null,
    "language": "English",
@@ -4832,6 +5016,7 @@
    "authors": [
     "Terry Hayes"
    ],
+   "series": null,
    "year": 2013,
    "pages": 612,
    "language": "English",
@@ -4856,6 +5041,7 @@
    "authors": [
     "Douglas R. Hofstadter"
    ],
+   "series": null,
    "year": 2007,
    "pages": null,
    "language": "English",
@@ -4883,6 +5069,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1950,
    "pages": 224,
    "language": "English",
@@ -4909,6 +5096,7 @@
    "authors": [
     "Justin Haynes"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -4936,6 +5124,7 @@
     "Eliezer Yudkowsky",
     "Nate Soares"
    ],
+   "series": null,
    "year": 2025,
    "pages": 256,
    "language": "English",
@@ -4963,6 +5152,7 @@
    "authors": [
     "V. S. Naipul"
    ],
+   "series": null,
    "year": 1971,
    "pages": 246,
    "language": "English",
@@ -4991,6 +5181,7 @@
    "authors": [
     "Lea Ypi"
    ],
+   "series": null,
    "year": 2025,
    "pages": 368,
    "language": "English",
@@ -5019,6 +5210,7 @@
     "Nir Eyal",
     "Julie Li"
    ],
+   "series": null,
    "year": 2019,
    "pages": 290,
    "language": "English",
@@ -5047,6 +5239,7 @@
    "authors": [
     "Sally Rooney"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -5073,6 +5266,7 @@
    "authors": [
     "Orhan Pamuk"
    ],
+   "series": null,
    "year": 2003,
    "pages": 348,
    "language": "English",
@@ -5097,6 +5291,7 @@
    "authors": [
     "Karina Sainz Borgo"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -5123,6 +5318,7 @@
    "authors": [
     "Charlotte Brontë"
    ],
+   "series": null,
    "year": 1847,
    "pages": 532,
    "language": "English",
@@ -5149,6 +5345,7 @@
    "authors": [
     "Tessa West"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -5175,6 +5372,7 @@
    "authors": [
     "Richard Bach"
    ],
+   "series": null,
    "year": 1970,
    "pages": 112,
    "language": "English",
@@ -5201,6 +5399,7 @@
    "authors": [
     "Haruki Murakami"
    ],
+   "series": null,
    "year": 2014,
    "pages": 219,
    "language": "Turkish",
@@ -5227,6 +5426,7 @@
    "authors": [
     "Jenny Erpenbeck"
    ],
+   "series": null,
    "year": 2021,
    "pages": 293,
    "language": "English",
@@ -5251,6 +5451,7 @@
    "authors": [
     "Charles Bukowski"
    ],
+   "series": null,
    "year": 1999,
    "pages": 144,
    "language": "English",
@@ -5277,6 +5478,7 @@
    "authors": [
     "Orhan Pamuk"
    ],
+   "series": null,
    "year": 2002,
    "pages": 463,
    "language": "English",
@@ -5303,6 +5505,7 @@
    "authors": [
     "Orhan Pamuk"
    ],
+   "series": null,
    "year": 1990,
    "pages": 512,
    "language": "Turkish",
@@ -5331,6 +5534,7 @@
    "authors": [
     "Cixin Liu"
    ],
+   "series": null,
    "year": 2021,
    "pages": null,
    "language": "Turkish",
@@ -5357,6 +5561,7 @@
    "authors": [
     "R.F. Kuang"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -5383,6 +5588,7 @@
    "authors": [
     "Adam Phillips"
    ],
+   "series": null,
    "year": 2012,
    "pages": 166,
    "language": "Turkish",
@@ -5409,6 +5615,7 @@
    "authors": [
     "Haruki Murakami"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -5435,6 +5642,7 @@
    "authors": [
     "Plato"
    ],
+   "series": null,
    "year": -385,
    "pages": 56,
    "language": "Turkish",
@@ -5461,6 +5669,7 @@
    "authors": [
     "Eduardo Galeano"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -5487,6 +5696,7 @@
    "authors": [
     "Arundhati Roy"
    ],
+   "series": null,
    "year": 1997,
    "pages": 362,
    "language": "Turkish",
@@ -5513,6 +5723,7 @@
    "authors": [
     "Hasan Cemal"
    ],
+   "series": null,
    "year": 2003,
    "pages": 588,
    "language": "Turkish",
@@ -5539,6 +5750,7 @@
    "authors": [
     "Merry E. Wiesner-Hanks"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "Turkish",
@@ -5565,6 +5777,7 @@
    "authors": [
     "Pat Flynn"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -5592,6 +5805,7 @@
    "authors": [
     "Max Tegmark"
    ],
+   "series": null,
    "year": 2017,
    "pages": 384,
    "language": "English",
@@ -5620,6 +5834,7 @@
    "authors": [
     "Mark Pincus"
    ],
+   "series": null,
    "year": 2026,
    "pages": null,
    "language": "English",
@@ -5646,6 +5861,7 @@
    "authors": [
     "Douglas Adams"
    ],
+   "series": null,
    "year": 2010,
    "pages": null,
    "language": "English",
@@ -5672,6 +5888,7 @@
    "authors": [
     "Bridget Read"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -5699,6 +5916,7 @@
    "authors": [
     "José Saramago"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -5725,6 +5943,7 @@
    "authors": [
     "Johann Hari"
    ],
+   "series": null,
    "year": 2018,
    "pages": 336,
    "language": "English",
@@ -5753,6 +5972,7 @@
    "authors": [
     "James Muldoon"
    ],
+   "series": null,
    "year": 2026,
    "pages": 250,
    "language": "English",
@@ -5780,6 +6000,7 @@
    "authors": [
     "Sang Young Park"
    ],
+   "series": null,
    "year": 2019,
    "pages": 217,
    "language": "English",
@@ -5804,6 +6025,7 @@
    "authors": [
     "Lionel Barber"
    ],
+   "series": null,
    "year": null,
    "pages": 336,
    "language": "English",
@@ -5828,6 +6050,7 @@
    "authors": [
     "John Markoff"
    ],
+   "series": null,
    "year": 2015,
    "pages": null,
    "language": "English",
@@ -5854,6 +6077,7 @@
    "authors": [
     "Patrick Henry Winston"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -5880,6 +6104,7 @@
    "authors": [
     "Dominica DeGrandis"
    ],
+   "series": null,
    "year": 2017,
    "pages": 224,
    "language": "English",
@@ -5907,6 +6132,7 @@
    "authors": [
     "Roxie Nafousi"
    ],
+   "series": null,
    "year": 2022,
    "pages": null,
    "language": "English",
@@ -5933,6 +6159,7 @@
    "authors": [
     "Slavoj Žižek"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -5959,6 +6186,7 @@
    "authors": [
     "Cathy O'Neil"
    ],
+   "series": null,
    "year": 2016,
    "pages": 256,
    "language": "Turkish",
@@ -5985,6 +6213,7 @@
    "authors": [
     "John Doerr"
    ],
+   "series": null,
    "year": 2018,
    "pages": 320,
    "language": "English",
@@ -6013,6 +6242,7 @@
    "authors": [
     "Samuel P. Huntington"
    ],
+   "series": null,
    "year": 1996,
    "pages": 264,
    "language": "Turkish",
@@ -6039,6 +6269,7 @@
    "authors": [
     "Marcus Aurelius"
    ],
+   "series": null,
    "year": 180,
    "pages": 254,
    "language": "English",
@@ -6066,6 +6297,7 @@
    "authors": [
     "Refik Halid Karay"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "Turkish",
@@ -6092,6 +6324,7 @@
    "authors": [
     "Graham Greene"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "Turkish",
@@ -6118,6 +6351,7 @@
    "authors": [
     "Salman Rushdie"
    ],
+   "series": null,
    "year": 1981,
    "pages": 560,
    "language": "English",
@@ -6146,6 +6380,7 @@
    "authors": [
     "Noah Kagan"
    ],
+   "series": null,
    "year": 2024,
    "pages": 0,
    "language": "English",
@@ -6174,6 +6409,7 @@
    "authors": [
     "Claude Levi-Strauss"
    ],
+   "series": null,
    "year": 2013,
    "pages": null,
    "language": "Turkish",
@@ -6200,6 +6436,7 @@
    "authors": [
     "Jana Schaich Borg"
    ],
+   "series": null,
    "year": 2024,
    "pages": 279,
    "language": "English",
@@ -6227,6 +6464,7 @@
    "authors": [
     "Homéric"
    ],
+   "series": null,
    "year": 1998,
    "pages": 452,
    "language": "Turkish",
@@ -6253,6 +6491,7 @@
    "authors": [
     "Sally Rooney"
    ],
+   "series": null,
    "year": 2019,
    "pages": null,
    "language": "English",
@@ -6279,6 +6518,7 @@
    "authors": [
     "Bernardine Evaristo"
    ],
+   "series": null,
    "year": 2014,
    "pages": null,
    "language": "English",
@@ -6305,6 +6545,7 @@
    "authors": [
     "Arthur Schopenhauer"
    ],
+   "series": null,
    "year": 1851,
    "pages": 56,
    "language": "Turkish",
@@ -6331,6 +6572,7 @@
    "authors": [
     "Bertrand Russell"
    ],
+   "series": null,
    "year": 1930,
    "pages": 135,
    "language": "English",
@@ -6358,6 +6600,7 @@
     "José Saramago",
     "Günter Grass"
    ],
+   "series": null,
    "year": 2014,
    "pages": 130,
    "language": "Turkish",
@@ -6384,6 +6627,7 @@
    "authors": [
     "Brendon Burchard"
    ],
+   "series": null,
    "year": 2017,
    "pages": 448,
    "language": "Turkish",
@@ -6410,6 +6654,7 @@
    "authors": [
     "William Gibson"
    ],
+   "series": null,
    "year": 1984,
    "pages": 271,
    "language": "English",
@@ -6438,6 +6683,7 @@
    "authors": [
     "Nikolai Gogol"
    ],
+   "series": null,
    "year": 1835,
    "pages": 56,
    "language": "Turkish",
@@ -6464,6 +6710,7 @@
    "authors": [
     "Kazuo Ishiguro"
    ],
+   "series": null,
    "year": 2005,
    "pages": null,
    "language": "English",
@@ -6490,6 +6737,7 @@
    "authors": [
     "Graham E. Fuller"
    ],
+   "series": null,
    "year": 2007,
    "pages": 160,
    "language": "English",
@@ -6516,6 +6764,7 @@
    "authors": [
     "Yuval Noah Harari"
    ],
+   "series": null,
    "year": 2024,
    "pages": 450,
    "language": "English",
@@ -6544,6 +6793,7 @@
    "authors": [
     "Gabriel García Márquez"
    ],
+   "series": null,
    "year": 1961,
    "pages": 80,
    "language": "English",
@@ -6570,6 +6820,7 @@
    "authors": [
     "Ryszard Kapuściński"
    ],
+   "series": null,
    "year": 2017,
    "pages": null,
    "language": "English",
@@ -6596,6 +6847,7 @@
    "authors": [
     "Kazuo Ishiguro"
    ],
+   "series": null,
    "year": 2022,
    "pages": null,
    "language": "English",
@@ -6622,6 +6874,7 @@
    "authors": [
     "Charles Bukowski"
    ],
+   "series": null,
    "year": 1969,
    "pages": 204,
    "language": "English",
@@ -6648,6 +6901,7 @@
    "authors": [
     "George Orwell"
    ],
+   "series": null,
    "year": 2017,
    "pages": null,
    "language": "English",
@@ -6675,11 +6929,12 @@
     "Richard H. Thaler",
     "Cass R. Sunstein"
    ],
+   "series": null,
    "year": 2008,
    "pages": 384,
    "language": "English",
    "formats": [],
-   "status": "To Read",
+   "status": "Reading",
    "rating": null,
    "topics": [
     "Thinking & Decision Making"
@@ -6699,6 +6954,7 @@
    "authors": [
     "Homeros"
    ],
+   "series": null,
    "year": 2011,
    "pages": null,
    "language": "English",
@@ -6725,6 +6981,7 @@
    "authors": [
     "Gülten Dayıoğlu"
    ],
+   "series": null,
    "year": 2004,
    "pages": 111,
    "language": "Turkish",
@@ -6749,6 +7006,7 @@
    "authors": [
     "Paulo Coelho"
    ],
+   "series": null,
    "year": 2003,
    "pages": 238,
    "language": "English",
@@ -6775,6 +7033,7 @@
    "authors": [
     "Henry Kissinger"
    ],
+   "series": null,
    "year": 2011,
    "pages": null,
    "language": "English",
@@ -6801,6 +7060,7 @@
    "authors": [
     "Gabriel García Márquez"
    ],
+   "series": null,
    "year": 1967,
    "pages": 417,
    "language": "English",
@@ -6828,6 +7088,7 @@
     "Thomas H. Davenport",
     "Julia Kirby"
    ],
+   "series": null,
    "year": 2016,
    "pages": null,
    "language": "English",
@@ -6855,6 +7116,7 @@
    "authors": [
     "Eduardo Galeano"
    ],
+   "series": null,
    "year": 1971,
    "pages": 317,
    "language": "English",
@@ -6883,6 +7145,7 @@
    "authors": [
     "Johan Norberg"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -6910,6 +7173,7 @@
    "authors": [
     "Samantha Harvey"
    ],
+   "series": null,
    "year": 2023,
    "pages": 224,
    "language": "English",
@@ -6938,6 +7202,7 @@
    "authors": [
     "Orhan Pamuk"
    ],
+   "series": null,
    "year": 2007,
    "pages": 432,
    "language": "English",
@@ -6966,6 +7231,7 @@
     "Heather Montgomery",
     "Kieron Sheehy"
    ],
+   "series": null,
    "year": 2018,
    "pages": null,
    "language": "English",
@@ -6993,6 +7259,7 @@
     "Arkadi Strugatski",
     "Boris Strugatski"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -7019,6 +7286,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -7045,6 +7313,7 @@
    "authors": [
     "Patrick Süskind"
    ],
+   "series": null,
    "year": 1985,
    "pages": 255,
    "language": "English",
@@ -7072,6 +7341,7 @@
     "Jim Benson",
     "Tonianne DeMaria Barry"
    ],
+   "series": null,
    "year": 2011,
    "pages": 218,
    "language": "English",
@@ -7098,6 +7368,7 @@
    "authors": [
     "Andrew Brodsky"
    ],
+   "series": null,
    "year": 2023,
    "pages": 220,
    "language": "English",
@@ -7125,6 +7396,7 @@
    "authors": [
     "Rory Stewart"
    ],
+   "series": null,
    "year": 2023,
    "pages": 447,
    "language": "English",
@@ -7153,6 +7425,7 @@
    "authors": [
     "Charles Bukowski"
    ],
+   "series": null,
    "year": 1971,
    "pages": 162,
    "language": "English",
@@ -7179,6 +7452,7 @@
    "authors": [
     "Daron Acemoğlu"
    ],
+   "series": null,
    "year": 2023,
    "pages": 560,
    "language": "English",
@@ -7207,6 +7481,7 @@
    "authors": [
     "Edward de Bono"
    ],
+   "series": null,
    "year": 2009,
    "pages": 156,
    "language": "English",
@@ -7233,6 +7508,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1988,
    "pages": 530,
    "language": "English",
@@ -7259,6 +7535,7 @@
    "authors": [
     "Tim Marshall"
    ],
+   "series": null,
    "year": 2015,
    "pages": 256,
    "language": "English",
@@ -7286,6 +7563,7 @@
    "authors": [
     "Matt Lemay"
    ],
+   "series": null,
    "year": 2017,
    "pages": 430,
    "language": "English",
@@ -7315,6 +7593,7 @@
     "Evan Ryan",
     "Michael Connors"
    ],
+   "series": null,
    "year": 2017,
    "pages": 358,
    "language": "English",
@@ -7341,6 +7620,7 @@
    "authors": [
     "Noam Chomsky"
    ],
+   "series": null,
    "year": 1998,
    "pages": 175,
    "language": "English",
@@ -7367,6 +7647,7 @@
    "authors": [
     "Johan Norberg"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -7394,6 +7675,7 @@
    "authors": [
     "Andy Weir"
    ],
+   "series": null,
    "year": 2021,
    "pages": 496,
    "language": "English",
@@ -7422,6 +7704,7 @@
    "authors": [
     "Paul Lynch"
    ],
+   "series": null,
    "year": 2023,
    "pages": null,
    "language": "English",
@@ -7450,6 +7733,7 @@
    "authors": [
     "Cal Newport"
    ],
+   "series": null,
    "year": 2018,
    "pages": null,
    "language": "Turkish",
@@ -7476,6 +7760,7 @@
    "authors": [
     "Tibor Rutar"
    ],
+   "series": null,
    "year": 2021,
    "pages": null,
    "language": "English",
@@ -7502,6 +7787,7 @@
    "authors": [
     "Chris Dixon"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -7528,6 +7814,7 @@
    "authors": [
     "Daron Acemoğlu"
    ],
+   "series": null,
    "year": 2021,
    "pages": null,
    "language": "English",
@@ -7555,6 +7842,7 @@
    "authors": [
     "Dan Heath"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -7582,6 +7870,7 @@
    "authors": [
     "Nicole Vignola"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -7609,6 +7898,7 @@
    "authors": [
     "Arkady and Boris Strugatsky"
    ],
+   "series": null,
    "year": 1972,
    "pages": 209,
    "language": "English",
@@ -7635,6 +7925,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -7661,6 +7952,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -7687,6 +7979,7 @@
    "authors": [
     "Martin Ford"
    ],
+   "series": null,
    "year": 2015,
    "pages": 336,
    "language": "Turkish",
@@ -7713,6 +8006,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1985,
    "pages": 512,
    "language": "English",
@@ -7739,6 +8033,7 @@
    "authors": [
     "Martin Ford"
    ],
+   "series": null,
    "year": 2021,
    "pages": null,
    "language": "English",
@@ -7766,6 +8061,7 @@
    "authors": [
     "Charles Bukowski"
    ],
+   "series": null,
    "year": 1962,
    "pages": 497,
    "language": "English",
@@ -7792,6 +8088,7 @@
    "authors": [
     "Gustave Flaubert"
    ],
+   "series": null,
    "year": 1877,
    "pages": 56,
    "language": "Turkish",
@@ -7818,6 +8115,7 @@
    "authors": [
     "Haruki Murakami"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -7844,6 +8142,7 @@
    "authors": [
     "Elif Shafak"
    ],
+   "series": null,
    "year": 2018,
    "pages": 220,
    "language": "Turkish",
@@ -7870,6 +8169,7 @@
    "authors": [
     "Yuval Noah Harari"
    ],
+   "series": null,
    "year": 2011,
    "pages": 512,
    "language": "English",
@@ -7896,6 +8196,7 @@
    "authors": [
     "Jeff Sutherland"
    ],
+   "series": null,
    "year": 2014,
    "pages": null,
    "language": "English",
@@ -7922,6 +8223,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1953,
    "pages": 256,
    "language": "English",
@@ -7948,6 +8250,7 @@
    "authors": [
     "George Orwell"
    ],
+   "series": null,
    "year": 2016,
    "pages": null,
    "language": "English",
@@ -7974,6 +8277,7 @@
    "authors": [
     "Victor Hugo"
    ],
+   "series": null,
    "year": 1862,
    "pages": 1488,
    "language": "English",
@@ -8000,6 +8304,7 @@
    "authors": [
     "Amin Maalouf"
    ],
+   "series": null,
    "year": 1988,
    "pages": 318,
    "language": "English",
@@ -8026,6 +8331,7 @@
    "authors": [
     "T.E. Lawrence"
    ],
+   "series": null,
    "year": 2000,
    "pages": null,
    "language": "English",
@@ -8052,6 +8358,7 @@
    "authors": [
     "Danyah Miller"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -8078,6 +8385,7 @@
    "authors": [
     "Rita Guibert"
    ],
+   "series": null,
    "year": 2015,
    "pages": null,
    "language": "English",
@@ -8104,6 +8412,7 @@
    "authors": [
     "Latife Tekin"
    ],
+   "series": null,
    "year": 1983,
    "pages": 240,
    "language": "Turkish",
@@ -8128,6 +8437,7 @@
    "authors": [
     "Alexander Pushkin"
    ],
+   "series": null,
    "year": 1823,
    "pages": 110,
    "language": "Turkish",
@@ -8154,6 +8464,7 @@
    "authors": [
     "Ryszard Kapuściński"
    ],
+   "series": null,
    "year": 1982,
    "pages": 160,
    "language": "English",
@@ -8181,6 +8492,7 @@
    "authors": [
     "Harvard Business Review"
    ],
+   "series": null,
    "year": 2020,
    "pages": 248,
    "language": "Turkish",
@@ -8207,6 +8519,7 @@
    "authors": [
     "Hermann Hesse"
    ],
+   "series": null,
    "year": 1922,
    "pages": 152,
    "language": "English",
@@ -8234,6 +8547,7 @@
    "authors": [
     "J.R.R. Tolkien"
    ],
+   "series": null,
    "year": 2015,
    "pages": null,
    "language": "Turkish",
@@ -8260,6 +8574,7 @@
    "authors": [
     "John Lynch"
    ],
+   "series": null,
    "year": 2006,
    "pages": 256,
    "language": "English",
@@ -8290,6 +8605,7 @@
    "authors": [
     "Rodrigo Blanco Calderón"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -8316,6 +8632,7 @@
    "authors": [
     "Jean-Jacques Rousseau"
    ],
+   "series": null,
    "year": 2020,
    "pages": 96,
    "language": "Turkish",
@@ -8342,6 +8659,7 @@
    "authors": [
     "Mick Herron"
    ],
+   "series": null,
    "year": 2010,
    "pages": 328,
    "language": "English",
@@ -8366,6 +8684,7 @@
    "authors": [
     "Cal Newport"
    ],
+   "series": null,
    "year": 2024,
    "pages": 256,
    "language": "English",
@@ -8394,6 +8713,7 @@
    "authors": [
     "Diane Weston"
    ],
+   "series": null,
    "year": 2019,
    "pages": null,
    "language": "English",
@@ -8420,6 +8740,7 @@
    "authors": [
     "Sue Hutchings"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -8446,6 +8767,7 @@
    "authors": [
     "Jostein Gaarder"
    ],
+   "series": null,
    "year": 1991,
    "pages": 591,
    "language": "Turkish",
@@ -8472,6 +8794,7 @@
    "authors": [
     "Philip Roth"
    ],
+   "series": null,
    "year": 2006,
    "pages": 108,
    "language": "English",
@@ -8498,6 +8821,7 @@
    "authors": [
     "Bill Gates"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -8524,6 +8848,7 @@
    "authors": [
     "Simon Sinek"
    ],
+   "series": null,
    "year": 2009,
    "pages": 256,
    "language": "English",
@@ -8550,6 +8875,7 @@
    "authors": [
     "Johann Hari"
    ],
+   "series": null,
    "year": 2022,
    "pages": 11,
    "language": "English",
@@ -8579,6 +8905,7 @@
    "authors": [
     "Reid Hoffman"
    ],
+   "series": null,
    "year": 2024,
    "pages": 310,
    "language": "English",
@@ -8606,6 +8933,7 @@
    "authors": [
     "Charles Duhigg"
    ],
+   "series": null,
    "year": 2024,
    "pages": 320,
    "language": "English",
@@ -8633,6 +8961,7 @@
    "authors": [
     "Nick Bostrom"
    ],
+   "series": null,
    "year": 2015,
    "pages": null,
    "language": "English",
@@ -8659,6 +8988,7 @@
    "authors": [
     "Hannah Ferguson"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -8686,6 +9016,7 @@
    "authors": [
     "Charles Bukowski"
    ],
+   "series": null,
    "year": 1983,
    "pages": 234,
    "language": "English",
@@ -8710,6 +9041,7 @@
    "authors": [
     "Carmine Gallo"
    ],
+   "series": null,
    "year": 2014,
    "pages": null,
    "language": "English",
@@ -8737,6 +9069,7 @@
    "authors": [
     "H.G. Wells"
    ],
+   "series": null,
    "year": 2019,
    "pages": null,
    "language": "Turkish",
@@ -8763,6 +9096,7 @@
    "authors": [
     "Francis Fukuyama"
    ],
+   "series": null,
    "year": 1992,
    "pages": 525,
    "language": "Turkish",
@@ -8789,6 +9123,7 @@
    "authors": [
     "Uğur Mumcu"
    ],
+   "series": null,
    "year": 1988,
    "pages": 162,
    "language": "English",
@@ -8815,6 +9150,7 @@
    "authors": [
     "Erasmus"
    ],
+   "series": null,
    "year": 2020,
    "pages": 80,
    "language": "Turkish",
@@ -8841,6 +9177,7 @@
    "authors": [
     "Timandra Harkness"
    ],
+   "series": null,
    "year": 2023,
    "pages": 280,
    "language": "English",
@@ -8869,6 +9206,7 @@
    "authors": [
     "Alice Fairfax"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -8895,6 +9233,7 @@
    "authors": [
     "Joe Herbert"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "Turkish",
@@ -8923,6 +9262,7 @@
    "authors": [
     "Sir Arthur Conan Doyle"
    ],
+   "series": null,
    "year": 1981,
    "pages": 285,
    "language": "English",
@@ -8950,6 +9290,7 @@
    "authors": [
     "Paulo Coelho"
    ],
+   "series": null,
    "year": 1988,
    "pages": 197,
    "language": "English",
@@ -8976,6 +9317,7 @@
    "authors": [
     "Vladimir Nabokov"
    ],
+   "series": null,
    "year": 2013,
    "pages": null,
    "language": "English",
@@ -9002,6 +9344,7 @@
    "authors": [
     "Aysegül Savas"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -9030,6 +9373,7 @@
    "authors": [
     "Alain de Botton"
    ],
+   "series": null,
    "year": 2006,
    "pages": 280,
    "language": "English",
@@ -9054,6 +9398,7 @@
    "authors": [
     "Allan Kelly"
    ],
+   "series": null,
    "year": 2019,
    "pages": 184,
    "language": "English",
@@ -9081,6 +9426,7 @@
     "Nandan Nilekani",
     "Tanuj Bhojwani"
    ],
+   "series": null,
    "year": 2022,
    "pages": 256,
    "language": "English",
@@ -9108,6 +9454,7 @@
     "Annie Raser-Rowland",
     "Adam Grubb"
    ],
+   "series": null,
    "year": 2016,
    "pages": null,
    "language": "English",
@@ -9134,6 +9481,7 @@
    "authors": [
     "David Spiegelhalter"
    ],
+   "series": null,
    "year": 2019,
    "pages": 426,
    "language": "English",
@@ -9160,6 +9508,7 @@
    "authors": [
     "Michael McCaughan"
    ],
+   "series": null,
    "year": 2005,
    "pages": 100,
    "language": "English",
@@ -9184,6 +9533,7 @@
    "authors": [
     "Philippa Perry"
    ],
+   "series": null,
    "year": 2019,
    "pages": 266,
    "language": "English",
@@ -9208,6 +9558,7 @@
    "authors": [
     "Johan Norberg"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -9235,6 +9586,7 @@
    "authors": [
     "J.D. Salinger"
    ],
+   "series": null,
    "year": 1951,
    "pages": 277,
    "language": "English",
@@ -9261,6 +9613,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1953,
    "pages": 206,
    "language": "English",
@@ -9287,6 +9640,7 @@
    "authors": [
     "Dave Eggers"
    ],
+   "series": null,
    "year": 2013,
    "pages": null,
    "language": "English",
@@ -9314,6 +9668,7 @@
    "authors": [
     "Walter Isaacson"
    ],
+   "series": null,
    "year": 2021,
    "pages": 536,
    "language": "English",
@@ -9341,6 +9696,7 @@
    "authors": [
     "Mustafa Suleyman"
    ],
+   "series": null,
    "year": 2023,
    "pages": null,
    "language": "English",
@@ -9370,6 +9726,7 @@
    "authors": [
     "Mikael Krogerus"
    ],
+   "series": null,
    "year": 2018,
    "pages": 192,
    "language": "English",
@@ -9398,6 +9755,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -9424,6 +9782,7 @@
    "authors": [
     "Dan Brown"
    ],
+   "series": null,
    "year": 2003,
    "pages": 489,
    "language": "English",
@@ -9448,6 +9807,7 @@
    "authors": [
     "Mariana Enriquez"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -9474,6 +9834,7 @@
    "authors": [
     "João Vale de Almeida"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -9500,6 +9861,7 @@
    "authors": [
     "Bruce Hood"
    ],
+   "series": null,
    "year": 2014,
    "pages": null,
    "language": "English",
@@ -9526,6 +9888,7 @@
    "authors": [
     "Richard Dawkins"
    ],
+   "series": null,
    "year": 2016,
    "pages": 548,
    "language": "English",
@@ -9553,6 +9916,7 @@
     "Richard Susskind",
     "Daniel Susskind"
    ],
+   "series": null,
    "year": 2015,
    "pages": 368,
    "language": "English",
@@ -9580,6 +9944,7 @@
    "authors": [
     "Gabriel García Márquez"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -9606,6 +9971,7 @@
    "authors": [
     "Richard Dawkins"
    ],
+   "series": null,
    "year": 2006,
    "pages": 374,
    "language": "English",
@@ -9632,6 +9998,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -9658,6 +10025,7 @@
    "authors": [
     "The School Of Life"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -9684,6 +10052,7 @@
    "authors": [
     "John Steinbeck"
    ],
+   "series": null,
    "year": 1939,
    "pages": 536,
    "language": "English",
@@ -9711,6 +10080,7 @@
     "Shane Parrish",
     "Rhiannon Beaubien"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -9738,6 +10108,7 @@
    "authors": [
     "Douglas Adams"
    ],
+   "series": null,
    "year": 1979,
    "pages": null,
    "language": "English",
@@ -9765,6 +10136,7 @@
    "authors": [
     "J.R.R. Tolkien"
    ],
+   "series": null,
    "year": 2023,
    "pages": null,
    "language": "English",
@@ -9791,6 +10163,7 @@
    "authors": [
     "Arthur Schopenhauer"
    ],
+   "series": null,
    "year": 2009,
    "pages": null,
    "language": "English",
@@ -9818,6 +10191,7 @@
    "authors": [
     "Norbert Wiener"
    ],
+   "series": null,
    "year": 1950,
    "pages": null,
    "language": "English",
@@ -9845,6 +10219,7 @@
    "authors": [
     "Elif Batuman"
    ],
+   "series": null,
    "year": 2017,
    "pages": 423,
    "language": "English",
@@ -9871,6 +10246,7 @@
    "authors": [
     "Richard Osman"
    ],
+   "series": null,
    "year": 2025,
    "pages": 432,
    "language": "English",
@@ -9895,6 +10271,7 @@
    "authors": [
     "Sebastian Mallaby"
    ],
+   "series": null,
    "year": 2026,
    "pages": 480,
    "language": "English",
@@ -9923,6 +10300,7 @@
    "authors": [
     "Harry Beckwith"
    ],
+   "series": null,
    "year": 2000,
    "pages": 256,
    "language": "English",
@@ -9949,6 +10327,7 @@
    "authors": [
     "Elif Shafak"
    ],
+   "series": null,
    "year": 2021,
    "pages": 368,
    "language": "English",
@@ -9977,6 +10356,7 @@
    "authors": [
     "Nikos Kazantzakis"
    ],
+   "series": null,
    "year": 1955,
    "pages": 506,
    "language": "English",
@@ -10003,6 +10383,7 @@
    "authors": [
     "Carlos Rangel"
    ],
+   "series": null,
    "year": 2017,
    "pages": null,
    "language": "English",
@@ -10029,6 +10410,7 @@
    "authors": [
     "Eric Ries"
    ],
+   "series": null,
    "year": 2011,
    "pages": 299,
    "language": "English",
@@ -10056,6 +10438,7 @@
    "authors": [
     "Antoine de Saint-Exupéry"
    ],
+   "series": null,
    "year": 1943,
    "pages": 96,
    "language": "English",
@@ -10082,6 +10465,7 @@
    "authors": [
     "J.R.R. Tolkien"
    ],
+   "series": null,
    "year": 2012,
    "pages": null,
    "language": "English",
@@ -10108,6 +10492,7 @@
    "authors": [
     "J.R.R. Tolkien"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -10134,6 +10519,7 @@
    "authors": [
     "Eleanor Catton"
    ],
+   "series": null,
    "year": 2013,
    "pages": 848,
    "language": "English",
@@ -10162,6 +10548,7 @@
    "authors": [
     "Elena Ferrante"
    ],
+   "series": null,
    "year": 2020,
    "pages": null,
    "language": "English",
@@ -10188,6 +10575,7 @@
    "authors": [
     "E. M. Forster"
    ],
+   "series": null,
    "year": 1909,
    "pages": null,
    "language": "English",
@@ -10216,6 +10604,7 @@
    "authors": [
     "Matt Haig"
    ],
+   "series": null,
    "year": 2020,
    "pages": 288,
    "language": "English",
@@ -10243,6 +10632,7 @@
    "authors": [
     "M.J. DeMarco"
    ],
+   "series": null,
    "year": 2010,
    "pages": 322,
    "language": "English",
@@ -10272,6 +10662,7 @@
    "authors": [
     "Rob Fitzpatrick"
    ],
+   "series": null,
    "year": 2014,
    "pages": 144,
    "language": "English",
@@ -10299,6 +10690,7 @@
    "authors": [
     "Charles Bukowski"
    ],
+   "series": null,
    "year": 1983,
    "pages": 240,
    "language": "English",
@@ -10325,6 +10717,7 @@
    "authors": [
     "Walter Bonatti"
    ],
+   "series": null,
    "year": 1995,
    "pages": null,
    "language": "English",
@@ -10352,6 +10745,7 @@
    "authors": [
     "Orhan Pamuk"
    ],
+   "series": null,
    "year": 2008,
    "pages": 734,
    "language": "English",
@@ -10376,6 +10770,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1958,
    "pages": 204,
    "language": "English",
@@ -10403,6 +10798,7 @@
     "Daron Acemoğlu",
     "James A. Robinson"
    ],
+   "series": null,
    "year": 2019,
    "pages": 560,
    "language": "English",
@@ -10430,6 +10826,7 @@
    "authors": [
     "Adrian Furnham"
    ],
+   "series": null,
    "year": 2023,
    "pages": 250,
    "language": "English",
@@ -10457,6 +10854,7 @@
    "authors": [
     "Peter Frankopan"
    ],
+   "series": null,
    "year": 2018,
    "pages": 285,
    "language": "English",
@@ -10483,6 +10881,7 @@
    "authors": [
     "John Hooper"
    ],
+   "series": null,
    "year": 1987,
    "pages": 458,
    "language": "English",
@@ -10507,6 +10906,7 @@
    "authors": [
     "Declan Walsh"
    ],
+   "series": null,
    "year": 2020,
    "pages": 332,
    "language": "English",
@@ -10535,6 +10935,7 @@
    "authors": [
     "Rolf Dobelli"
    ],
+   "series": null,
    "year": 2023,
    "pages": 200,
    "language": "English",
@@ -10562,6 +10963,7 @@
    "authors": [
     "Hannah Arendt"
    ],
+   "series": null,
    "year": 2017,
    "pages": null,
    "language": "English",
@@ -10589,6 +10991,7 @@
    "authors": [
     "Ryszard Kapuściński"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -10615,6 +11018,7 @@
    "authors": [
     "Nick Trenton"
    ],
+   "series": null,
    "year": 2021,
    "pages": null,
    "language": "English",
@@ -10641,6 +11045,7 @@
    "authors": [
     "Ken Liu"
    ],
+   "series": null,
    "year": 2016,
    "pages": 450,
    "language": "English",
@@ -10669,6 +11074,7 @@
    "authors": [
     "Josh Kaufman"
    ],
+   "series": null,
    "year": 2010,
    "pages": 491,
    "language": "English",
@@ -10700,6 +11106,7 @@
     "Isaac Asimov",
     "Robert Silverberg"
    ],
+   "series": null,
    "year": 1992,
    "pages": 290,
    "language": "English",
@@ -10726,6 +11133,7 @@
    "authors": [
     "Ryunosuke Koike"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -10754,6 +11162,7 @@
     "Don McGreal",
     "Ralph Jocham"
    ],
+   "series": null,
    "year": 2018,
    "pages": 384,
    "language": "English",
@@ -10780,6 +11189,7 @@
    "authors": [
     "Jean Piaget"
    ],
+   "series": null,
    "year": 1947,
    "pages": 160,
    "language": "English",
@@ -10806,6 +11216,7 @@
    "authors": [
     "Morgan Housel"
    ],
+   "series": null,
    "year": 2020,
    "pages": 242,
    "language": "English",
@@ -10834,6 +11245,7 @@
    "authors": [
     "Susanna Millar"
    ],
+   "series": null,
    "year": 1968,
    "pages": 288,
    "language": "English",
@@ -10860,6 +11272,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1964,
    "pages": 224,
    "language": "English",
@@ -10886,6 +11299,7 @@
    "authors": [
     "Douglas Adams"
    ],
+   "series": null,
    "year": 2008,
    "pages": null,
    "language": "English",
@@ -10912,6 +11326,7 @@
    "authors": [
     "Michael Wooldridge"
    ],
+   "series": null,
    "year": 2018,
    "pages": null,
    "language": "English",
@@ -10939,6 +11354,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": 1983,
    "pages": 435,
    "language": "English",
@@ -10965,6 +11381,7 @@
    "authors": [
     "Daphne de Marneffe"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -10991,6 +11408,7 @@
    "authors": [
     "Richard Templar"
    ],
+   "series": null,
    "year": 2008,
    "pages": null,
    "language": "English",
@@ -11017,6 +11435,7 @@
    "authors": [
     "Richard Templar"
    ],
+   "series": null,
    "year": 2002,
    "pages": 304,
    "language": "English",
@@ -11043,6 +11462,7 @@
    "authors": [
     "Fatima Bhutto"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -11069,6 +11489,7 @@
    "authors": [
     "Bruce Hood"
    ],
+   "series": null,
    "year": 2023,
    "pages": 260,
    "language": "English",
@@ -11096,6 +11517,7 @@
    "authors": [
     "Stuart Farrimond"
    ],
+   "series": null,
    "year": 2020,
    "pages": 256,
    "language": "English",
@@ -11120,6 +11542,7 @@
    "authors": [
     "Kate Moyle"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -11147,6 +11570,7 @@
    "authors": [
     "Bertrand Russell"
    ],
+   "series": null,
    "year": 1959,
    "pages": null,
    "language": "English",
@@ -11175,6 +11599,7 @@
    "authors": [
     "Kerri Sackville"
    ],
+   "series": null,
    "year": 2023,
    "pages": null,
    "language": "English",
@@ -11202,6 +11627,7 @@
    "authors": [
     "Paul Beatty"
    ],
+   "series": null,
    "year": 2015,
    "pages": 289,
    "language": "English",
@@ -11226,6 +11652,7 @@
    "authors": [
     "John Gottman"
    ],
+   "series": null,
    "year": 2015,
    "pages": null,
    "language": "English",
@@ -11252,6 +11679,7 @@
    "authors": [
     "Maaza Mengiste"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -11278,6 +11706,7 @@
    "authors": [
     "Hugh Howey"
    ],
+   "series": null,
    "year": 2020,
    "pages": null,
    "language": "English",
@@ -11304,6 +11733,7 @@
    "authors": [
     "Ray Kurzweil"
    ],
+   "series": null,
    "year": 2005,
    "pages": 652,
    "language": "English",
@@ -11332,6 +11762,7 @@
    "authors": [
     "Ray Kurzweil"
    ],
+   "series": null,
    "year": 2024,
    "pages": 320,
    "language": "English",
@@ -11361,6 +11792,7 @@
     "David Matheson",
     "James E. Matheson"
    ],
+   "series": null,
    "year": 1997,
    "pages": 256,
    "language": "English",
@@ -11387,6 +11819,7 @@
    "authors": [
     "David Cotton"
    ],
+   "series": null,
    "year": 2016,
    "pages": 240,
    "language": "English",
@@ -11414,6 +11847,7 @@
    "authors": [
     "Ryszard Kapuściński"
    ],
+   "series": null,
    "year": 1969,
    "pages": 234,
    "language": "English",
@@ -11441,6 +11875,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -11467,6 +11902,7 @@
    "authors": [
     "Albert Camus"
    ],
+   "series": null,
    "year": 1942,
    "pages": 123,
    "language": "English",
@@ -11493,6 +11929,7 @@
    "authors": [
     "Gabriela Romero Lacruz"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -11519,6 +11956,7 @@
    "authors": [
     "Carl Benedikt Frey"
    ],
+   "series": null,
    "year": 2019,
    "pages": 480,
    "language": "English",
@@ -11545,6 +11983,7 @@
    "authors": [
     "Robert Pantano"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -11572,6 +12011,7 @@
    "authors": [
     "Chimamanda Ngozi Adichie"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -11599,6 +12039,7 @@
     "Phil Stutz",
     "Barry Michels"
    ],
+   "series": null,
    "year": 2012,
    "pages": null,
    "language": "English",
@@ -11626,6 +12067,7 @@
    "authors": [
     "Brit Bennett"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -11652,6 +12094,7 @@
    "authors": [
     "Liu Cixin"
    ],
+   "series": null,
    "year": 2016,
    "pages": 464,
    "language": "English",
@@ -11679,6 +12122,7 @@
    "authors": [
     "Deborah Kenny"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -11705,6 +12149,7 @@
    "authors": [
     "Vernor Vinge"
    ],
+   "series": null,
    "year": 2017,
    "pages": null,
    "language": "English",
@@ -11731,6 +12176,7 @@
    "authors": [
     "Isaac Asimov"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -11757,6 +12203,7 @@
    "authors": [
     "Elif Shafak"
    ],
+   "series": null,
    "year": 2024,
    "pages": 483,
    "language": "English",
@@ -11783,6 +12230,7 @@
    "authors": [
     "Chinua Achebe"
    ],
+   "series": null,
    "year": 1958,
    "pages": 215,
    "language": "English",
@@ -11812,6 +12260,7 @@
    "authors": [
     "Thibaut Meurisse"
    ],
+   "series": null,
    "year": 2022,
    "pages": null,
    "language": "English",
@@ -11838,6 +12287,7 @@
    "authors": [
     "Dr Grace Lordan"
    ],
+   "series": null,
    "year": 2021,
    "pages": 325,
    "language": "English",
@@ -11865,6 +12315,7 @@
    "authors": [
     "Matthew Engelke"
    ],
+   "series": null,
    "year": 2017,
    "pages": null,
    "language": "English",
@@ -11891,6 +12342,7 @@
    "authors": [
     "Guy Kawasaki"
    ],
+   "series": null,
    "year": 2024,
    "pages": 240,
    "language": "English",
@@ -11917,6 +12369,7 @@
    "authors": [
     "Annie Duke"
    ],
+   "series": null,
    "year": 2018,
    "pages": 288,
    "language": "English",
@@ -11943,6 +12396,7 @@
    "authors": [
     "Naomi Klein"
    ],
+   "series": null,
    "year": 2014,
    "pages": 568,
    "language": "English",
@@ -11967,6 +12421,7 @@
    "authors": [
     "Seth Godin"
    ],
+   "series": null,
    "year": 2018,
    "pages": 271,
    "language": "English",
@@ -11994,6 +12449,7 @@
    "authors": [
     "Tyler Moore"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -12020,6 +12476,7 @@
    "authors": [
     "Hanya Yanagihara"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -12046,6 +12503,7 @@
    "authors": [
     "Taiichi Ohno"
    ],
+   "series": null,
    "year": 1978,
    "pages": 180,
    "language": "English",
@@ -12072,6 +12530,7 @@
    "authors": [
     "John Fante"
    ],
+   "series": null,
    "year": 1939,
    "pages": 160,
    "language": "English",
@@ -12098,6 +12557,7 @@
    "authors": [
     "David Richo"
    ],
+   "series": null,
    "year": 2019,
    "pages": null,
    "language": "English",
@@ -12125,6 +12585,7 @@
    "authors": [
     "Albert O. Hirschman"
    ],
+   "series": null,
    "year": 1977,
    "pages": 152,
    "language": "Turkish",
@@ -12151,6 +12612,7 @@
    "authors": [
     "Peyami Safa"
    ],
+   "series": null,
    "year": 1938,
    "pages": 217,
    "language": "Turkish",
@@ -12177,6 +12639,7 @@
    "authors": [
     "Alpay Kabacalı"
    ],
+   "series": null,
    "year": 2007,
    "pages": 317,
    "language": "Turkish",
@@ -12204,6 +12667,7 @@
     "Demet Lüküslü",
     "Mehmet Çağçağ"
    ],
+   "series": null,
    "year": 2009,
    "pages": 216,
    "language": "Turkish",
@@ -12231,6 +12695,7 @@
     "Nurullah Yentürk",
     "Yörük Kurtaran"
    ],
+   "series": null,
    "year": 2008,
    "pages": 501,
    "language": "Turkish",
@@ -12257,6 +12722,7 @@
    "authors": [
     "Niyazi Berkes"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -12283,6 +12749,7 @@
    "authors": [
     "İlber Ortaylı"
    ],
+   "series": null,
    "year": 2010,
    "pages": 240,
    "language": "Turkish",
@@ -12310,6 +12777,7 @@
     "Daron Acemoğlu",
     "James A. Robinson"
    ],
+   "series": null,
    "year": 2012,
    "pages": 496,
    "language": "Turkish",
@@ -12336,6 +12804,7 @@
    "authors": [
     "Jared Diamond"
    ],
+   "series": null,
    "year": 2019,
    "pages": 512,
    "language": "English",
@@ -12363,6 +12832,7 @@
     "Gabe Reilich",
     "Lucia Knell"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -12389,6 +12859,7 @@
    "authors": [
     "Mike Cohn"
    ],
+   "series": null,
    "year": 2004,
    "pages": 331,
    "language": "English",
@@ -12415,6 +12886,7 @@
    "authors": [
     "Jeff Patton"
    ],
+   "series": null,
    "year": 2012,
    "pages": null,
    "language": "English",
@@ -12442,6 +12914,7 @@
    "authors": [
     "Amin Maalouf"
    ],
+   "series": null,
    "year": 2019,
    "pages": 200,
    "language": "Turkish",
@@ -12468,6 +12941,7 @@
    "authors": [
     "Sigmund Freud"
    ],
+   "series": null,
    "year": 1930,
    "pages": 102,
    "language": "Turkish",
@@ -12494,6 +12968,7 @@
    "authors": [
     "Khaled Hosseini"
    ],
+   "series": null,
    "year": 2003,
    "pages": 371,
    "language": "English",
@@ -12520,6 +12995,7 @@
    "authors": [
     "Milan Kundera"
    ],
+   "series": null,
    "year": 1984,
    "pages": 336,
    "language": "Turkish",
@@ -12546,6 +13022,7 @@
    "authors": [
     "Heinrich Böll"
    ],
+   "series": null,
    "year": 1953,
    "pages": 167,
    "language": "Turkish",
@@ -12570,6 +13047,7 @@
    "authors": [
     "Orhan Pamuk"
    ],
+   "series": null,
    "year": 2021,
    "pages": 544,
    "language": "English",
@@ -12596,6 +13074,7 @@
    "authors": [
     "Albert Camus"
    ],
+   "series": null,
    "year": 1947,
    "pages": null,
    "language": "Turkish",
@@ -12624,6 +13103,7 @@
     "John D. Kelleher",
     "Brendan Tierney"
    ],
+   "series": null,
    "year": 2020,
    "pages": 192,
    "language": "English",
@@ -12650,6 +13130,7 @@
    "authors": [
     "Richard Osman"
    ],
+   "series": null,
    "year": 2024,
    "pages": null,
    "language": "English",
@@ -12676,6 +13157,7 @@
    "authors": [
     "Hubert L. Dreyfus"
    ],
+   "series": null,
    "year": 1992,
    "pages": null,
    "language": "English",
@@ -12703,6 +13185,7 @@
    "authors": [
     "Margot Sunderland"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -12729,6 +13212,7 @@
    "authors": [
     "Daron Acemoğlu"
    ],
+   "series": null,
    "year": 2026,
    "pages": null,
    "language": "English",
@@ -12755,6 +13239,7 @@
    "authors": [
     "Steven Barrett"
    ],
+   "series": null,
    "year": 2022,
    "pages": 280,
    "language": "English",
@@ -12783,6 +13268,7 @@
    "authors": [
     "Shad Helmstetter"
    ],
+   "series": null,
    "year": 1991,
    "pages": 256,
    "language": "English",
@@ -12809,6 +13295,7 @@
    "authors": [
     "Simon Squibb"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "English",
@@ -12835,6 +13322,7 @@
    "authors": [
     "Benjamin Labatut"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -12861,6 +13349,7 @@
    "authors": [
     "Zadie Smith"
    ],
+   "series": null,
    "year": 2001,
    "pages": 542,
    "language": "English",
@@ -12888,6 +13377,7 @@
    "authors": [
     "Noam Chomsky"
    ],
+   "series": null,
    "year": 2014,
    "pages": 320,
    "language": "English",
@@ -12914,6 +13404,7 @@
    "authors": [
     "Julie Smith"
    ],
+   "series": null,
    "year": 2022,
    "pages": null,
    "language": "English",
@@ -12941,6 +13432,7 @@
    "authors": [
     "Bertrand Russell"
    ],
+   "series": null,
    "year": 2009,
    "pages": null,
    "language": "English",
@@ -12968,6 +13460,7 @@
     "Daron Acemoğlu",
     "James A. Robinson"
    ],
+   "series": null,
    "year": 2012,
    "pages": null,
    "language": "English",
@@ -12996,6 +13489,7 @@
    "authors": [
     "Richard Overy"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -13020,6 +13514,7 @@
    "authors": [
     "Scott Adams"
    ],
+   "series": null,
    "year": 2017,
    "pages": null,
    "language": "English",
@@ -13047,6 +13542,7 @@
    "authors": [
     "Charles Bukowski"
    ],
+   "series": null,
    "year": 1978,
    "pages": 291,
    "language": "English",
@@ -13073,6 +13569,7 @@
    "authors": [
     "Robert A. Heinlein"
    ],
+   "series": null,
    "year": 2021,
    "pages": null,
    "language": "Turkish",
@@ -13100,6 +13597,7 @@
    "authors": [
     "Oscar Wilde"
    ],
+   "series": null,
    "year": 2016,
    "pages": 64,
    "language": "Turkish",
@@ -13126,6 +13624,7 @@
    "authors": [
     "Peyami Safa"
    ],
+   "series": null,
    "year": 1951,
    "pages": 413,
    "language": "Turkish",
@@ -13152,6 +13651,7 @@
    "authors": [
     "Umberto Eco"
    ],
+   "series": null,
    "year": 1963,
    "pages": 168,
    "language": "Turkish",
@@ -13179,6 +13679,7 @@
     "Ethem Alpaydin",
     "Aylin Ağar"
    ],
+   "series": null,
    "year": 2016,
    "pages": 152,
    "language": "Turkish",
@@ -13205,6 +13706,7 @@
    "authors": [
     "Seneca"
    ],
+   "series": null,
    "year": 49,
    "pages": 67,
    "language": "Turkish",
@@ -13231,6 +13733,7 @@
    "authors": [
     "Orhan Pamuk"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "Turkish",
@@ -13257,6 +13760,7 @@
    "authors": [
     "Fyodor Dostoevsky"
    ],
+   "series": null,
    "year": 1864,
    "pages": 144,
    "language": "Turkish",
@@ -13283,6 +13787,7 @@
    "authors": [
     "Selçuk R. Şirin"
    ],
+   "series": null,
    "year": 2019,
    "pages": 224,
    "language": "Turkish",
@@ -13309,6 +13814,7 @@
    "authors": [
     "Thomas Piketty"
    ],
+   "series": null,
    "year": 2012,
    "pages": null,
    "language": "Turkish",
@@ -13337,6 +13843,7 @@
    "authors": [
     "David Nicholls"
    ],
+   "series": null,
    "year": 2024,
    "pages": 368,
    "language": "English",
@@ -13361,6 +13868,7 @@
    "authors": [
     "Janelle Shane"
    ],
+   "series": null,
    "year": 2019,
    "pages": null,
    "language": "English",
@@ -13388,6 +13896,7 @@
    "authors": [
     "Tove Ditlevsen"
    ],
+   "series": "Copenhagen Trilogy serisi",
    "year": 1967,
    "pages": 132,
    "language": "English",
@@ -13412,6 +13921,7 @@
    "authors": [
     "Alexander Pushkin"
    ],
+   "series": null,
    "year": 1836,
    "pages": 139,
    "language": "Turkish",
@@ -13438,6 +13948,7 @@
    "authors": [
     "J.R.R. Tolkien"
    ],
+   "series": null,
    "year": 2012,
    "pages": null,
    "language": "Turkish",
@@ -13465,6 +13976,7 @@
    "authors": [
     "Various"
    ],
+   "series": null,
    "year": 2020,
    "pages": 176,
    "language": "Turkish",
@@ -13489,6 +14001,7 @@
    "authors": [
     "Arthur C. Clarke"
    ],
+   "series": null,
    "year": null,
    "pages": null,
    "language": "English",
@@ -13515,6 +14028,7 @@
    "authors": [
     "Alexis de Tocqueville"
    ],
+   "series": null,
    "year": 2020,
    "pages": 64,
    "language": "Turkish",
@@ -13541,6 +14055,7 @@
    "authors": [
     "Liu Cixin"
    ],
+   "series": null,
    "year": 2008,
    "pages": 380,
    "language": "Turkish",
@@ -13568,6 +14083,7 @@
    "authors": [
     "Robert Greene"
    ],
+   "series": null,
    "year": 2021,
    "pages": null,
    "language": "Turkish",
@@ -13596,6 +14112,7 @@
    "authors": [
     "Stefan Zweig"
    ],
+   "series": null,
    "year": 1927,
    "pages": 168,
    "language": "Turkish",
@@ -13622,6 +14139,7 @@
    "authors": [
     "Yılmaz Özdil"
    ],
+   "series": null,
    "year": 2011,
    "pages": 476,
    "language": "Turkish",
@@ -13646,6 +14164,7 @@
    "authors": [
     "Graham Greene"
    ],
+   "series": null,
    "year": 2025,
    "pages": null,
    "language": "Turkish",
@@ -13673,6 +14192,7 @@
     "Knut Hamsun",
     "Hans Christian Andersen"
    ],
+   "series": null,
    "year": 1993,
    "pages": 150,
    "language": "Turkish",
@@ -13699,6 +14219,7 @@
    "authors": [
     "Sabahattin Ali"
    ],
+   "series": null,
    "year": 1940,
    "pages": null,
    "language": "Turkish",
@@ -13727,6 +14248,7 @@
    "authors": [
     "Trevanian"
    ],
+   "series": null,
    "year": 1979,
    "pages": 456,
    "language": "Turkish",
