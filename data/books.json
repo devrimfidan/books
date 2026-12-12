@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-12",
- "count": 522,
+ "count": 520,
  "books": [
   {
    "id": "12-eyl-l-k-lt-r",
@@ -11291,37 +11291,8 @@
    "toBuy": false
   },
   {
-   "id": "the-lord-of-the-rings-one-volume",
-   "title": "The Lord of the Rings - One Volume",
-   "authors": [
-    "J.R.R. Tolkien"
-   ],
-   "series": "The Lord of the Rings serisi",
-   "kind": "fiction",
-   "year": 1954,
-   "pages": null,
-   "language": "English",
-   "formats": [
-    "Kindle"
-   ],
-   "status": "Backlog",
-   "rating": null,
-   "topics": [
-    "Science Fiction"
-   ],
-   "genre": [],
-   "depth": null,
-   "dateRead": null,
-   "added": "2026-09-05",
-   "isbn13": null,
-   "isbn": null,
-   "cover": null,
-   "goodreads": null,
-   "toBuy": false
-  },
-  {
-   "id": "the-lord-of-the-rings-illustrated-edition",
-   "title": "The Lord of the Rings Illustrated Edition",
+   "id": "the-lord-of-the-rings",
+   "title": "The Lord of the Rings",
    "authors": [
     "J.R.R. Tolkien"
    ],
@@ -15045,36 +15016,6 @@
    "isbn": null,
    "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1538998047i/42238444.jpg",
    "goodreads": "https://www.goodreads.com/book/show/42238444",
-   "toBuy": false
-  },
-  {
-   "id": "y-z-klerin-efendisi-tek-cilt",
-   "title": "Yüzüklerin Efendisi (Tek Cilt)",
-   "authors": [
-    "J.R.R. Tolkien"
-   ],
-   "series": "The Lord of the Rings serisi",
-   "kind": "fiction",
-   "year": 1954,
-   "pages": null,
-   "language": "Turkish",
-   "formats": [
-    "Kindle"
-   ],
-   "status": "Backlog",
-   "rating": null,
-   "topics": [
-    "Contemporary Fiction",
-    "Science Fiction"
-   ],
-   "genre": [],
-   "depth": null,
-   "dateRead": null,
-   "added": "2026-09-05",
-   "isbn13": null,
-   "isbn": null,
-   "cover": null,
-   "goodreads": null,
    "toBuy": false
   },
   {
