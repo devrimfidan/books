@@ -309,7 +309,8 @@
     $$(".seg button").forEach((x) => x.classList.toggle("active", x.dataset.layout === state.layout));
 
     const sorted = onShelf.filter((b) => !showFormat || !state.shelfFormat || b.formats.includes(state.shelfFormat)).sort(SORTS[sortKey]);
-    const list = keepSeriesTogether(sorted);
+    // Year-grouped sorts keep strict date order, or the year headings would come out of order.
+    const list = ["dateRead", "year"].includes(sortKey) ? sorted : keepSeriesTogether(sorted);
     let html = "";
     if (sortKey === "dateRead") html = grouped(list, (b) => (b.dateRead ? b.dateRead.slice(0, 4) : L.undated));
     else if (sortKey === "author") html = grouped(list, initial);
