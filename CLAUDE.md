@@ -1,7 +1,7 @@
 # Kitaplığım (devrimfidan/books)
 
 Obsidian vault'umdaki kitap notlarından üretilen, GitHub Pages'te yayınlanan kişisel kitaplık sitesi.
-Canlı: https://devrimfidan.github.io/books/
+Canlı: https://books.devrimfidan.com/
 
 ## Temel kural: vault ana kaynaktır
 

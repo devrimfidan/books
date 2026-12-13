@@ -3,7 +3,7 @@
 Obsidian vault'umdaki (`Emin-Notes/References`) kitap notlarından üretilen kişisel kitaplık.
 iPhone'da Safari → Paylaş → **Ana Ekrana Ekle** ile uygulama gibi açılır ve çevrimdışı da çalışır.
 
-**Canlı:** https://devrimfidan.github.io/books/
+**Canlı:** https://books.devrimfidan.com/
 
 ## Bölümler
 
