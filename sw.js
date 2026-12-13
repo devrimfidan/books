@@ -2,7 +2,7 @@
 const SHELL = "kitapligim-shell-v11";
 const COVERS = "kitapligim-covers-v1";
 const COVER_LIMIT = 700;
-const ASSETS = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "data/books.json",
+const ASSETS = ["./", "index.html", "styles.css?v=11", "app.js?v=11", "manifest.webmanifest", "data/books.json",
   "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
@@ -20,7 +20,7 @@ self.addEventListener("activate", (e) => {
 async function networkFirst(req) {
   const cache = await caches.open(SHELL);
   try {
-    const res = await fetch(req);
+    const res = await fetch(req, { cache: "no-cache" });
     if (res.ok) cache.put(req, res.clone());
     return res;
   } catch {

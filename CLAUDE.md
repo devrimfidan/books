@@ -56,6 +56,8 @@ Canlı: https://books.devrimfidan.com/
   `sw.js` (service worker), `manifest.webmanifest`, `data/books.json`, `scripts/export_vault.py`.
 - `app.js`, `styles.css` veya `index.html` değişirse `sw.js` içindeki `SHELL` önbellek sürümünü bir artır
   (ör. `kitapligim-shell-v2` → `v3`); yoksa ana ekrana eklenmiş uygulama eski sürümde kalabilir.
+  Aynı numarayı `index.html`'deki `styles.css?v=N` / `app.js?v=N` eklerine ve `sw.js` ASSETS listesine de yaz;
+  yoksa CDN/tarayıcı önbelleği yeni HTML'e eski JS/CSS verir ve sayfa boş açılır.
   Yalnızca `data/books.json` değiştiyse gerek yok.
 - Arayüz varsayılan olarak İngilizce, sağ üstte TR/EN geçişi var. Yeni metin eklerken iki dili de doldur.
 - Commit mesajları kısa ve İngilizce olsun (ör. "Mark Life 3.0 as read").
