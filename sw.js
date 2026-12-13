@@ -1,5 +1,5 @@
 /* Kitaplığım service worker: uygulama kabuğu önbellekte, veri ağdan (çevrimdışıysa önbellekten), kapaklar önbellekten. */
-const SHELL = "kitapligim-shell-v10";
+const SHELL = "kitapligim-shell-v11";
 const COVERS = "kitapligim-covers-v1";
 const COVER_LIMIT = 700;
 const ASSETS = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "data/books.json",
@@ -53,8 +53,9 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin === location.origin) {
-    if (url.pathname.endsWith("/data/books.json") || req.mode === "navigate") e.respondWith(networkFirst(req));
-    else e.respondWith(staleWhileRevalidate(req));
+    // Kabuk dosyaları da ağdan önce: yeni HTML'in eski JS/CSS ile buluşmasını önler. Çevrimdışıysa önbellek.
+    const shell = req.mode === "navigate" || /\.(html|js|css|json|webmanifest)$/.test(url.pathname);
+    e.respondWith(shell ? networkFirst(req) : staleWhileRevalidate(req));
     return;
   }
   if (req.destination === "image") e.respondWith(coverFirst(req).catch(() => Response.error()));
