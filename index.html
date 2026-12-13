@@ -35,6 +35,10 @@
       <nav class="chips" id="shelf-chips" aria-label="Raflar"></nav>
       <nav class="chips view-chips" id="view-chips" aria-label="Views"></nav>
     </div>
+    <div class="shelf-selects">
+      <label class="select"><span class="sr-only">Shelf</span><select id="m-shelf"></select></label>
+      <label class="select"><span class="sr-only">Category</span><select id="m-view"></select></label>
+    </div>
     <div class="toolbar">
       <div class="toolbar-l">
       <label class="select">
@@ -49,10 +53,6 @@
           <option value="year">Publication year</option>
           <option value="topic">Topic</option>
         </select>
-      </label>
-      <label class="select" id="shelf-status-wrap" hidden>
-        <span class="sr-only">Shelf</span>
-        <select id="shelf-status"></select>
       </label>
       <label class="select" id="shelf-format-wrap" hidden>
         <span class="sr-only">Format</span>

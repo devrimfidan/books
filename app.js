@@ -26,7 +26,8 @@
       sort: { shelf: "Shelf", dateRead: "Date read", added: "Date added", title: "Title", author: "Author", rating: "My rating", year: "Publication year", topic: "Topic" },
       sortLabel: "Sort", layoutGrid: "Covers", layoutList: "List", layoutLabel: "Layout", shelvesLabel: "Shelves",
       searchPh: "Search title or author",
-      all: { status: "All shelves", topic: "All topics", format: "All formats", lang: "All languages", list: "All books" },
+      all: { status: "All shelves", topic: "All topics", format: "All formats", lang: "All languages", list: "All books", view: "All categories" },
+      allChip: "All",
       toBuy: "To buy",
       views: { fiction: "Fiction", nonfiction: "Nonfiction", series: "Series" }, viewsLabel: "Categories",
       seriesRead: (r, n) => `${r}/${n} read`,
@@ -62,7 +63,8 @@
       sort: { shelf: "Raf", dateRead: "Okunma tarihi", added: "Eklenme tarihi", title: "Başlık", author: "Yazar", rating: "Puanım", year: "Yayın yılı", topic: "Konu" },
       sortLabel: "Sırala", layoutGrid: "Kapaklar", layoutList: "Liste", layoutLabel: "Görünüm", shelvesLabel: "Raflar",
       searchPh: "Başlık veya yazar ara",
-      all: { status: "Tüm raflar", topic: "Tüm konular", format: "Tüm formatlar", lang: "Tüm diller", list: "Tüm kitaplar" },
+      all: { status: "Tüm raflar", topic: "Tüm konular", format: "Tüm formatlar", lang: "Tüm diller", list: "Tüm kitaplar", view: "Tüm kategoriler" },
+      allChip: "Tümü",
       toBuy: "Alınacaklar",
       views: { fiction: "Kurgu", nonfiction: "Kurgu dışı", series: "Seriler" }, viewsLabel: "Kategoriler",
       seriesRead: (r, n) => `${r}/${n} okundu`,
@@ -92,7 +94,7 @@
   const norm = (s) => String(s || "").toLocaleLowerCase("tr").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ı/g, "i");
 
   const state = Object.assign(
-    { tab: "shelves", shelf: "Read", sort: {}, layout: "grid", uiLang: "en", q: "", status: "", topic: "", format: "", lang: "", list: "", shelfFormat: "", view: "", viewStatus: "" },
+    { tab: "shelves", shelf: "Read", sort: {}, layout: "grid", uiLang: "en", q: "", status: "", topic: "", format: "", lang: "", list: "", shelfFormat: "", view: "" },
     store.get("kitapligim:ui", {})
   );
   if (!(state.uiLang in I18N)) state.uiLang = "en";
@@ -287,7 +289,20 @@
     return html;
   }
 
-  /* ---------- Shelves ---------- */
+  /* ---------- Shelves: one shelf (or all) × one category (or all) ---------- */
+  const VIEWS = ["fiction", "nonfiction", "series"];
+  const STATUS_ORDER = ["Reading", "Read", "To Read", "Backlog", "Did Not Finish"];
+  const SERIES_SORTS = ["title", "added", "author"];
+  const ALL_SHELF_SORTS = ["shelf", "added", "title", "author", "rating", "year"];
+  const seriesName = (s) => s.replace(/ serisi$/, "");
+  const groupHTML = (title, items, extra = "") =>
+    `<div class="group-h"><h2>${esc(title)}</h2><span>${esc(L.books(items.length))}</span>${extra ? `<span class="sub">${esc(extra)}</span>` : ""}</div>` + collection(items, state.layout);
+  // Read shelves newest-read first, the others newest-added first.
+  const withinShelf = (a, b) => (READ_SHELVES.includes(a.status) ? SORTS.dateRead(a, b) : SORTS.added(a, b));
+  const byYear = (x, y) => (x.year || 1e4) - (y.year || 1e4) || collator.compare(x.title, y.title);
+  const onShelf = (b, shelf = state.shelf) => !shelf || b.status === shelf;
+  const inView = (b, view = state.view) => !view || (view === "series" ? !!b.series : b.kind === view);
+
   function renderShelves() {
     const reading = BOOKS.filter((b) => b.status === "Reading");
     $("#reading-now").innerHTML = reading.length
@@ -298,80 +313,38 @@
           .join("")}</div></div>`
       : "";
 
-    const counts = {};
-    BOOKS.forEach((b) => (counts[b.status] = (counts[b.status] || 0) + 1));
-    $("#shelf-chips").innerHTML = SHELVES.filter((s) => counts[s])
-      .map((s) => `<button type="button" class="chip ${!state.view && s === state.shelf ? "active" : ""}" data-shelf="${s}">${esc(L.status[s])} <b>${counts[s]}</b></button>`)
+    // Counts follow the other choice: shelf counts within the category, category counts within the shelf.
+    const shelfCount = (s) => BOOKS.filter((b) => onShelf(b, s) && inView(b)).length;
+    const viewCount = (v) => BOOKS.filter((b) => onShelf(b) && inView(b, v)).length;
+    const shelves = ["", ...SHELVES].filter((s) => s === state.shelf || shelfCount(s));
+    const views = VIEWS.filter((v) => v === state.view || viewCount(v));
+    $("#shelf-chips").innerHTML = shelves
+      .map((s) => `<button type="button" class="chip ${s === state.shelf ? "active" : ""}" data-shelf="${s}">${esc(s ? L.status[s] : L.allChip)} <b>${shelfCount(s)}</b></button>`)
       .join("");
-    const viewCounts = {
-      fiction: BOOKS.filter((b) => b.kind === "fiction").length,
-      nonfiction: BOOKS.filter((b) => b.kind === "nonfiction").length,
-      series: BOOKS.filter((b) => b.series).length,
-    };
-    $("#view-chips").innerHTML = VIEWS.filter((v) => viewCounts[v])
-      .map((v) => `<button type="button" class="chip ${state.view === v ? "active" : ""}" data-mode="${v}">${esc(L.views[v])} <b>${viewCounts[v]}</b></button>`)
+    $("#view-chips").innerHTML = views
+      .map((v) => `<button type="button" class="chip ${state.view === v ? "active" : ""}" data-mode="${v}">${esc(L.views[v])} <b>${viewCount(v)}</b></button>`)
       .join("");
+    fillSelect($("#m-shelf"), `${L.all.status} (${shelfCount("")})`, shelves.filter(Boolean), state.shelf, (s) => `${L.status[s]} (${shelfCount(s)})`);
+    fillSelect($("#m-view"), L.all.view, views, state.view, (v) => `${L.views[v]} (${viewCount(v)})`);
     $$(".seg button").forEach((x) => x.classList.toggle("active", x.dataset.layout === state.layout));
-    if (state.view) return renderView();
-    $("#shelf-status-wrap").hidden = true;
 
-    const allowed = sortsFor(state.shelf);
-    const sortKey = allowed.includes(state.sort[state.shelf]) ? state.sort[state.shelf] : defaultSort(state.shelf);
+    const key = (state.shelf || "all") + (state.view ? ":" + state.view : "");
+    const allowed = state.view === "series" ? SERIES_SORTS : !state.shelf ? ALL_SHELF_SORTS : sortsFor(state.shelf);
+    const fallback = state.view === "series" ? "title" : !state.shelf ? "shelf" : defaultSort(state.shelf);
+    const sortKey = allowed.includes(state.sort[key]) ? state.sort[key] : fallback;
     $$("#shelf-sort option").forEach((o) => (o.hidden = o.disabled = !allowed.includes(o.value)));
     $("#shelf-sort").value = sortKey;
 
+    const pool = BOOKS.filter((b) => onShelf(b) && inView(b));
     // Backlog shelf: extra format filter
-    const onShelf = BOOKS.filter((b) => b.status === state.shelf);
-    const showFormat = state.shelf === "Backlog";
+    const showFormat = state.shelf === "Backlog" && state.view !== "series";
     $("#shelf-format-wrap").hidden = !showFormat;
     if (showFormat) {
-      const fmts = [...new Set(onShelf.flatMap((b) => b.formats))].sort(collator.compare);
+      const fmts = [...new Set(pool.flatMap((b) => b.formats))].sort(collator.compare);
       if (!fmts.includes(state.shelfFormat)) state.shelfFormat = "";
       fillSelect($("#shelf-format"), L.all.format, fmts, state.shelfFormat);
     }
-    $$(".seg button").forEach((x) => x.classList.toggle("active", x.dataset.layout === state.layout));
-
-    const sorted = onShelf.filter((b) => !showFormat || !state.shelfFormat || b.formats.includes(state.shelfFormat)).sort(SORTS[sortKey]);
-    // Year-grouped sorts keep strict date order, or the year headings would come out of order.
-    const list = ["dateRead", "year"].includes(sortKey) ? sorted : keepSeriesTogether(sorted);
-    let html = "";
-    if (sortKey === "dateRead") html = grouped(list, (b) => (b.dateRead ? b.dateRead.slice(0, 4) : L.undated));
-    else if (sortKey === "author") html = grouped(list, initial);
-    else if (sortKey === "year") html = grouped(list, (b) => (b.year ? String(b.year) : L.undated));
-    else if (sortKey === "topic") {
-      html = grouped(list, (b) => (b.topics.length ? b.topics : L.noTopic),
-        ([a], [b]) => (a === L.noTopic) - (b === L.noTopic) || collator.compare(a, b));
-    }
-    else html = collection(list, state.layout);
-    $("#shelf-body").innerHTML = html || collection([], state.layout);
-    hydrateCovers($("#view-shelves"));
-  }
-
-  /* ---------- Fiction / Nonfiction / Series (across all shelves) ---------- */
-  const VIEWS = ["fiction", "nonfiction", "series"];
-  const STATUS_ORDER = ["Reading", "Read", "To Read", "Backlog", "Did Not Finish"];
-  const VIEW_SORTS = { series: ["title", "added", "author"], other: ["shelf", "added", "title", "author", "rating", "year"] };
-  const seriesName = (s) => s.replace(/ serisi$/, "");
-  const groupHTML = (title, items, extra = "") =>
-    `<div class="group-h"><h2>${esc(title)}</h2><span>${esc(L.books(items.length))}</span>${extra ? `<span class="sub">${esc(extra)}</span>` : ""}</div>` + collection(items, state.layout);
-  // Read shelves newest-read first, the others newest-added first.
-  const withinShelf = (a, b) => (READ_SHELVES.includes(a.status) ? SORTS.dateRead(a, b) : SORTS.added(a, b));
-  const byYear = (x, y) => (x.year || 1e4) - (y.year || 1e4) || collator.compare(x.title, y.title);
-
-  function renderView() {
-    const key = "view:" + state.view;
-    const allowed = state.view === "series" ? VIEW_SORTS.series : VIEW_SORTS.other;
-    const sortKey = allowed.includes(state.sort[key]) ? state.sort[key] : allowed[0];
-    $$("#shelf-sort option").forEach((o) => (o.hidden = o.disabled = !allowed.includes(o.value)));
-    $("#shelf-sort").value = sortKey;
-    $("#shelf-format-wrap").hidden = true;
-
-    const pool = BOOKS.filter((b) => (state.view === "series" ? b.series : b.kind === state.view));
-    const statuses = STATUS_ORDER.filter((s) => pool.some((b) => b.status === s));
-    if (!statuses.includes(state.viewStatus)) state.viewStatus = "";
-    $("#shelf-status-wrap").hidden = false;
-    fillSelect($("#shelf-status"), L.all.status, statuses, state.viewStatus, (v) => L.status[v]);
-    const list = pool.filter((b) => !state.viewStatus || b.status === state.viewStatus);
+    const list = pool.filter((b) => !showFormat || !state.shelfFormat || b.formats.includes(state.shelfFormat));
 
     let html = "";
     if (state.view === "series") {
@@ -395,9 +368,15 @@
       }
     } else {
       const sorted = list.slice().sort(SORTS[sortKey]);
-      const ordered = sortKey === "year" ? sorted : keepSeriesTogether(sorted);
-      if (sortKey === "author") html = grouped(ordered, initial);
+      // Year-grouped sorts keep strict date order, or the year headings would come out of order.
+      const ordered = ["dateRead", "year"].includes(sortKey) ? sorted : keepSeriesTogether(sorted);
+      if (sortKey === "dateRead") html = grouped(ordered, (b) => (b.dateRead ? b.dateRead.slice(0, 4) : L.undated));
+      else if (sortKey === "author") html = grouped(ordered, initial);
       else if (sortKey === "year") html = grouped(ordered, (b) => (b.year ? String(b.year) : L.undated));
+      else if (sortKey === "topic") {
+        html = grouped(ordered, (b) => (b.topics.length ? b.topics : L.noTopic),
+          ([a], [b]) => (a === L.noTopic) - (b === L.noTopic) || collator.compare(a, b));
+      }
       else html = collection(ordered, state.layout);
     }
     $("#shelf-body").innerHTML = html || collection([], state.layout);
@@ -604,8 +583,8 @@
     if (!t) return;
     if (t.dataset.close !== undefined) return dismissSheet();
     if (t.dataset.book) { location.hash = "kitap/" + encodeURIComponent(t.dataset.book); return; }
-    if (t.dataset.shelf) { state.shelf = t.dataset.shelf; state.view = ""; save(); renderShelves(); return; }
-    if (t.dataset.mode) { state.view = state.view === t.dataset.mode ? "" : t.dataset.mode; state.viewStatus = ""; save(); renderShelves(); return; }
+    if (t.dataset.shelf !== undefined) { state.shelf = t.dataset.shelf; save(); renderShelves(); return; }
+    if (t.dataset.mode) { state.view = state.view === t.dataset.mode ? "" : t.dataset.mode; save(); renderShelves(); return; }
     if (t.dataset.tab) { if (!$("#sheet").hidden) dismissSheet(); showTab(t.dataset.tab); return; }
     if (t.dataset.layout) { state.layout = t.dataset.layout; save(); renderShelves(); return; }
     const fromSheet = !!t.closest(".sheet");
@@ -627,8 +606,9 @@
       goSearch(filters);
     }
   });
-  $("#shelf-sort").addEventListener("change", (e) => { state.sort[state.view ? "view:" + state.view : state.shelf] = e.target.value; save(); renderShelves(); });
-  $("#shelf-status").addEventListener("change", (e) => { state.viewStatus = e.target.value; renderShelves(); });
+  $("#shelf-sort").addEventListener("change", (e) => { state.sort[(state.shelf || "all") + (state.view ? ":" + state.view : "")] = e.target.value; save(); renderShelves(); });
+  $("#m-shelf").addEventListener("change", (e) => { state.shelf = e.target.value; save(); renderShelves(); });
+  $("#m-view").addEventListener("change", (e) => { state.view = e.target.value; save(); renderShelves(); });
   $("#shelf-format").addEventListener("change", (e) => { state.shelfFormat = e.target.value; renderShelves(); });
   let qTimer;
   $("#q").addEventListener("input", (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value; renderSearch(); }, 120); });
@@ -664,7 +644,7 @@
       GENERATED = data.generated || "";
       BOOKS = data.books || [];
       BY_ID = new Map(BOOKS.map((b) => [b.id, b]));
-      if (!BOOKS.some((b) => b.status === state.shelf)) state.shelf = "Read";
+      if (state.shelf && !SHELVES.includes(state.shelf)) state.shelf = "Read";
       if (!VIEWS.includes(state.view)) state.view = "";
       setupFilters();
       showTab(state.tab in L.titles ? state.tab : "shelves");

@@ -8,7 +8,7 @@ iPhone'da Safari → Paylaş → **Ana Ekrana Ekle** ile uygulama gibi açılır
 ## Bölümler
 
 - **Raflar**: Şu an okuduklarım, ardından Okundu / Okunacak / Bekleyenler / Yarım kaldı rafları. Bekleyenler (`Backlog`): elimde olan ama henüz okuma sırasına girmemiş kitaplar. Kapak ızgarası ya da liste görünümüyle gezilebilir; okunanlar yıllara göre gruplanır.
-- **Kurgu / Kurgu dışı / Seriler**: Raflardan bağımsız görünümler; raf, başlık, yazar, puan ve yıla göre sıralanır, rafa göre filtrelenir. Seriler her seriyi yayın sırasıyla gösterir.
+- **Kurgu / Kurgu dışı / Seriler**: Raf seçimiyle birlikte çalışan kategoriler (ör. Bekleyenler + Kurgu, Okundu + Seriler). "Tümü" rafında kitaplar raflara göre gruplanır; Seriler her seriyi yayın sırasıyla gösterir. Mobilde raf ve kategori iki açılır menüdür.
 - **Ara**: Başlık ve yazara göre arama; raf, konu, format ve dil filtreleri.
 - **İstatistik**: Okunan kitap ve sayfa sayısı, yıllara göre okumalar, konular, yazarlar, formatlar ve dil dağılımı.
 
